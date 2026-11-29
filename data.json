@@ -1,61 +1,59 @@
 {
- "updated": "2026-11-29T21:08:09+11:00",
+ "updated": "2026-11-30T07:00:52+11:00",
  "jobs": [
   {
-   "co": "fink",
-   "cn": "Fink Engineering",
-   "sf": 12,
-   "sw": "Medical systems manufacturing",
-   "t": "Lead Mechanical Engineer",
-   "loc": "Laverton North, Melbourne VIC",
-   "d": "2026-11-28",
-   "u": "https://www.seek.com.au/job/96157102",
-   "lvl": "Lead",
-   "src": "Seek",
-   "fp": "lead mechanical engineer|fink|laverton north|vic",
-   "fs": "2026-11-28"
-  },
-  {
-   "co": "novasource",
-   "cn": "Novasource Power Services",
-   "sf": 11,
-   "sw": "Power asset O&M",
-   "t": "Asset Engineer",
+   "co": "spmg",
+   "cn": "Specialised Project Management Group",
+   "sf": 7,
+   "sw": "Data centre commissioning",
+   "t": "Project Engineer - Data Centre Commissioning",
    "loc": "Melbourne VIC",
-   "d": "2026-11-28",
-   "u": "https://www.seek.com.au/job/96152669",
+   "d": "2026-11-29",
+   "u": "https://www.seek.com.au/job/96072759",
    "lvl": "Mid",
    "src": "Seek",
-   "fp": "asset engineer|novasource|melbourne|vic",
-   "fs": "2026-11-28"
+   "cat": "epc",
+   "sum": {
+    "sal": "$110,000 – $160,000 per year",
+    "kw": [
+     "commissioning",
+     "project engineering",
+     "data centre"
+    ]
+   },
+   "fp": "project engineer data centre commissioning|spmg|melbourne|vic",
+   "fs": "2026-11-30",
+   "ls": "2026-11-30"
   },
   {
-   "co": "tomra",
-   "cn": "TOMRA Food",
-   "sf": 15,
-   "sw": "Food processing equipment",
-   "t": "Project Solutions Engineer",
-   "loc": "Tullamarine, Melbourne VIC",
+   "co": "interflow",
+   "cn": "Interflow",
+   "sf": 10,
+   "sw": "Water pipeline rehabilitation contractor",
+   "t": "Project Engineer",
+   "loc": "Scoresby, Melbourne VIC",
    "d": "2026-11-29",
-   "u": "https://www.seek.com.au/job/96178113",
+   "u": "https://to.indeed.com/aalrgxxjkmw9",
    "lvl": "Mid",
-   "src": "Seek",
-   "fp": "project solutions engineer|tomra|tullamarine|vic",
-   "fs": "2026-11-29"
+   "src": "Indeed",
+   "cat": "power",
+   "fp": "project engineer|interflow|scoresby|vic",
+   "fs": "2026-11-30",
+   "ls": "2026-11-30"
   },
   {
-   "co": "awer",
-   "cn": "Australia Wide Engineering Recruitment",
-   "sf": 12,
-   "sw": "Manufacturing engineering lead",
-   "t": "Engineering Manager",
-   "loc": "Broadmeadows, Melbourne VIC",
-   "d": "2026-11-29",
-   "u": "https://www.seek.com.au/job/96163608",
-   "lvl": "Manager",
-   "src": "Seek",
-   "fp": "engineering manager|awer|broadmeadows|vic",
-   "fs": "2026-11-29"
+   "co": "ldc",
+   "t": "Maintenance Planner",
+   "loc": "Moree NSW",
+   "d": "2026-11-09",
+   "u": "https://to.indeed.com/aa4t7vnjqs2l",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "cn": "Louis Dreyfus Company",
+   "sf": 25,
+   "sw": "Oilseed crushing plant",
+   "fp": "maintenance planner|ldc|moree|nsw",
+   "fs": "2026-11-09"
   },
   {
    "co": "abp",
@@ -85,6 +83,34 @@
    "cat": "chem",
    "fp": "maintenance planner|ppg|clayton|vic",
    "fs": "2026-11-23"
+  },
+  {
+   "co": "civmec",
+   "t": "Project Engineer SMP (contract)",
+   "loc": "South West WA",
+   "d": "2026-10-27",
+   "u": "https://to.indeed.com/aan78y7dwllr",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "cn": "Civmec",
+   "sf": 17,
+   "sw": "SMP construction and shutdowns",
+   "fp": "project engineer smp|civmec|south west|wa",
+   "fs": "2026-10-27"
+  },
+  {
+   "co": "civmec",
+   "t": "Senior Project Engineer",
+   "loc": "South West WA",
+   "d": "2026-10-27",
+   "u": "https://to.indeed.com/aaygqrw2tnnx",
+   "lvl": "Senior",
+   "src": "Indeed",
+   "cn": "Civmec",
+   "sf": 17,
+   "sw": "SMP construction and shutdowns",
+   "fp": "senior project engineer|civmec|south west|wa",
+   "fs": "2026-10-27"
   },
   {
    "co": "cargill",
@@ -117,6 +143,17 @@
    "lvl": "Mid",
    "src": "Indeed",
    "fp": "engineer maintenance|orica|mayfield|nsw",
+   "fs": "2026-11-15"
+  },
+  {
+   "co": "wood",
+   "t": "Project Engineer",
+   "loc": "Broadmeadows, Melbourne VIC",
+   "d": "2026-11-15",
+   "u": "https://to.indeed.com/aa4kt7kdmc4w",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "fp": "project engineer|wood|broadmeadows|vic",
    "fs": "2026-11-15"
   },
   {
@@ -193,6 +230,157 @@
    "fs": "2026-11-05"
   },
   {
+   "co": "ugl",
+   "t": "Project Engineer",
+   "loc": "Bennetts Green, Newcastle NSW",
+   "d": "2026-11-04",
+   "u": "https://pitchmeai.com/jobs/ugl/project-engineer-j9zeih7edn",
+   "lvl": "Mid",
+   "src": "PitchMeAI",
+   "jd": "Project Engineer at UGL\n\nUGL Industrials is seeking a qualified and experienced Project Engineer for their workshop in Bennetts Green, NSW. This permanent, full-time role involves working on Power Station assets across NSW, offering a Monday-Friday work week.\n\nYou will join a highly experienced team known for strong delivery and collaborative solutions with clients. This is a residential role, strongly encouraging local applicants from the Newcastle region.\n\nAbout The Role\n\nThe Project Engineer plays a crucial role in providing engineering and administrative coordination for project design, supply, installation, and testing. The core objective is to ensure projects are completed efficiently, cost-effectively, and in adherence to contractual agreements.\n\n- Assist Workshop and Project Managers in maintaining UGL Management System documentation compliance.\n- Generate and manage Inspection & Test Plans and Workshop Packages for internal approval and subsequent release.\n- Review and plan projects with management to clarify technical aspects and contractual obligations.\n- Serve as the primary technical contact for subcontractors and suppliers.\n- Provide expert engineering advice to subcontractors and suppliers.\n- Oversee the entire project from an engineering perspective, maintaining a flexible problem-solving approach.\n- Liaise directly with clients on all engineering and design-related matters.\n- Ensure timely availability of client-supplied \"Free Issued\" material to maintain project schedules.\n- Collaborate with Superintendents and Supervisors to ensure accurate and frequent updates of schedules and forecasted positions.\n- Generate and manage project schedules, cost reporting, and contract administration, providing regular updates and recommendations to management and key business partners.\n- Manage project scope, promptly detailing any changes, schedule impacts, and cost impacts to optimize returns.\n- Monitor work progress, identify workforce needs, and direct employees on alternative tasks in coordination with the Project Manager.\n- Support the Quality Manager/Lead with Inspection and Test Plans and project-specific procedures.\n- Ensure adherence to client contract requirements and UGL company procedures.\n- Assist Workshop and Project Managers with procurement of goods and services, collaborating closely with Procurement business partners.\n- Liaise with suppliers and subcontractors as directed.\n- Work with Superintendents and Supervisors to identify and manage risks and hazards, preventing incidents and injuries.\n- Assist in preparing monthly reports and attend client meetings.\n- Complete all administrative tasks for direct or indirect reports.\n- Ensure compliance with UGL record-keeping procedures and contract requirements.\n- Support the compilation and handover of work packs.\n- Assist with commissioning activities as needed.\n- Undertake various ad hoc projects, initiatives, and tasks as directed by Contract and Project Managers.\n\nRequired Qualifications And Education Requirements\n\n- Tertiary Engineering Qualification.\n- Minimum 3 years of Project Management experience in steel fabrication (essential).\n- Basic proficiency in Microsoft Project or Primavera.\n- Basic knowledge of welding processes (GTAW, FCAW, SAW).\n- Basic knowledge of AS 4458 and AS 3992 (preferred).\n- Strong Project Controls knowledge and delivery skills (Contract Administration, Forecasting, Schedule Development and Management).\n- Knowledge of AS9001 Quality Systems.\n-",
+   "sum": {
+    "about": "UGL Industrials needs a Project Engineer at its Bennetts Green workshop near Newcastle, delivering fabrication and installation projects for NSW power station assets.",
+    "type": "Permanent, full-time (Monday–Friday)",
+    "sal": "A$115,000 (as listed on PitchMeAI)",
+    "req": [
+     "Tertiary engineering qualification",
+     "3+ years project management in steel fabrication (essential)",
+     "Basic MS Project or Primavera skills",
+     "Basic welding process knowledge (GTAW, FCAW, SAW)",
+     "AS 4458 / AS 3992 knowledge preferred",
+     "Project controls: contracts, forecasting, scheduling",
+     "Driver's licence and leadership ability"
+    ],
+    "duties": [
+     "Prepare and manage ITPs and workshop packages",
+     "Act as technical contact for subcontractors and suppliers",
+     "Build and update project schedules and cost reports",
+     "Manage scope changes and their cost and schedule impact",
+     "Liaise with clients on engineering and design matters",
+     "Support procurement, handover work packs and commissioning"
+    ],
+    "kw": [
+     "Project Engineer",
+     "steel fabrication",
+     "Inspection and Test Plans",
+     "ITP",
+     "Primavera",
+     "MS Project",
+     "AS 4458",
+     "AS 3992",
+     "welding",
+     "power station",
+     "project controls",
+     "contract administration",
+     "commissioning",
+     "scheduling"
+    ],
+    "note": "Found on an aggregator (PitchMeAI) showing it posted about 2 days ago; check UGL careers before applying. Local Newcastle applicants preferred."
+   },
+   "fp": "project engineer|ugl|bennetts green|nsw",
+   "fs": "2026-11-04"
+  },
+  {
+   "co": "wood",
+   "t": "Mechanical Maintenance Planner",
+   "loc": "Lytton, Brisbane QLD",
+   "d": "2026-11-04",
+   "u": "https://to.indeed.com/aazfrc4pclsy",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "sum": {
+    "about": "Wood runs maintenance and project services for Ampol's Lytton Refinery under an alliance contract and needs a mechanical planner covering rotating and fixed equipment for one process area.",
+    "type": "Full-time",
+    "req": [
+     "Engineering degree/diploma or mechanical trade",
+     "Hands-on CMMS experience, SAP specifically",
+     "Planning experience in refinery or similar industry",
+     "Rotating and fixed asset knowledge",
+     "Strong written and verbal communication",
+     "Good MS Office skills"
+    ],
+    "duties": [
+     "Turn approved CMMS notifications into work orders",
+     "Inspect on site and write detailed work scopes",
+     "Build workpacks: hours, materials, vendors, permits",
+     "Reserve stock and specify non-stock parts",
+     "Run weekly planning and scheduling meetings",
+     "Update task lists and critical BOMs after jobs",
+     "Help control area R&M budgets"
+    ],
+    "ben": [
+     "Flexible working arrangements",
+     "Competitive remuneration"
+    ],
+    "kw": [
+     "maintenance planner",
+     "SAP PM",
+     "CMMS",
+     "work orders",
+     "workpacks",
+     "scoping",
+     "estimating",
+     "rotating equipment",
+     "fixed equipment",
+     "refinery",
+     "BOM",
+     "task lists",
+     "planning and scheduling",
+     "Ampol Lytton"
+    ]
+   },
+   "jd": "Wood has a collaborative maintenance contract with Ampol to deliver leading maintenance and project services to their Lytton Refinery.\n\nWe are recruiting for a Mechanical Maintenance Planner with rotating & fixed asset experience to join our team.\n\nThis role will support the Lead Planner with the ongoing development and implementation of various planning and quality processes, whilst assuming responsibility for scoping, estimating & planning all work in a designated process across site.\n\nThis is a great opportunity to progress and thrive by working collectively and making an active contribution to the team.\n\nApplicants must have full work rights in Australia to be considered for this role.\n\nWood's \"Operations\" APAC East business delivers brownfields engineering, procurement, construction, optimisation, and technical services to the Oil & Gas industry and enjoys long-term partnerships with some of the region's most prominent producers.\n\nWhat we can offer\n- Meaningful and interesting projects – critical energy infrastructure that powers Australia\n- Flexible working arrangements – balance work and life with ease\n- Commitment to Diversity and Inclusion – we welcome talent from all backgrounds.\n- Competitive remuneration package – get rewarded for your skills and expertise\n- Culture of Innovation and Collaboration – work with industry leading experts in a high-performance environment\n\nReview CMMS daily for approved notifications, creating work orders\nConduct site inspections to provide a detailed scope of work\nPopulate the work order & workpack with the tasks, discipline hours, materials, specialist vendor requirements, PMRs and other services required to execute the work\nMaintain integrity of the CMMS\nReserve all stock materials, identify part numbers and all information required for the purchase of non-stock items\nAttend/Chair the Weekly Planning & Scheduling meetings\nTake feedback on the work at the completion of the job and continually improve information for future work – Create job specific tasklists, update critical BOM's\nParticipate in the development & control of the R&M Area Budgets\nDemonstrate a pro-active role in identifying safety improvements\nProvide pro-active, constructive and innovate input which will enhance present practices.\n\nEssential\nDegree or diploma in Engineering or Mechanical trade qualification\nCMMS knowledge and demonstrated experience (SAP)\nDemonstrated experience within a similar industry or related industry workplace\nHighly effective verbal and written communication skills.\n\nHighly desirable\nHighly skilled in MS Suite Skills\nActively commits to being a OH&S Leader\nWork behaviours enhance the Company's reputation\nDemonstrates discipline expertise, integrity, and the ability to influence and challenge others to behave in ways consistent with the interest of the organisation.\n\nThe successful candidate will undergo medical and background checks.",
+   "fp": "mechanical maintenance planner|wood|lytton|qld",
+   "fs": "2026-11-04"
+  },
+  {
+   "co": "ugl",
+   "t": "Mid Term Scheduler",
+   "loc": "Perth WA",
+   "d": "2026-11-01",
+   "u": "https://to.indeed.com/aa4sc2zk2dk4",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "jd": "To support our ongoing operations and ensure optimal performance, UGL are seeking a skilled Mid Term Scheduler to join our team in Perth CBD. This role will commence in ASAP, on a casual basis for an estimated 12-month duration. You will be a local Perth, WA resident and work a 5/2 roster.\n\nThe successful candidate will play a pivotal role in providing technical leadership in the delivery of optimised Mid Term maintenance schedules and to support efficient delivery of routine maintenance, strategic maintenance campaign schedules and planned maintenance shutdowns. You will be required to be proficient in SAP, and have had exposure to Prometheus.\n\nKey responsibility areas:\nDevelop and manage detailed maintenance schedules using Computerised Management Maintenance Systems (CMMS).\nCoordinate and plan maintenance activities to ensure minimal disruption to plant operations.\nCollaborate with various departments to align maintenance schedules with production goals.\nUtilize SAP, Prometheus, Oracle, Primavera P6, MS Excel, and MS Project to develop and maintain schedules.\nMonitor and report on the progress of maintenance activities, ensuring adherence to schedules and budget constraints.\nProvide detailed and clear communication to all stakeholders regarding maintenance plans and activities.\nPrioritize safety and technical integrity in all scheduling activities.\n\nQualifications:\nTrade qualification in Mechanical, or equivalent.\nProficient in the use of Computerised Management Maintenance Systems (CMMS).\nExperience with SAP (preferred), Prometheus (preferred), Oracle, Primavera P6, MS Excel, and MS Project (e.g., P6).\nMinimum of 5 years of scheduling experience in a hydrocarbon facility or related industry workplace.\nHighly effective verbal and written communication skills.\nStrong interpersonal skills and excellent presentation abilities.\nDemonstrated ability to focus on safety, production, technical integrity, and budget management.\n\nWhat we offer\nCompetitive hourly rate and benefits package.\nMonday – Friday roster\nOpportunities for professional growth and development.\nA dynamic and supportive work environment.\nThe chance to work with a dedicated and skilled team in a leading LNG plant.\n\nReference - 269949. Discipline: Scheduler. Primary Location: Australia-WA-Port Hedland, Karratha & Pilbara.",
+   "sum": {
+    "about": "UGL needs a Mid Term Scheduler for maintenance and shutdown scheduling at a leading LNG plant, working from Perth.",
+    "type": "Casual, about 12 months",
+    "req": [
+     "Mechanical trade qualification or equivalent",
+     "Proficient with CMMS",
+     "SAP and Prometheus preferred; Primavera P6 and MS Project",
+     "5+ years scheduling in hydrocarbon facilities",
+     "Strong communication and presentation skills"
+    ],
+    "duties": [
+     "Build mid-term maintenance schedules in CMMS",
+     "Plan routine, campaign and shutdown maintenance",
+     "Align schedules with production goals",
+     "Track progress against schedule and budget",
+     "Communicate plans to stakeholders"
+    ],
+    "ben": [
+     "Competitive hourly rate",
+     "Monday–Friday roster"
+    ],
+    "kw": [
+     "maintenance scheduler",
+     "CMMS",
+     "SAP",
+     "Prometheus",
+     "Primavera P6",
+     "MS Project",
+     "shutdown planning",
+     "LNG",
+     "hydrocarbon",
+     "maintenance campaigns"
+    ],
+    "note": "Must be a local Perth resident on a 5/2 roster."
+   },
+   "fp": "mid term scheduler|ugl|perth|wa",
+   "fs": "2026-11-01"
+  },
+  {
    "co": "manildra",
    "t": "Mechanical Engineer",
    "loc": "Bomaderry (Nowra), NSW",
@@ -207,6 +395,51 @@
    "fs": "2026-10-31"
   },
   {
+   "co": "perdaman",
+   "t": "Manager – Ammonia",
+   "loc": "Karratha WA",
+   "d": "2026-10-30",
+   "u": "https://to.indeed.com/aa9vflpt2ypy",
+   "lvl": "Manager",
+   "src": "Indeed",
+   "sum": {
+    "about": "Perdaman's Project Ceres urea plant in Karratha needs a manager for the ammonia, refrigeration and site utility systems.",
+    "type": "Permanent, full-time",
+    "req": [
+     "Chemical engineering or related degree",
+     "Ammonia or refrigerant system certification (e.g. RETA) preferred",
+     "Process Safety Management or ammonia handling training",
+     "Industrial boiler operation and maintenance knowledge desirable",
+     "GMP awareness desirable"
+    ],
+    "duties": [
+     "Keep ammonia and refrigerant cooling systems running safely",
+     "Look after boilers, hot water, high-pressure water, chilled water and plant air",
+     "Inspect utility systems daily for safety and compliance",
+     "Plan and prioritise utility repairs and maintenance with production",
+     "Keep equipment history and repair records"
+    ],
+    "kw": [
+     "ammonia",
+     "refrigeration",
+     "boilers",
+     "chilled water",
+     "plant air",
+     "utilities",
+     "Process Safety Management",
+     "PSM",
+     "maintenance planning",
+     "urea plant",
+     "Project Ceres",
+     "equipment history",
+     "GMP"
+    ],
+    "note": "Start ASAP; enquiries to careers@perdaman.com."
+   },
+   "fp": "manager ammonia|perdaman|karratha|wa",
+   "fs": "2026-10-30"
+  },
+  {
    "co": "cleanaway",
    "t": "Reliability & Plant Maintenance Supervisor",
    "loc": "Western Sydney MRF, Rooty Hill NSW",
@@ -218,6 +451,69 @@
     "note": "Cleanaway careers site lists this as opened 28 Oct 2026, closing 6 Nov 2026."
    },
    "fp": "reliability plant maintenance supervisor|cleanaway|western sydney mrf|nsw",
+   "fs": "2026-10-29"
+  },
+  {
+   "co": "ugl",
+   "t": "Planning Manager",
+   "loc": "Tullamarine, Melbourne VIC",
+   "d": "2026-10-29",
+   "u": "https://to.indeed.com/aasqvvq7r4gq",
+   "lvl": "Manager",
+   "src": "Indeed",
+   "jd": "Lead Planning Across a Growing Victorian Utilities Portfolio\n\nUGL is seeking an experienced Planning Manager to lead planning activities across multiple electricity networks within our Victorian Utilities Operations & Maintenance team based in Tullamarine.\n\nReporting to the Operations Manager, you'll play a key role in planning, preparation and readiness of work across established and emerging client contracts. This is a leadership position responsible for driving planning standards, supporting planners within the team, and ensuring work is commercially sound, safe and ready for delivery.\n\nKey Responsibilities\nLead planning, scoping and work preparation activities across multiple programs.\nProvide oversight of estimates, work packs, permits, network access requirements and delivery readiness.\nManage planning resources, priorities and workload across the team.\nIdentify risks, constraints and opportunities to improve delivery outcomes.\nCoach and support planners while driving consistency and continuous improvement.\n\nAbout You\nWe're looking for a planning professional who understands the realities of delivering field-based utility work and can confidently influence outcomes across operations.\nIdeally you will have:\nExperience within the Electricity Supply Industry (ESI) is highly regarded\nExperience planning utility, electrical, construction or infrastructure works.\nStrong commercial and stakeholder management skills.\nExperience leading or mentoring planning teams.\nExperience with ERP, FSM or similar work management systems.\nCandidates from other utilities industries will also be considered, particularly those with experience managing complex field-based workforces, rosters, fatigue management requirements and subcontractor delivery models.\n\nWhy UGL?\nCompany paid salary continuance insurance\nLeadership role supporting a growing Victorian utilities business.\nOpportunity to influence planning standards and processes.\nExposure to major network clients and future growth opportunities.\nCareer development within UGL and the broader CIMIC Group.\n\nJob Reference: 269924\nDiscipline: Scheduler\nPrimary Location: Australia-VIC-Melbourne - Northern Suburbs\nWork Type: Full-time",
+   "sum": {
+    "about": "UGL wants a Planning Manager to lead work planning for several electricity network contracts in its Victorian utilities operations and maintenance team.",
+    "type": "Permanent, full-time",
+    "req": [
+     "Experience planning utility, electrical, construction or infrastructure works",
+     "Electricity Supply Industry background highly regarded",
+     "Experience leading or mentoring planning teams",
+     "Strong commercial and stakeholder management skills",
+     "ERP, FSM or similar work management system experience",
+     "Other utilities backgrounds with field workforces considered"
+    ],
+    "duties": [
+     "Lead planning, scoping and work preparation across programs",
+     "Oversee estimates, work packs, permits and network access",
+     "Manage planning resources, priorities and team workload",
+     "Identify delivery risks, constraints and improvements",
+     "Coach planners and drive consistent planning standards"
+    ],
+    "ben": [
+     "Company-paid salary continuance insurance",
+     "Career development across UGL and CIMIC Group"
+    ],
+    "kw": [
+     "planning manager",
+     "work preparation",
+     "scoping",
+     "estimates",
+     "work packs",
+     "permits",
+     "utilities",
+     "operations and maintenance",
+     "ERP",
+     "FSM",
+     "work management system",
+     "rostering",
+     "subcontractor management",
+     "continuous improvement"
+    ],
+    "note": "Focus is electricity network field work, so a planning background outside ESI is a stretch but other utilities are considered."
+   },
+   "fp": "planning manager|ugl|tullamarine|vic",
+   "fs": "2026-10-29"
+  },
+  {
+   "co": "ugl",
+   "t": "Senior Planner",
+   "loc": "Tullamarine, Melbourne VIC",
+   "d": "2026-10-29",
+   "u": "https://to.indeed.com/aa4d6hz2rh4n",
+   "lvl": "Senior",
+   "src": "Indeed",
+   "fp": "senior planner|ugl|tullamarine|vic",
    "fs": "2026-10-29"
   },
   {
@@ -274,6 +570,257 @@
    },
    "fp": "project mechanical engineer|nufarm|laverton north|vic",
    "fs": "2026-10-28"
+  },
+  {
+   "co": "worley",
+   "t": "Project Engineer or Senior Project Engineer",
+   "loc": "Melbourne VIC",
+   "d": "2026-10-28",
+   "u": "https://to.indeed.com/aa87twsycc7v",
+   "lvl": "Senior",
+   "src": "Indeed",
+   "jd": "Worley is seeking an experienced Project Engineer or Senior Project Engineer to join our Melbourne team on an initial 12-month contract, with a strong likelihood of extension.\nWorking across a diverse portfolio of projects, you'll play a key role in supporting project delivery from planning and design through to execution and close-out. This is an excellent opportunity to work with a high-performing team delivering technically challenging projects while building strong relationships with customers, contractors and multidisciplinary stakeholders.\nWhat You'll Do\n- Support the delivery of projects across all phases of execution.\n- Coordinate engineering, procurement, construction and commissioning activities.\n- Manage project scope, schedule, cost and risk to support successful project outcomes.\n- Work closely with customers, contractors and internal project teams.\n- Facilitate project meetings, design reviews and stakeholder engagements.\n- Monitor project performance and contribute to project reporting and forecasting.\n- Promote safe, efficient and high-quality project delivery.\nWhat You'll Bring\n- Degree qualification in Engineering or a related discipline.\n- Demonstrated experience in a Senior Project Engineer or similar project delivery role.\n- Experience delivering projects within onshore energy sector.\n- Strong understanding of project delivery across studies, FEED, detailed design, construction and commissioning.\n- Excellent stakeholder management and communication skills.\n- Ability to work effectively within multidisciplinary project teams.\n- A proactive approach to problem-solving and project execution.\nWhy You Should Apply\n- Initial 12-month contract with strong potential for extension.\n- Opportunity to work on a diverse range of projects and industries.\n- Collaborative and supportive team environment.\n- Join a global company delivering sustainable change across the energy, chemicals and resources sectors.",
+   "sum": {
+    "about": "Worley's Melbourne team needs a project engineer or senior project engineer to deliver onshore energy projects from planning through execution and close-out.",
+    "type": "12-month contract, likely extension",
+    "req": [
+     "Engineering degree",
+     "Senior project engineer or similar delivery experience",
+     "Onshore energy-sector projects",
+     "Studies, FEED, detailed design, construction and commissioning",
+     "Strong stakeholder management"
+    ],
+    "duties": [
+     "Coordinate engineering, procurement, construction and commissioning",
+     "Manage scope, schedule, cost and risk",
+     "Run project meetings and design reviews",
+     "Report on and forecast project performance",
+     "Work with customers, contractors and multidisciplinary teams"
+    ],
+    "ben": [
+     "Likely contract extension",
+     "Diverse projects and industries",
+     "Global energy, chemicals and resources company"
+    ],
+    "kw": [
+     "Project engineering",
+     "EPC",
+     "FEED",
+     "Detailed design",
+     "Procurement",
+     "Construction",
+     "Commissioning",
+     "Scope, schedule, cost",
+     "Risk",
+     "Reporting",
+     "Onshore energy"
+    ]
+   },
+   "fp": "project engineer or senior project engineer|worley|melbourne|vic",
+   "fs": "2026-10-28"
+  },
+  {
+   "co": "monadelphous",
+   "t": "Project Engineer",
+   "loc": "Perth WA",
+   "d": "2026-10-27",
+   "u": "https://to.indeed.com/aagj4h4wgbsv",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "sum": {
+    "about": "Monadelphous' maintenance and industrial services branch in Bunbury wants a project engineer to support projects at several South West WA sites.",
+    "type": "Permanent",
+    "req": [
+     "Experience in a similar project engineer role, ideally mining",
+     "On-site experience",
+     "Strong problem solving and technical knowledge",
+     "Good written and verbal communication",
+     "Australian work rights"
+    ],
+    "duties": [
+     "Prepare RFQs, review quotes and handle technical queries",
+     "Check internal and subcontractor quality documents",
+     "Compile work packs and HSE/quality documents",
+     "Interpret drawings, standards and client procedures",
+     "Support site supervisors and crews with planning and issues"
+    ],
+    "ben": [
+     "Monday–Friday in Bunbury with some site travel",
+     "Yearly salary reviews",
+     "Discounted health insurance and car hire"
+    ],
+    "kw": [
+     "Project Engineer",
+     "maintenance",
+     "industrial services",
+     "RFQ",
+     "work packs",
+     "quality documentation",
+     "drawings",
+     "subcontractors",
+     "shutdowns",
+     "mining",
+     "alumina",
+     "Bunbury"
+    ]
+   },
+   "jd": "Ref # 300061428. Region: Perth, WA, South West, WA. Classification: Professionals. Date Posted: 27-Oct-2026\n\nMonadelphous is seeking interest from an experienced Project Engineer to join our team in the South West Region of WA, supporting our Maintenance and Industrial Services Division. This role will support the South West branch across various sites.\n\nWorking with Monadelphous offers many benefits, some of which include:\nTake advantage of the South West lifestyle with a Monday to Friday role based out of Bunbury, with occasional site-based roster or travel requirements\nLong term permanent opportunity with yearly salary reviews\nOpportunity to contribute to complex Projects\nOn the job mentoring and coaching\nInternal transfer and secondment opportunities within the business\nAccess to discounted health insurance, car hire, hotels and Microsoft 365 for your home\n\nKey Responsibilities:\nBuild and foster positive relationships with key stakeholders\nReview of internal and subcontractor quality documentation\nDevelopment of RFQ's, review of quotations, manage technical queries\nCompile work packs, have input into HSE and quality documentation\nInterpret drawings, standards, and client procedures\nProvide occasional on-site support to supervisors and crews, assisting with planning, execution and resolution of project-related issues.\n\nWhat you'll bring:\nExperience in a similar role, ideally in a mining environment\nPrevious on-site experience\nDemonstrated problem solving ability\nStrong technical knowledge with an ability to influence scope development and adapt to changing conditions\nExcellent written and verbal communication skills paired with strong interpersonal skills\nProof of right to work in Australia\n\nLife at Monadelphous\nThere's lots to get involved in, celebratory or cultural events and so much more. We work hard to make Monadelphous a truly great place to work.\nWe celebrate our diversity and shared values and are committed to inclusion and equal opportunities for all. We're committed to hiring locally, encourage people of all diverse backgrounds to apply and strongly encourage women and First Nations people to submit an application\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.\nOur Maintenance and Industrial Services division specialises in providing comprehensive, multidisciplinary maintenance and improvement solutions for customers across Australia and internationally, through a network of supporting workshops and operations in key regional areas, within the resources, energy and industrial sectors. Our expertise encompasses a wide range of services including the planning, management and execution of mechanical and electrical maintenance services, shutdowns, civil and infrastructure works, fixed plant maintenance services, access solutions, specialist coatings and rail maintenance services.\nWe have been part of the Bunbury and surrounding community for more than 10 years, proud to be providing jobs for the local region in gold, lithium and alumina projects.",
+   "fp": "project engineer|monadelphous|perth|wa",
+   "fs": "2026-10-27"
+  },
+  {
+   "co": "coogee",
+   "t": "Senior Process Engineer",
+   "loc": "Lytton, Brisbane QLD",
+   "d": "2026-10-27",
+   "u": "https://to.indeed.com/aafywqlzjvsd",
+   "lvl": "Senior",
+   "src": "Indeed",
+   "jd": "Posted: 27/10/2026. Closing Date: 24/11/2026. Job Type: Permanent - Full Time. Location: Lytton QLD. Job Category: Engineering.\nWhy Join Coogee: Founded in 1971, Coogee is a team of passionate professionals delivering high-quality industrial, agricultural, and mineral processing chemicals across Australia and internationally. With expanding operations in WA, Queensland, New South Wales, and Victoria, and continued investment in new projects and capabilities, Coogee is experiencing strong growth.\nAt Coogee, we're looking for an experienced Senior Process Engineer to become a key technical leader within our Queensland Chlor Alkali operations. This role offers the opportunity to apply your process engineering expertise across plant operations, continuous improvement initiatives and capital projects, helping to optimise safety, reliability and performance across a critical manufacturing facility.\nAbout the Role\nReporting to the Plant Manager, you will be a key member of the Queensland Management Team, responsible for ensuring safe, reliable and sustainable plant operations while providing process engineering expertise and supporting the successful delivery of capital projects from concept through to commissioning.\nKey Responsibilities:\nProvide process engineering support and technical leadership across manufacturing operations.\nLead process safety initiatives and Management of Change (MOC) activities.\nProvide guidance on engineering standards, compliance requirements, and industry best practice.\nCoach and mentor engineers and operational personnel to support capability development.\nDrive troubleshooting and resolution of complex process issues.\nLead capital and operational improvement projects from feasibility through to execution and commissioning.\nDevelop business cases, project scopes, budgets, schedules, and capital approval documentation.\nManage multidisciplinary project teams, contractors, consultants, and vendors.\nMonitor project performance, ensuring delivery against safety, quality, cost, and schedule objectives.\nIdentify and manage project risks while maintaining stakeholder engagement throughout the project lifecycle.\nAbout You\nYou are a technically strong Chemical Engineer with proven experience leading both plant improvement initiatives and capital projects in a complex industrial environment.\nEssential Skills & Experience\nDegree qualification in Chemical Engineering.\nMinimum 10 years' engineering experience within chemical manufacturing, petrochemical, mineral processing, or other heavy industrial environments.\nStrong understanding of process engineering principles and process safety management.\nExperience leading risk assessments including HAZID, HAZOP, LOPA and similar methodologies.\nDemonstrated project management experience, including capital project delivery from feasibility through commissioning.\nProven ability to manage contractors, consultants, and cross-functional teams.\nDesirable: Experience within chlor-alkali, chemical manufacturing, or dangerous goods operations. Exposure to Major Hazard Facility (MHF) regulations, Safety Case development. RPEQ accreditation or eligibility to obtain.\nWhat We Offer: Competitive annual salary and financial incentives; Company Superannuation including Income Protection; Company Paid Parental Leave; Annual fitness reimbursement; Free annual flu vaccinations and skin checks; Employee Assistance Program (EAP).\nTo apply for this position, you must have the legal right to live and work in",
+   "sum": {
+    "about": "Coogee's Lytton chlor-alkali plant needs a senior process engineer covering plant support, process safety and capital projects.",
+    "type": "Permanent, full-time",
+    "req": [
+     "Chemical engineering degree",
+     "10+ years in chemical, petrochemical or heavy industry",
+     "HAZID, HAZOP and LOPA leadership",
+     "Capital project delivery to commissioning",
+     "MHF / chlor-alkali experience desirable",
+     "RPEQ or eligible"
+    ],
+    "duties": [
+     "Provide process engineering leadership",
+     "Lead process safety and MOC",
+     "Troubleshoot complex process issues",
+     "Lead capital projects from feasibility to commissioning",
+     "Prepare business cases, budgets and schedules",
+     "Manage contractors and vendors"
+    ],
+    "ben": [
+     "Financial incentives",
+     "Paid parental leave",
+     "Fitness reimbursement"
+    ],
+    "kw": [
+     "chlor-alkali",
+     "process safety",
+     "MOC",
+     "HAZOP",
+     "LOPA",
+     "capital projects",
+     "commissioning",
+     "Major Hazard Facility",
+     "business case",
+     "RPEQ"
+    ],
+    "note": "Asks for a chemical engineering degree; closes 24 Nov 2026."
+   },
+   "fp": "senior process engineer|coogee|lytton|qld",
+   "fs": "2026-10-27"
+  },
+  {
+   "co": "monadelphous",
+   "t": "Mechanical Supervisor",
+   "loc": "Perth WA",
+   "d": "2026-10-27",
+   "u": "https://to.indeed.com/aazmtnykxfhs",
+   "lvl": "Lead",
+   "src": "Indeed",
+   "fp": "mechanical supervisor|monadelphous|perth|wa",
+   "fs": "2026-10-27"
+  },
+  {
+   "co": "monadelphous",
+   "t": "Offshore Mechanical Coordinator",
+   "loc": "Perth WA",
+   "d": "2026-10-23",
+   "u": "https://to.indeed.com/aah8rgyrcrcc",
+   "lvl": "Mid / lead",
+   "src": "Indeed",
+   "jd": "Ref # 300060801. Region: Perth, WA. Classification: Trades Supervision. Date Posted: 22-Oct-2026\n\nJoin Monadelphous and play a key role in delivering major offshore shutdowns and maintenance campaigns across some of Australia's most significant energy assets. With over 30 years of success and a workforce of more than 5,000 skilled professionals, Monadelphous offers the opportunity to build a rewarding career while working alongside industry experts.\n\nAbout the Role\nBased in our Perth office, you'll act as the critical link between clients, offshore operations teams, subcontractors and internal delivery personnel to ensure the safe and successful execution of offshore mechanical maintenance and shutdown activities. Regular offshore travel will form part of this role.\n\nKey Responsibilities\nCoordinate offshore mechanical maintenance, shutdown and campaign activities.\nDevelop and review work packs, job plans, risk assessments and execution documentation.\nSupport workforce and subcontractor planning to ensure project readiness.\nCoordinate materials, specialist equipment and vendor services.\nMonitor shutdown progress and provide ongoing execution support.\nDeliver technical guidance and mechanical expertise to offshore teams.\nUtilise SAP and maintenance systems to manage work orders and reporting.\nChampion a strong safety culture in line with Monadelphous values.\n\nWhat You'll Bring\nMechanical trade qualification, engineering qualification or equivalent industry experience.\nStrong offshore maintenance experience within oil & gas.\nProven experience coordinating shutdowns, turnarounds or campaign maintenance activities.\nSolid understanding of maintenance planning and work pack development.\nExperience using SAP or similar CMMS systems.\nStrong stakeholder management and team coordination skills.\nAbility to travel offshore as required.\nOffshore certifications such as BOSIET, HUET, MIST and MSIC are highly regarded.\n\nAt Monadelphous, we're committed to creating an inclusive workplace where everyone has the opportunity to succeed. If you're a seasoned offshore maintenance professional looking to take the next step in your career, we'd love to hear from you.\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.",
+   "sum": {
+    "about": "Perth-based Monadelphous role coordinating offshore mechanical maintenance and shutdown campaigns on major oil and gas assets, with regular offshore travel.",
+    "req": [
+     "Mechanical trade or engineering qualification, or equivalent experience",
+     "Strong offshore oil and gas maintenance experience",
+     "Proven shutdown, turnaround or campaign coordination",
+     "Good grasp of maintenance planning and work packs",
+     "SAP or similar CMMS experience",
+     "BOSIET, HUET, MIST and MSIC highly regarded"
+    ],
+    "duties": [
+     "Coordinate offshore mechanical maintenance and shutdown activities",
+     "Prepare and review work packs, job plans and risk assessments",
+     "Support workforce and subcontractor planning for readiness",
+     "Coordinate materials, specialist equipment and vendors",
+     "Monitor shutdown progress and support execution",
+     "Manage work orders and reporting in SAP"
+    ],
+    "kw": [
+     "offshore",
+     "mechanical maintenance",
+     "shutdown",
+     "turnaround",
+     "campaign maintenance",
+     "work packs",
+     "job plans",
+     "risk assessment",
+     "SAP",
+     "CMMS",
+     "maintenance planning",
+     "subcontractor coordination",
+     "oil and gas",
+     "BOSIET",
+     "HUET"
+    ]
+   },
+   "fp": "offshore mechanical coordinator|monadelphous|perth|wa",
+   "fs": "2026-10-23"
+  },
+  {
+   "co": "clough",
+   "t": "SMP Supervisor",
+   "loc": "Perth WA",
+   "d": "2026-10-23",
+   "u": "https://to.indeed.com/aabfkrtsfmzp",
+   "lvl": "Lead",
+   "src": "Indeed",
+   "sum": {
+    "about": "Clough (with Saipem) needs a site SMP supervisor on the Project Ceres urea plant build in Karratha, working a 19:9 FIFO roster from Perth.",
+    "req": [
+     "10+ years in a supervisory role",
+     "Supervising structural, mechanical and piping work, ideally oil and gas",
+     "Strong knowledge of SMP systems, safety and standards",
+     "Leadership and communication skills",
+     "Able to work 19:9 rotation to Karratha"
+    ],
+    "duties": [
+     "Plan and supervise SMP installation and maintenance",
+     "Enforce safety, quality and company procedures",
+     "Lead a team of technicians",
+     "Track progress and fix issues to hold schedule and budget",
+     "Run inspections and quality checks"
+    ],
+    "ben": [
+     "Wellbeing programs and EAP",
+     "Discounts on health insurance and salary packaging"
+    ],
+    "kw": [
+     "SMP Supervisor",
+     "structural mechanical piping",
+     "installation",
+     "urea plant",
+     "Project Ceres",
+     "construction",
+     "quality control",
+     "inspections",
+     "supervision",
+     "19:9 roster",
+     "Karratha"
+    ]
+   },
+   "fp": "smp supervisor|clough|perth|wa",
+   "fs": "2026-10-23"
   },
   {
    "co": "cleanaway",
@@ -366,20 +913,6 @@
    "src": "Indeed",
    "fp": "senior engineer i cqv drug product engineering|moderna|melbourne|vic",
    "fs": "2026-11-04"
-  },
-  {
-   "co": "ldc",
-   "t": "Maintenance Planner",
-   "loc": "Moree NSW",
-   "d": "2026-11-09",
-   "u": "https://to.indeed.com/aa4t7vnjqs2l",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Louis Dreyfus Company",
-   "sf": 25,
-   "sw": "Oilseed crushing plant",
-   "fp": "maintenance planner|ldc|moree|nsw",
-   "fs": "2026-11-09"
   },
   {
    "co": "embedded",
@@ -951,34 +1484,6 @@
    "fs": "2026-10-30"
   },
   {
-   "co": "civmec",
-   "t": "Project Engineer SMP (contract)",
-   "loc": "South West WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aan78y7dwllr",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Civmec",
-   "sf": 17,
-   "sw": "SMP construction and shutdowns",
-   "fp": "project engineer smp|civmec|south west|wa",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "civmec",
-   "t": "Senior Project Engineer",
-   "loc": "South West WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aaygqrw2tnnx",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "cn": "Civmec",
-   "sf": 17,
-   "sw": "SMP construction and shutdowns",
-   "fp": "senior project engineer|civmec|south west|wa",
-   "fs": "2026-10-27"
-  },
-  {
    "co": "kraftheinz",
    "cn": "Kraft Heinz",
    "sf": 17,
@@ -1217,6 +1722,20 @@
    "fs": "2026-10-28"
   },
   {
+   "co": "tomra",
+   "cn": "TOMRA Food",
+   "sf": 15,
+   "sw": "Food processing equipment",
+   "t": "Project Solutions Engineer",
+   "loc": "Tullamarine, Melbourne VIC",
+   "d": "2026-11-29",
+   "u": "https://www.seek.com.au/job/96178113",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "project solutions engineer|tomra|tullamarine|vic",
+   "fs": "2026-11-29"
+  },
+  {
    "co": "orchardhro",
    "cn": "Orchard HRO (recruiter)",
    "sf": 15,
@@ -1285,20 +1804,6 @@
    "fs": "2026-11-22"
   },
   {
-   "co": "downer",
-   "t": "Project Engineer - Maintenance",
-   "loc": "Melbourne VIC",
-   "d": "2026-11-18",
-   "u": "https://to.indeed.com/aasz6h7trkmj",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Downer Group",
-   "sf": null,
-   "sw": null,
-   "fp": "project engineer maintenance|downer|melbourne|vic",
-   "fs": "2026-11-18"
-  },
-  {
    "co": "bega",
    "t": "Reliability Engineer",
    "loc": "Port Melbourne VIC",
@@ -1314,6 +1819,20 @@
    },
    "fp": "reliability engineer|bega|port melbourne|vic",
    "fs": "2026-11-19"
+  },
+  {
+   "co": "downer",
+   "t": "Project Engineer - Maintenance",
+   "loc": "Melbourne VIC",
+   "d": "2026-11-18",
+   "u": "https://to.indeed.com/aasz6h7trkmj",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "cn": "Downer Group",
+   "sf": null,
+   "sw": null,
+   "fp": "project engineer maintenance|downer|melbourne|vic",
+   "fs": "2026-11-18"
   },
   {
    "co": "interquip",
@@ -1353,28 +1872,6 @@
    },
    "fp": "senior project engineer|gough|port kembla|nsw",
    "fs": "2026-11-17"
-  },
-  {
-   "co": "wood",
-   "t": "Project Engineer",
-   "loc": "Broadmeadows, Melbourne VIC",
-   "d": "2026-11-15",
-   "u": "https://to.indeed.com/aa4kt7kdmc4w",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "fp": "project engineer|wood|broadmeadows|vic",
-   "fs": "2026-11-15"
-  },
-  {
-   "co": "aurecon",
-   "t": "Mechanical/ Piping Engineer",
-   "loc": "Greater Adelaide SA",
-   "d": "2026-11-06",
-   "u": "https://to.indeed.com/aaj2j2vbtz4m",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "fp": "mechanical piping engineer|aurecon|greater adelaide|sa",
-   "fs": "2026-11-06"
   },
   {
    "co": "ansto",
@@ -1451,6 +1948,17 @@
    },
    "fp": "engineering maintenance manager|sunset|pakenham|vic",
    "fs": "2026-11-07"
+  },
+  {
+   "co": "aurecon",
+   "t": "Mechanical/ Piping Engineer",
+   "loc": "Greater Adelaide SA",
+   "d": "2026-11-06",
+   "u": "https://to.indeed.com/aaj2j2vbtz4m",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "fp": "mechanical piping engineer|aurecon|greater adelaide|sa",
+   "fs": "2026-11-06"
   },
   {
    "co": "bega",
@@ -1602,157 +2110,6 @@
    "fs": "2026-11-05"
   },
   {
-   "co": "ugl",
-   "t": "Project Engineer",
-   "loc": "Bennetts Green, Newcastle NSW",
-   "d": "2026-11-04",
-   "u": "https://pitchmeai.com/jobs/ugl/project-engineer-j9zeih7edn",
-   "lvl": "Mid",
-   "src": "PitchMeAI",
-   "jd": "Project Engineer at UGL\n\nUGL Industrials is seeking a qualified and experienced Project Engineer for their workshop in Bennetts Green, NSW. This permanent, full-time role involves working on Power Station assets across NSW, offering a Monday-Friday work week.\n\nYou will join a highly experienced team known for strong delivery and collaborative solutions with clients. This is a residential role, strongly encouraging local applicants from the Newcastle region.\n\nAbout The Role\n\nThe Project Engineer plays a crucial role in providing engineering and administrative coordination for project design, supply, installation, and testing. The core objective is to ensure projects are completed efficiently, cost-effectively, and in adherence to contractual agreements.\n\n- Assist Workshop and Project Managers in maintaining UGL Management System documentation compliance.\n- Generate and manage Inspection & Test Plans and Workshop Packages for internal approval and subsequent release.\n- Review and plan projects with management to clarify technical aspects and contractual obligations.\n- Serve as the primary technical contact for subcontractors and suppliers.\n- Provide expert engineering advice to subcontractors and suppliers.\n- Oversee the entire project from an engineering perspective, maintaining a flexible problem-solving approach.\n- Liaise directly with clients on all engineering and design-related matters.\n- Ensure timely availability of client-supplied \"Free Issued\" material to maintain project schedules.\n- Collaborate with Superintendents and Supervisors to ensure accurate and frequent updates of schedules and forecasted positions.\n- Generate and manage project schedules, cost reporting, and contract administration, providing regular updates and recommendations to management and key business partners.\n- Manage project scope, promptly detailing any changes, schedule impacts, and cost impacts to optimize returns.\n- Monitor work progress, identify workforce needs, and direct employees on alternative tasks in coordination with the Project Manager.\n- Support the Quality Manager/Lead with Inspection and Test Plans and project-specific procedures.\n- Ensure adherence to client contract requirements and UGL company procedures.\n- Assist Workshop and Project Managers with procurement of goods and services, collaborating closely with Procurement business partners.\n- Liaise with suppliers and subcontractors as directed.\n- Work with Superintendents and Supervisors to identify and manage risks and hazards, preventing incidents and injuries.\n- Assist in preparing monthly reports and attend client meetings.\n- Complete all administrative tasks for direct or indirect reports.\n- Ensure compliance with UGL record-keeping procedures and contract requirements.\n- Support the compilation and handover of work packs.\n- Assist with commissioning activities as needed.\n- Undertake various ad hoc projects, initiatives, and tasks as directed by Contract and Project Managers.\n\nRequired Qualifications And Education Requirements\n\n- Tertiary Engineering Qualification.\n- Minimum 3 years of Project Management experience in steel fabrication (essential).\n- Basic proficiency in Microsoft Project or Primavera.\n- Basic knowledge of welding processes (GTAW, FCAW, SAW).\n- Basic knowledge of AS 4458 and AS 3992 (preferred).\n- Strong Project Controls knowledge and delivery skills (Contract Administration, Forecasting, Schedule Development and Management).\n- Knowledge of AS9001 Quality Systems.\n-",
-   "sum": {
-    "about": "UGL Industrials needs a Project Engineer at its Bennetts Green workshop near Newcastle, delivering fabrication and installation projects for NSW power station assets.",
-    "type": "Permanent, full-time (Monday–Friday)",
-    "sal": "A$115,000 (as listed on PitchMeAI)",
-    "req": [
-     "Tertiary engineering qualification",
-     "3+ years project management in steel fabrication (essential)",
-     "Basic MS Project or Primavera skills",
-     "Basic welding process knowledge (GTAW, FCAW, SAW)",
-     "AS 4458 / AS 3992 knowledge preferred",
-     "Project controls: contracts, forecasting, scheduling",
-     "Driver's licence and leadership ability"
-    ],
-    "duties": [
-     "Prepare and manage ITPs and workshop packages",
-     "Act as technical contact for subcontractors and suppliers",
-     "Build and update project schedules and cost reports",
-     "Manage scope changes and their cost and schedule impact",
-     "Liaise with clients on engineering and design matters",
-     "Support procurement, handover work packs and commissioning"
-    ],
-    "kw": [
-     "Project Engineer",
-     "steel fabrication",
-     "Inspection and Test Plans",
-     "ITP",
-     "Primavera",
-     "MS Project",
-     "AS 4458",
-     "AS 3992",
-     "welding",
-     "power station",
-     "project controls",
-     "contract administration",
-     "commissioning",
-     "scheduling"
-    ],
-    "note": "Found on an aggregator (PitchMeAI) showing it posted about 2 days ago; check UGL careers before applying. Local Newcastle applicants preferred."
-   },
-   "fp": "project engineer|ugl|bennetts green|nsw",
-   "fs": "2026-11-04"
-  },
-  {
-   "co": "wood",
-   "t": "Mechanical Maintenance Planner",
-   "loc": "Lytton, Brisbane QLD",
-   "d": "2026-11-04",
-   "u": "https://to.indeed.com/aazfrc4pclsy",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "sum": {
-    "about": "Wood runs maintenance and project services for Ampol's Lytton Refinery under an alliance contract and needs a mechanical planner covering rotating and fixed equipment for one process area.",
-    "type": "Full-time",
-    "req": [
-     "Engineering degree/diploma or mechanical trade",
-     "Hands-on CMMS experience, SAP specifically",
-     "Planning experience in refinery or similar industry",
-     "Rotating and fixed asset knowledge",
-     "Strong written and verbal communication",
-     "Good MS Office skills"
-    ],
-    "duties": [
-     "Turn approved CMMS notifications into work orders",
-     "Inspect on site and write detailed work scopes",
-     "Build workpacks: hours, materials, vendors, permits",
-     "Reserve stock and specify non-stock parts",
-     "Run weekly planning and scheduling meetings",
-     "Update task lists and critical BOMs after jobs",
-     "Help control area R&M budgets"
-    ],
-    "ben": [
-     "Flexible working arrangements",
-     "Competitive remuneration"
-    ],
-    "kw": [
-     "maintenance planner",
-     "SAP PM",
-     "CMMS",
-     "work orders",
-     "workpacks",
-     "scoping",
-     "estimating",
-     "rotating equipment",
-     "fixed equipment",
-     "refinery",
-     "BOM",
-     "task lists",
-     "planning and scheduling",
-     "Ampol Lytton"
-    ]
-   },
-   "jd": "Wood has a collaborative maintenance contract with Ampol to deliver leading maintenance and project services to their Lytton Refinery.\n\nWe are recruiting for a Mechanical Maintenance Planner with rotating & fixed asset experience to join our team.\n\nThis role will support the Lead Planner with the ongoing development and implementation of various planning and quality processes, whilst assuming responsibility for scoping, estimating & planning all work in a designated process across site.\n\nThis is a great opportunity to progress and thrive by working collectively and making an active contribution to the team.\n\nApplicants must have full work rights in Australia to be considered for this role.\n\nWood's \"Operations\" APAC East business delivers brownfields engineering, procurement, construction, optimisation, and technical services to the Oil & Gas industry and enjoys long-term partnerships with some of the region's most prominent producers.\n\nWhat we can offer\n- Meaningful and interesting projects – critical energy infrastructure that powers Australia\n- Flexible working arrangements – balance work and life with ease\n- Commitment to Diversity and Inclusion – we welcome talent from all backgrounds.\n- Competitive remuneration package – get rewarded for your skills and expertise\n- Culture of Innovation and Collaboration – work with industry leading experts in a high-performance environment\n\nReview CMMS daily for approved notifications, creating work orders\nConduct site inspections to provide a detailed scope of work\nPopulate the work order & workpack with the tasks, discipline hours, materials, specialist vendor requirements, PMRs and other services required to execute the work\nMaintain integrity of the CMMS\nReserve all stock materials, identify part numbers and all information required for the purchase of non-stock items\nAttend/Chair the Weekly Planning & Scheduling meetings\nTake feedback on the work at the completion of the job and continually improve information for future work – Create job specific tasklists, update critical BOM's\nParticipate in the development & control of the R&M Area Budgets\nDemonstrate a pro-active role in identifying safety improvements\nProvide pro-active, constructive and innovate input which will enhance present practices.\n\nEssential\nDegree or diploma in Engineering or Mechanical trade qualification\nCMMS knowledge and demonstrated experience (SAP)\nDemonstrated experience within a similar industry or related industry workplace\nHighly effective verbal and written communication skills.\n\nHighly desirable\nHighly skilled in MS Suite Skills\nActively commits to being a OH&S Leader\nWork behaviours enhance the Company's reputation\nDemonstrates discipline expertise, integrity, and the ability to influence and challenge others to behave in ways consistent with the interest of the organisation.\n\nThe successful candidate will undergo medical and background checks.",
-   "fp": "mechanical maintenance planner|wood|lytton|qld",
-   "fs": "2026-11-04"
-  },
-  {
-   "co": "ugl",
-   "t": "Mid Term Scheduler",
-   "loc": "Perth WA",
-   "d": "2026-11-01",
-   "u": "https://to.indeed.com/aa4sc2zk2dk4",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "jd": "To support our ongoing operations and ensure optimal performance, UGL are seeking a skilled Mid Term Scheduler to join our team in Perth CBD. This role will commence in ASAP, on a casual basis for an estimated 12-month duration. You will be a local Perth, WA resident and work a 5/2 roster.\n\nThe successful candidate will play a pivotal role in providing technical leadership in the delivery of optimised Mid Term maintenance schedules and to support efficient delivery of routine maintenance, strategic maintenance campaign schedules and planned maintenance shutdowns. You will be required to be proficient in SAP, and have had exposure to Prometheus.\n\nKey responsibility areas:\nDevelop and manage detailed maintenance schedules using Computerised Management Maintenance Systems (CMMS).\nCoordinate and plan maintenance activities to ensure minimal disruption to plant operations.\nCollaborate with various departments to align maintenance schedules with production goals.\nUtilize SAP, Prometheus, Oracle, Primavera P6, MS Excel, and MS Project to develop and maintain schedules.\nMonitor and report on the progress of maintenance activities, ensuring adherence to schedules and budget constraints.\nProvide detailed and clear communication to all stakeholders regarding maintenance plans and activities.\nPrioritize safety and technical integrity in all scheduling activities.\n\nQualifications:\nTrade qualification in Mechanical, or equivalent.\nProficient in the use of Computerised Management Maintenance Systems (CMMS).\nExperience with SAP (preferred), Prometheus (preferred), Oracle, Primavera P6, MS Excel, and MS Project (e.g., P6).\nMinimum of 5 years of scheduling experience in a hydrocarbon facility or related industry workplace.\nHighly effective verbal and written communication skills.\nStrong interpersonal skills and excellent presentation abilities.\nDemonstrated ability to focus on safety, production, technical integrity, and budget management.\n\nWhat we offer\nCompetitive hourly rate and benefits package.\nMonday – Friday roster\nOpportunities for professional growth and development.\nA dynamic and supportive work environment.\nThe chance to work with a dedicated and skilled team in a leading LNG plant.\n\nReference - 269949. Discipline: Scheduler. Primary Location: Australia-WA-Port Hedland, Karratha & Pilbara.",
-   "sum": {
-    "about": "UGL needs a Mid Term Scheduler for maintenance and shutdown scheduling at a leading LNG plant, working from Perth.",
-    "type": "Casual, about 12 months",
-    "req": [
-     "Mechanical trade qualification or equivalent",
-     "Proficient with CMMS",
-     "SAP and Prometheus preferred; Primavera P6 and MS Project",
-     "5+ years scheduling in hydrocarbon facilities",
-     "Strong communication and presentation skills"
-    ],
-    "duties": [
-     "Build mid-term maintenance schedules in CMMS",
-     "Plan routine, campaign and shutdown maintenance",
-     "Align schedules with production goals",
-     "Track progress against schedule and budget",
-     "Communicate plans to stakeholders"
-    ],
-    "ben": [
-     "Competitive hourly rate",
-     "Monday–Friday roster"
-    ],
-    "kw": [
-     "maintenance scheduler",
-     "CMMS",
-     "SAP",
-     "Prometheus",
-     "Primavera P6",
-     "MS Project",
-     "shutdown planning",
-     "LNG",
-     "hydrocarbon",
-     "maintenance campaigns"
-    ],
-    "note": "Must be a local Perth resident on a 5/2 roster."
-   },
-   "fp": "mid term scheduler|ugl|perth|wa",
-   "fs": "2026-11-01"
-  },
-  {
    "co": "babbage",
    "cn": "Babbage (recruiter)",
    "sf": 15,
@@ -1768,51 +2125,6 @@
    },
    "fp": "process project engineer|babbage|melbourne|vic",
    "fs": "2026-11-01"
-  },
-  {
-   "co": "perdaman",
-   "t": "Manager – Ammonia",
-   "loc": "Karratha WA",
-   "d": "2026-10-30",
-   "u": "https://to.indeed.com/aa9vflpt2ypy",
-   "lvl": "Manager",
-   "src": "Indeed",
-   "sum": {
-    "about": "Perdaman's Project Ceres urea plant in Karratha needs a manager for the ammonia, refrigeration and site utility systems.",
-    "type": "Permanent, full-time",
-    "req": [
-     "Chemical engineering or related degree",
-     "Ammonia or refrigerant system certification (e.g. RETA) preferred",
-     "Process Safety Management or ammonia handling training",
-     "Industrial boiler operation and maintenance knowledge desirable",
-     "GMP awareness desirable"
-    ],
-    "duties": [
-     "Keep ammonia and refrigerant cooling systems running safely",
-     "Look after boilers, hot water, high-pressure water, chilled water and plant air",
-     "Inspect utility systems daily for safety and compliance",
-     "Plan and prioritise utility repairs and maintenance with production",
-     "Keep equipment history and repair records"
-    ],
-    "kw": [
-     "ammonia",
-     "refrigeration",
-     "boilers",
-     "chilled water",
-     "plant air",
-     "utilities",
-     "Process Safety Management",
-     "PSM",
-     "maintenance planning",
-     "urea plant",
-     "Project Ceres",
-     "equipment history",
-     "GMP"
-    ],
-    "note": "Start ASAP; enquiries to careers@perdaman.com."
-   },
-   "fp": "manager ammonia|perdaman|karratha|wa",
-   "fs": "2026-10-30"
   },
   {
    "co": "alcon",
@@ -1841,69 +2153,6 @@
    "src": "Indeed",
    "fp": "project manager|nepean|kurri kurri|nsw",
    "fs": "2026-10-30"
-  },
-  {
-   "co": "ugl",
-   "t": "Planning Manager",
-   "loc": "Tullamarine, Melbourne VIC",
-   "d": "2026-10-29",
-   "u": "https://to.indeed.com/aasqvvq7r4gq",
-   "lvl": "Manager",
-   "src": "Indeed",
-   "jd": "Lead Planning Across a Growing Victorian Utilities Portfolio\n\nUGL is seeking an experienced Planning Manager to lead planning activities across multiple electricity networks within our Victorian Utilities Operations & Maintenance team based in Tullamarine.\n\nReporting to the Operations Manager, you'll play a key role in planning, preparation and readiness of work across established and emerging client contracts. This is a leadership position responsible for driving planning standards, supporting planners within the team, and ensuring work is commercially sound, safe and ready for delivery.\n\nKey Responsibilities\nLead planning, scoping and work preparation activities across multiple programs.\nProvide oversight of estimates, work packs, permits, network access requirements and delivery readiness.\nManage planning resources, priorities and workload across the team.\nIdentify risks, constraints and opportunities to improve delivery outcomes.\nCoach and support planners while driving consistency and continuous improvement.\n\nAbout You\nWe're looking for a planning professional who understands the realities of delivering field-based utility work and can confidently influence outcomes across operations.\nIdeally you will have:\nExperience within the Electricity Supply Industry (ESI) is highly regarded\nExperience planning utility, electrical, construction or infrastructure works.\nStrong commercial and stakeholder management skills.\nExperience leading or mentoring planning teams.\nExperience with ERP, FSM or similar work management systems.\nCandidates from other utilities industries will also be considered, particularly those with experience managing complex field-based workforces, rosters, fatigue management requirements and subcontractor delivery models.\n\nWhy UGL?\nCompany paid salary continuance insurance\nLeadership role supporting a growing Victorian utilities business.\nOpportunity to influence planning standards and processes.\nExposure to major network clients and future growth opportunities.\nCareer development within UGL and the broader CIMIC Group.\n\nJob Reference: 269924\nDiscipline: Scheduler\nPrimary Location: Australia-VIC-Melbourne - Northern Suburbs\nWork Type: Full-time",
-   "sum": {
-    "about": "UGL wants a Planning Manager to lead work planning for several electricity network contracts in its Victorian utilities operations and maintenance team.",
-    "type": "Permanent, full-time",
-    "req": [
-     "Experience planning utility, electrical, construction or infrastructure works",
-     "Electricity Supply Industry background highly regarded",
-     "Experience leading or mentoring planning teams",
-     "Strong commercial and stakeholder management skills",
-     "ERP, FSM or similar work management system experience",
-     "Other utilities backgrounds with field workforces considered"
-    ],
-    "duties": [
-     "Lead planning, scoping and work preparation across programs",
-     "Oversee estimates, work packs, permits and network access",
-     "Manage planning resources, priorities and team workload",
-     "Identify delivery risks, constraints and improvements",
-     "Coach planners and drive consistent planning standards"
-    ],
-    "ben": [
-     "Company-paid salary continuance insurance",
-     "Career development across UGL and CIMIC Group"
-    ],
-    "kw": [
-     "planning manager",
-     "work preparation",
-     "scoping",
-     "estimates",
-     "work packs",
-     "permits",
-     "utilities",
-     "operations and maintenance",
-     "ERP",
-     "FSM",
-     "work management system",
-     "rostering",
-     "subcontractor management",
-     "continuous improvement"
-    ],
-    "note": "Focus is electricity network field work, so a planning background outside ESI is a stretch but other utilities are considered."
-   },
-   "fp": "planning manager|ugl|tullamarine|vic",
-   "fs": "2026-10-29"
-  },
-  {
-   "co": "ugl",
-   "t": "Senior Planner",
-   "loc": "Tullamarine, Melbourne VIC",
-   "d": "2026-10-29",
-   "u": "https://to.indeed.com/aa4d6hz2rh4n",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "fp": "senior planner|ugl|tullamarine|vic",
-   "fs": "2026-10-29"
   },
   {
    "co": "cpb",
@@ -2075,54 +2324,6 @@
    "fs": "2026-10-29"
   },
   {
-   "co": "worley",
-   "t": "Project Engineer or Senior Project Engineer",
-   "loc": "Melbourne VIC",
-   "d": "2026-10-28",
-   "u": "https://to.indeed.com/aa87twsycc7v",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "jd": "Worley is seeking an experienced Project Engineer or Senior Project Engineer to join our Melbourne team on an initial 12-month contract, with a strong likelihood of extension.\nWorking across a diverse portfolio of projects, you'll play a key role in supporting project delivery from planning and design through to execution and close-out. This is an excellent opportunity to work with a high-performing team delivering technically challenging projects while building strong relationships with customers, contractors and multidisciplinary stakeholders.\nWhat You'll Do\n- Support the delivery of projects across all phases of execution.\n- Coordinate engineering, procurement, construction and commissioning activities.\n- Manage project scope, schedule, cost and risk to support successful project outcomes.\n- Work closely with customers, contractors and internal project teams.\n- Facilitate project meetings, design reviews and stakeholder engagements.\n- Monitor project performance and contribute to project reporting and forecasting.\n- Promote safe, efficient and high-quality project delivery.\nWhat You'll Bring\n- Degree qualification in Engineering or a related discipline.\n- Demonstrated experience in a Senior Project Engineer or similar project delivery role.\n- Experience delivering projects within onshore energy sector.\n- Strong understanding of project delivery across studies, FEED, detailed design, construction and commissioning.\n- Excellent stakeholder management and communication skills.\n- Ability to work effectively within multidisciplinary project teams.\n- A proactive approach to problem-solving and project execution.\nWhy You Should Apply\n- Initial 12-month contract with strong potential for extension.\n- Opportunity to work on a diverse range of projects and industries.\n- Collaborative and supportive team environment.\n- Join a global company delivering sustainable change across the energy, chemicals and resources sectors.",
-   "sum": {
-    "about": "Worley's Melbourne team needs a project engineer or senior project engineer to deliver onshore energy projects from planning through execution and close-out.",
-    "type": "12-month contract, likely extension",
-    "req": [
-     "Engineering degree",
-     "Senior project engineer or similar delivery experience",
-     "Onshore energy-sector projects",
-     "Studies, FEED, detailed design, construction and commissioning",
-     "Strong stakeholder management"
-    ],
-    "duties": [
-     "Coordinate engineering, procurement, construction and commissioning",
-     "Manage scope, schedule, cost and risk",
-     "Run project meetings and design reviews",
-     "Report on and forecast project performance",
-     "Work with customers, contractors and multidisciplinary teams"
-    ],
-    "ben": [
-     "Likely contract extension",
-     "Diverse projects and industries",
-     "Global energy, chemicals and resources company"
-    ],
-    "kw": [
-     "Project engineering",
-     "EPC",
-     "FEED",
-     "Detailed design",
-     "Procurement",
-     "Construction",
-     "Commissioning",
-     "Scope, schedule, cost",
-     "Risk",
-     "Reporting",
-     "Onshore energy"
-    ]
-   },
-   "fp": "project engineer or senior project engineer|worley|melbourne|vic",
-   "fs": "2026-10-28"
-  },
-  {
    "co": "orchardhro",
    "cn": "Orchard HRO (recruiter)",
    "sf": 15,
@@ -2147,116 +2348,6 @@
    "cn": "T.D. Williamson",
    "fp": "project manager ii|tdw|melbourne|vic",
    "fs": "2026-10-28"
-  },
-  {
-   "co": "monadelphous",
-   "t": "Project Engineer",
-   "loc": "Perth WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aagj4h4wgbsv",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "sum": {
-    "about": "Monadelphous' maintenance and industrial services branch in Bunbury wants a project engineer to support projects at several South West WA sites.",
-    "type": "Permanent",
-    "req": [
-     "Experience in a similar project engineer role, ideally mining",
-     "On-site experience",
-     "Strong problem solving and technical knowledge",
-     "Good written and verbal communication",
-     "Australian work rights"
-    ],
-    "duties": [
-     "Prepare RFQs, review quotes and handle technical queries",
-     "Check internal and subcontractor quality documents",
-     "Compile work packs and HSE/quality documents",
-     "Interpret drawings, standards and client procedures",
-     "Support site supervisors and crews with planning and issues"
-    ],
-    "ben": [
-     "Monday–Friday in Bunbury with some site travel",
-     "Yearly salary reviews",
-     "Discounted health insurance and car hire"
-    ],
-    "kw": [
-     "Project Engineer",
-     "maintenance",
-     "industrial services",
-     "RFQ",
-     "work packs",
-     "quality documentation",
-     "drawings",
-     "subcontractors",
-     "shutdowns",
-     "mining",
-     "alumina",
-     "Bunbury"
-    ]
-   },
-   "jd": "Ref # 300061428. Region: Perth, WA, South West, WA. Classification: Professionals. Date Posted: 27-Oct-2026\n\nMonadelphous is seeking interest from an experienced Project Engineer to join our team in the South West Region of WA, supporting our Maintenance and Industrial Services Division. This role will support the South West branch across various sites.\n\nWorking with Monadelphous offers many benefits, some of which include:\nTake advantage of the South West lifestyle with a Monday to Friday role based out of Bunbury, with occasional site-based roster or travel requirements\nLong term permanent opportunity with yearly salary reviews\nOpportunity to contribute to complex Projects\nOn the job mentoring and coaching\nInternal transfer and secondment opportunities within the business\nAccess to discounted health insurance, car hire, hotels and Microsoft 365 for your home\n\nKey Responsibilities:\nBuild and foster positive relationships with key stakeholders\nReview of internal and subcontractor quality documentation\nDevelopment of RFQ's, review of quotations, manage technical queries\nCompile work packs, have input into HSE and quality documentation\nInterpret drawings, standards, and client procedures\nProvide occasional on-site support to supervisors and crews, assisting with planning, execution and resolution of project-related issues.\n\nWhat you'll bring:\nExperience in a similar role, ideally in a mining environment\nPrevious on-site experience\nDemonstrated problem solving ability\nStrong technical knowledge with an ability to influence scope development and adapt to changing conditions\nExcellent written and verbal communication skills paired with strong interpersonal skills\nProof of right to work in Australia\n\nLife at Monadelphous\nThere's lots to get involved in, celebratory or cultural events and so much more. We work hard to make Monadelphous a truly great place to work.\nWe celebrate our diversity and shared values and are committed to inclusion and equal opportunities for all. We're committed to hiring locally, encourage people of all diverse backgrounds to apply and strongly encourage women and First Nations people to submit an application\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.\nOur Maintenance and Industrial Services division specialises in providing comprehensive, multidisciplinary maintenance and improvement solutions for customers across Australia and internationally, through a network of supporting workshops and operations in key regional areas, within the resources, energy and industrial sectors. Our expertise encompasses a wide range of services including the planning, management and execution of mechanical and electrical maintenance services, shutdowns, civil and infrastructure works, fixed plant maintenance services, access solutions, specialist coatings and rail maintenance services.\nWe have been part of the Bunbury and surrounding community for more than 10 years, proud to be providing jobs for the local region in gold, lithium and alumina projects.",
-   "fp": "project engineer|monadelphous|perth|wa",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "coogee",
-   "t": "Senior Process Engineer",
-   "loc": "Lytton, Brisbane QLD",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aafywqlzjvsd",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "jd": "Posted: 27/10/2026. Closing Date: 24/11/2026. Job Type: Permanent - Full Time. Location: Lytton QLD. Job Category: Engineering.\nWhy Join Coogee: Founded in 1971, Coogee is a team of passionate professionals delivering high-quality industrial, agricultural, and mineral processing chemicals across Australia and internationally. With expanding operations in WA, Queensland, New South Wales, and Victoria, and continued investment in new projects and capabilities, Coogee is experiencing strong growth.\nAt Coogee, we're looking for an experienced Senior Process Engineer to become a key technical leader within our Queensland Chlor Alkali operations. This role offers the opportunity to apply your process engineering expertise across plant operations, continuous improvement initiatives and capital projects, helping to optimise safety, reliability and performance across a critical manufacturing facility.\nAbout the Role\nReporting to the Plant Manager, you will be a key member of the Queensland Management Team, responsible for ensuring safe, reliable and sustainable plant operations while providing process engineering expertise and supporting the successful delivery of capital projects from concept through to commissioning.\nKey Responsibilities:\nProvide process engineering support and technical leadership across manufacturing operations.\nLead process safety initiatives and Management of Change (MOC) activities.\nProvide guidance on engineering standards, compliance requirements, and industry best practice.\nCoach and mentor engineers and operational personnel to support capability development.\nDrive troubleshooting and resolution of complex process issues.\nLead capital and operational improvement projects from feasibility through to execution and commissioning.\nDevelop business cases, project scopes, budgets, schedules, and capital approval documentation.\nManage multidisciplinary project teams, contractors, consultants, and vendors.\nMonitor project performance, ensuring delivery against safety, quality, cost, and schedule objectives.\nIdentify and manage project risks while maintaining stakeholder engagement throughout the project lifecycle.\nAbout You\nYou are a technically strong Chemical Engineer with proven experience leading both plant improvement initiatives and capital projects in a complex industrial environment.\nEssential Skills & Experience\nDegree qualification in Chemical Engineering.\nMinimum 10 years' engineering experience within chemical manufacturing, petrochemical, mineral processing, or other heavy industrial environments.\nStrong understanding of process engineering principles and process safety management.\nExperience leading risk assessments including HAZID, HAZOP, LOPA and similar methodologies.\nDemonstrated project management experience, including capital project delivery from feasibility through commissioning.\nProven ability to manage contractors, consultants, and cross-functional teams.\nDesirable: Experience within chlor-alkali, chemical manufacturing, or dangerous goods operations. Exposure to Major Hazard Facility (MHF) regulations, Safety Case development. RPEQ accreditation or eligibility to obtain.\nWhat We Offer: Competitive annual salary and financial incentives; Company Superannuation including Income Protection; Company Paid Parental Leave; Annual fitness reimbursement; Free annual flu vaccinations and skin checks; Employee Assistance Program (EAP).\nTo apply for this position, you must have the legal right to live and work in",
-   "sum": {
-    "about": "Coogee's Lytton chlor-alkali plant needs a senior process engineer covering plant support, process safety and capital projects.",
-    "type": "Permanent, full-time",
-    "req": [
-     "Chemical engineering degree",
-     "10+ years in chemical, petrochemical or heavy industry",
-     "HAZID, HAZOP and LOPA leadership",
-     "Capital project delivery to commissioning",
-     "MHF / chlor-alkali experience desirable",
-     "RPEQ or eligible"
-    ],
-    "duties": [
-     "Provide process engineering leadership",
-     "Lead process safety and MOC",
-     "Troubleshoot complex process issues",
-     "Lead capital projects from feasibility to commissioning",
-     "Prepare business cases, budgets and schedules",
-     "Manage contractors and vendors"
-    ],
-    "ben": [
-     "Financial incentives",
-     "Paid parental leave",
-     "Fitness reimbursement"
-    ],
-    "kw": [
-     "chlor-alkali",
-     "process safety",
-     "MOC",
-     "HAZOP",
-     "LOPA",
-     "capital projects",
-     "commissioning",
-     "Major Hazard Facility",
-     "business case",
-     "RPEQ"
-    ],
-    "note": "Asks for a chemical engineering degree; closes 24 Nov 2026."
-   },
-   "fp": "senior process engineer|coogee|lytton|qld",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "monadelphous",
-   "t": "Mechanical Supervisor",
-   "loc": "Perth WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aazmtnykxfhs",
-   "lvl": "Lead",
-   "src": "Indeed",
-   "fp": "mechanical supervisor|monadelphous|perth|wa",
-   "fs": "2026-10-27"
   },
   {
    "co": "furmanite",
@@ -2394,99 +2485,6 @@
    "fs": "2026-10-25"
   },
   {
-   "co": "monadelphous",
-   "t": "Offshore Mechanical Coordinator",
-   "loc": "Perth WA",
-   "d": "2026-10-23",
-   "u": "https://to.indeed.com/aah8rgyrcrcc",
-   "lvl": "Mid / lead",
-   "src": "Indeed",
-   "jd": "Ref # 300060801. Region: Perth, WA. Classification: Trades Supervision. Date Posted: 22-Oct-2026\n\nJoin Monadelphous and play a key role in delivering major offshore shutdowns and maintenance campaigns across some of Australia's most significant energy assets. With over 30 years of success and a workforce of more than 5,000 skilled professionals, Monadelphous offers the opportunity to build a rewarding career while working alongside industry experts.\n\nAbout the Role\nBased in our Perth office, you'll act as the critical link between clients, offshore operations teams, subcontractors and internal delivery personnel to ensure the safe and successful execution of offshore mechanical maintenance and shutdown activities. Regular offshore travel will form part of this role.\n\nKey Responsibilities\nCoordinate offshore mechanical maintenance, shutdown and campaign activities.\nDevelop and review work packs, job plans, risk assessments and execution documentation.\nSupport workforce and subcontractor planning to ensure project readiness.\nCoordinate materials, specialist equipment and vendor services.\nMonitor shutdown progress and provide ongoing execution support.\nDeliver technical guidance and mechanical expertise to offshore teams.\nUtilise SAP and maintenance systems to manage work orders and reporting.\nChampion a strong safety culture in line with Monadelphous values.\n\nWhat You'll Bring\nMechanical trade qualification, engineering qualification or equivalent industry experience.\nStrong offshore maintenance experience within oil & gas.\nProven experience coordinating shutdowns, turnarounds or campaign maintenance activities.\nSolid understanding of maintenance planning and work pack development.\nExperience using SAP or similar CMMS systems.\nStrong stakeholder management and team coordination skills.\nAbility to travel offshore as required.\nOffshore certifications such as BOSIET, HUET, MIST and MSIC are highly regarded.\n\nAt Monadelphous, we're committed to creating an inclusive workplace where everyone has the opportunity to succeed. If you're a seasoned offshore maintenance professional looking to take the next step in your career, we'd love to hear from you.\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.",
-   "sum": {
-    "about": "Perth-based Monadelphous role coordinating offshore mechanical maintenance and shutdown campaigns on major oil and gas assets, with regular offshore travel.",
-    "req": [
-     "Mechanical trade or engineering qualification, or equivalent experience",
-     "Strong offshore oil and gas maintenance experience",
-     "Proven shutdown, turnaround or campaign coordination",
-     "Good grasp of maintenance planning and work packs",
-     "SAP or similar CMMS experience",
-     "BOSIET, HUET, MIST and MSIC highly regarded"
-    ],
-    "duties": [
-     "Coordinate offshore mechanical maintenance and shutdown activities",
-     "Prepare and review work packs, job plans and risk assessments",
-     "Support workforce and subcontractor planning for readiness",
-     "Coordinate materials, specialist equipment and vendors",
-     "Monitor shutdown progress and support execution",
-     "Manage work orders and reporting in SAP"
-    ],
-    "kw": [
-     "offshore",
-     "mechanical maintenance",
-     "shutdown",
-     "turnaround",
-     "campaign maintenance",
-     "work packs",
-     "job plans",
-     "risk assessment",
-     "SAP",
-     "CMMS",
-     "maintenance planning",
-     "subcontractor coordination",
-     "oil and gas",
-     "BOSIET",
-     "HUET"
-    ]
-   },
-   "fp": "offshore mechanical coordinator|monadelphous|perth|wa",
-   "fs": "2026-10-23"
-  },
-  {
-   "co": "clough",
-   "t": "SMP Supervisor",
-   "loc": "Perth WA",
-   "d": "2026-10-23",
-   "u": "https://to.indeed.com/aabfkrtsfmzp",
-   "lvl": "Lead",
-   "src": "Indeed",
-   "sum": {
-    "about": "Clough (with Saipem) needs a site SMP supervisor on the Project Ceres urea plant build in Karratha, working a 19:9 FIFO roster from Perth.",
-    "req": [
-     "10+ years in a supervisory role",
-     "Supervising structural, mechanical and piping work, ideally oil and gas",
-     "Strong knowledge of SMP systems, safety and standards",
-     "Leadership and communication skills",
-     "Able to work 19:9 rotation to Karratha"
-    ],
-    "duties": [
-     "Plan and supervise SMP installation and maintenance",
-     "Enforce safety, quality and company procedures",
-     "Lead a team of technicians",
-     "Track progress and fix issues to hold schedule and budget",
-     "Run inspections and quality checks"
-    ],
-    "ben": [
-     "Wellbeing programs and EAP",
-     "Discounts on health insurance and salary packaging"
-    ],
-    "kw": [
-     "SMP Supervisor",
-     "structural mechanical piping",
-     "installation",
-     "urea plant",
-     "Project Ceres",
-     "construction",
-     "quality control",
-     "inspections",
-     "supervision",
-     "19:9 roster",
-     "Karratha"
-    ]
-   },
-   "fp": "smp supervisor|clough|perth|wa",
-   "fs": "2026-10-23"
-  },
-  {
    "co": "fenner",
    "cn": "Fenner Conveyors",
    "sf": 15,
@@ -2576,34 +2574,6 @@
    "fs": "2026-11-22"
   },
   {
-   "co": "talentpropeller",
-   "cn": "Talent Propeller (client undisclosed)",
-   "sf": 14,
-   "sw": "Recruiter, manufacturing site move",
-   "t": "Project Engineer - Manufacturing Site Consolidation",
-   "loc": "Melbourne VIC",
-   "d": "2026-11-15",
-   "u": "https://to.indeed.com/aarjwzvynnn4",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "fp": "project engineer manufacturing site consolidation|talentpropeller|melbourne|vic",
-   "fs": "2026-11-15"
-  },
-  {
-   "co": "atwell",
-   "t": "Mechanical Engineer - Pipelines and Facilities",
-   "loc": "Perth WA",
-   "d": "2026-11-12",
-   "u": "https://to.indeed.com/aawlr4rxqlhz",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Atwell",
-   "sf": 14,
-   "sw": "Pipelines & facilities engineering",
-   "fp": "mechanical engineer pipelines facilities|atwell|perth|wa",
-   "fs": "2026-11-12"
-  },
-  {
    "co": "khg",
    "t": "Mechanical Engineer",
    "loc": "Perth WA",
@@ -2621,6 +2591,20 @@
    "fs": "2026-11-18"
   },
   {
+   "co": "talentpropeller",
+   "cn": "Talent Propeller (client undisclosed)",
+   "sf": 14,
+   "sw": "Recruiter, manufacturing site move",
+   "t": "Project Engineer - Manufacturing Site Consolidation",
+   "loc": "Melbourne VIC",
+   "d": "2026-11-15",
+   "u": "https://to.indeed.com/aarjwzvynnn4",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "fp": "project engineer manufacturing site consolidation|talentpropeller|melbourne|vic",
+   "fs": "2026-11-15"
+  },
+  {
    "co": "mss",
    "t": "Reliability Engineer",
    "loc": "Melbourne VIC (FIFO/DIDO)",
@@ -2636,6 +2620,20 @@
    },
    "fp": "reliability engineer|mss|melbourne fifo dido|vic",
    "fs": "2026-11-13"
+  },
+  {
+   "co": "atwell",
+   "t": "Mechanical Engineer - Pipelines and Facilities",
+   "loc": "Perth WA",
+   "d": "2026-11-12",
+   "u": "https://to.indeed.com/aawlr4rxqlhz",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "cn": "Atwell",
+   "sf": 14,
+   "sw": "Pipelines & facilities engineering",
+   "fp": "mechanical engineer pipelines facilities|atwell|perth|wa",
+   "fs": "2026-11-12"
   },
   {
    "co": "evolution",
@@ -2905,6 +2903,34 @@
    "fs": "2026-11-01"
   },
   {
+   "co": "awer",
+   "cn": "Australia Wide Engineering Recruitment",
+   "sf": 12,
+   "sw": "Manufacturing engineering lead",
+   "t": "Engineering Manager",
+   "loc": "Broadmeadows, Melbourne VIC",
+   "d": "2026-11-29",
+   "u": "https://www.seek.com.au/job/96163608",
+   "lvl": "Manager",
+   "src": "Seek",
+   "fp": "engineering manager|awer|broadmeadows|vic",
+   "fs": "2026-11-29"
+  },
+  {
+   "co": "fink",
+   "cn": "Fink Engineering",
+   "sf": 12,
+   "sw": "Medical systems manufacturing",
+   "t": "Lead Mechanical Engineer",
+   "loc": "Laverton North, Melbourne VIC",
+   "d": "2026-11-28",
+   "u": "https://www.seek.com.au/job/96157102",
+   "lvl": "Lead",
+   "src": "Seek",
+   "fp": "lead mechanical engineer|fink|laverton north|vic",
+   "fs": "2026-11-28"
+  },
+  {
    "co": "programmed",
    "cn": "Programmed",
    "sf": 12,
@@ -3025,20 +3051,6 @@
    "fs": "2026-11-21"
   },
   {
-   "co": "minres",
-   "t": "Maintenance Planner",
-   "loc": "Onslow WA",
-   "d": "2026-11-16",
-   "u": "https://to.indeed.com/aafgstg2f6mr",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Mineral Resources",
-   "sf": 12,
-   "sw": "Mining and processing",
-   "fp": "maintenance planner|minres|onslow|wa",
-   "fs": "2026-11-16"
-  },
-  {
    "co": "austcorp",
    "t": "Senior Process Engineer",
    "loc": "Orange NSW",
@@ -3072,6 +3084,20 @@
    },
    "fp": "mechanical project engineer|coretalent|perth|wa",
    "fs": "2026-11-18"
+  },
+  {
+   "co": "minres",
+   "t": "Maintenance Planner",
+   "loc": "Onslow WA",
+   "d": "2026-11-16",
+   "u": "https://to.indeed.com/aafgstg2f6mr",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "cn": "Mineral Resources",
+   "sf": 12,
+   "sw": "Mining and processing",
+   "fp": "maintenance planner|minres|onslow|wa",
+   "fs": "2026-11-16"
   },
   {
    "co": "bureauveritas",
@@ -3117,20 +3143,6 @@
    "sw": "Major hydro project mechanical",
    "fp": "mechanical preservation engineer fifo|astrum|cooma|nsw",
    "fs": "2026-11-10"
-  },
-  {
-   "co": "seegroup",
-   "t": "Mechanical Engineer",
-   "loc": "Yatala QLD",
-   "d": "2026-11-01",
-   "u": "https://to.indeed.com/aacfzdzkjt7t",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "SEE Group",
-   "sf": 12,
-   "sw": "Engineering and fabrication",
-   "fp": "mechanical engineer|seegroup|yatala|qld",
-   "fs": "2026-11-01"
   },
   {
    "co": "evaris",
@@ -3264,6 +3276,20 @@
    "src": "Indeed",
    "fp": "mechanical engineer|elquip|rydalmere|nsw",
    "fs": "2026-11-04"
+  },
+  {
+   "co": "seegroup",
+   "t": "Mechanical Engineer",
+   "loc": "Yatala QLD",
+   "d": "2026-11-01",
+   "u": "https://to.indeed.com/aacfzdzkjt7t",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "cn": "SEE Group",
+   "sf": 12,
+   "sw": "Engineering and fabrication",
+   "fp": "mechanical engineer|seegroup|yatala|qld",
+   "fs": "2026-11-01"
   },
   {
    "co": "coretalent",
@@ -3529,6 +3555,20 @@
    "fs": "2026-10-23"
   },
   {
+   "co": "novasource",
+   "cn": "Novasource Power Services",
+   "sf": 11,
+   "sw": "Power asset O&M",
+   "t": "Asset Engineer",
+   "loc": "Melbourne VIC",
+   "d": "2026-11-28",
+   "u": "https://www.seek.com.au/job/96152669",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "asset engineer|novasource|melbourne|vic",
+   "fs": "2026-11-28"
+  },
+  {
    "co": "privadv",
    "cn": "Private Advertiser",
    "sf": 10,
@@ -3743,34 +3783,6 @@
    },
    "fp": "reliability engineer|alstom|melbourne|vic",
    "fs": "2026-11-17"
-  },
-  {
-   "co": "goalindig",
-   "t": "Asset Engineer",
-   "loc": "Williamstown, Melbourne VIC",
-   "d": "2026-11-13",
-   "u": "https://www.seek.com.au/job/95787322",
-   "lvl": "Mid",
-   "src": "Seek",
-   "cn": "Goal Indigenous Services",
-   "sf": 8,
-   "sw": "Infrastructure asset management",
-   "fp": "asset engineer|goalindig|williamstown|vic",
-   "fs": "2026-11-13"
-  },
-  {
-   "co": "cimic",
-   "t": "Senior Project Engineer",
-   "loc": "Brisbane QLD",
-   "d": "2026-11-09",
-   "u": "https://to.indeed.com/aaccksdf8vyy",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "cn": "CIMIC Group",
-   "sf": 8,
-   "sw": "Construction and infrastructure",
-   "fp": "senior project engineer|cimic|brisbane|qld",
-   "fs": "2026-11-09"
   }
  ],
  "news": [
@@ -4037,6 +4049,17 @@
  ],
  "runs": [
   {
+   "at": "2026-11-30T07:00:52+11:00",
+   "added": 2,
+   "seek": 1,
+   "indeed": 1,
+   "removed": 2,
+   "news": 0,
+   "jd": 33,
+   "github": "ok",
+   "note": "1 Seek recs email; 6 Indeed searches; LinkedIn search gave only listing pages; Gmail: no new application updates"
+  },
+  {
    "at": "2026-11-29T21:08:09+11:00",
    "added": 4,
    "seek": 4,
@@ -4244,17 +4267,6 @@
    "jd": 49,
    "github": "ok",
    "note": "Update now: 1 Seek recommendation email + 5 Indeed searches."
-  },
-  {
-   "at": "2026-11-13T08:02:09+11:00",
-   "added": 5,
-   "seek": 0,
-   "indeed": 5,
-   "removed": 5,
-   "news": 0,
-   "jd": 51,
-   "github": "ok",
-   "note": "Update now: no new Seek emails; 5 Indeed searches."
   }
  ],
  "sites": [
