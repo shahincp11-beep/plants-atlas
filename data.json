@@ -11,7 +11,9 @@
    "d": "2026-11-28",
    "u": "https://www.seek.com.au/job/96157102",
    "lvl": "Lead",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "lead mechanical engineer|fink|laverton north|vic",
+   "fs": "2026-11-28"
   },
   {
    "co": "novasource",
@@ -23,7 +25,9 @@
    "d": "2026-11-28",
    "u": "https://www.seek.com.au/job/96152669",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "asset engineer|novasource|melbourne|vic",
+   "fs": "2026-11-28"
   },
   {
    "co": "tomra",
@@ -35,7 +39,9 @@
    "d": "2026-11-29",
    "u": "https://www.seek.com.au/job/96178113",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "project solutions engineer|tomra|tullamarine|vic",
+   "fs": "2026-11-29"
   },
   {
    "co": "awer",
@@ -47,7 +53,9 @@
    "d": "2026-11-29",
    "u": "https://www.seek.com.au/job/96163608",
    "lvl": "Manager",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "engineering manager|awer|broadmeadows|vic",
+   "fs": "2026-11-29"
   },
   {
    "co": "abp",
@@ -59,7 +67,9 @@
    "d": "2026-10-23",
    "u": "https://www.seek.com.au/job/95362842",
    "lvl": "Mid / lead",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "reliability engineer|abp|hallam|vic",
+   "fs": "2026-10-23"
   },
   {
    "co": "ppg",
@@ -72,7 +82,9 @@
    "u": "https://to.indeed.com/aayxy6b7wndc",
    "lvl": "Mid",
    "src": "Indeed",
-   "cat": "chem"
+   "cat": "chem",
+   "fp": "maintenance planner|ppg|clayton|vic",
+   "fs": "2026-11-23"
   },
   {
    "co": "cargill",
@@ -81,7 +93,9 @@
    "d": "2026-11-18",
    "u": "https://to.indeed.com/aavq6b6k4psj",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "plant engineer|cargill|newcastle|nsw",
+   "fs": "2026-11-18"
   },
   {
    "co": "viva",
@@ -90,7 +104,9 @@
    "d": "2026-11-18",
    "u": "https://to.indeed.com/aa6qbjylth8b",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "operations maintenance coordinator|viva|corio|vic",
+   "fs": "2026-11-18"
   },
   {
    "co": "orica",
@@ -99,7 +115,9 @@
    "d": "2026-11-15",
    "u": "https://to.indeed.com/aab9yywwgswt",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "engineer maintenance|orica|mayfield|nsw",
+   "fs": "2026-11-15"
   },
   {
    "co": "cargill",
@@ -108,7 +126,9 @@
    "d": "2026-11-12",
    "u": "https://to.indeed.com/aasr2j47hb49",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "process engineer|cargill|footscray|vic",
+   "fs": "2026-11-12"
   },
   {
    "co": "csl",
@@ -117,7 +137,9 @@
    "d": "2026-11-11",
    "u": "https://to.indeed.com/aaf7n7f2p6n6",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior project engineer|csl|broadmeadows|vic",
+   "fs": "2026-11-11"
   },
   {
    "co": "idt",
@@ -129,7 +151,9 @@
    "src": "Indeed",
    "cn": "IDT Australia",
    "sf": null,
-   "sw": null
+   "sw": null,
+   "fp": "maintenance planner reliability engineer|idt|boronia|vic",
+   "fs": "2026-11-10"
   },
   {
    "co": "cargill",
@@ -138,7 +162,9 @@
    "d": "2026-11-09",
    "u": "https://to.indeed.com/aakwj8f9p7m4",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "process engineer|cargill|newcastle|nsw",
+   "fs": "2026-11-09"
   },
   {
    "co": "csl",
@@ -147,7 +173,9 @@
    "d": "2026-11-08",
    "u": "https://to.indeed.com/aax8ff9qy9td",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior plant engineer|csl|melbourne|vic",
+   "fs": "2026-11-08"
   },
   {
    "co": "cleanaway",
@@ -160,7 +188,9 @@
    "sum": {
     "type": "Permanent, full-time",
     "note": "The Indeed listing only shows vacancy no. 525548 with no description — check Cleanaway's careers site for details."
-   }
+   },
+   "fp": "process engineer|cleanaway|silverwater|nsw",
+   "fs": "2026-11-05"
   },
   {
    "co": "manildra",
@@ -172,7 +202,9 @@
    "src": "Seek",
    "sum": {
     "note": "You applied on 31 Oct 2026 via Seek"
-   }
+   },
+   "fp": "mechanical engineer|manildra|bomaderry nowra|nsw",
+   "fs": "2026-10-31"
   },
   {
    "co": "cleanaway",
@@ -184,7 +216,9 @@
    "src": "LinkedIn",
    "sum": {
     "note": "Cleanaway careers site lists this as opened 28 Oct 2026, closing 6 Nov 2026."
-   }
+   },
+   "fp": "reliability plant maintenance supervisor|cleanaway|western sydney mrf|nsw",
+   "fs": "2026-10-29"
   },
   {
    "co": "nufarm",
@@ -237,7 +271,9 @@
      "Cost estimation",
      "Chemical plant"
     ]
-   }
+   },
+   "fp": "project mechanical engineer|nufarm|laverton north|vic",
+   "fs": "2026-10-28"
   },
   {
    "co": "cleanaway",
@@ -246,7 +282,9 @@
    "d": "2026-10-22",
    "u": "https://to.indeed.com/aakbzsg6tpzv",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "process engineer|cleanaway|kemps creek|nsw",
+   "fs": "2026-10-22"
   },
   {
    "co": "idt",
@@ -289,7 +327,9 @@
      "Scope and specifications"
     ],
     "note": "The salary is below what your experience usually earns."
-   }
+   },
+   "fp": "project engineer|idt|boronia|vic",
+   "fs": "2026-10-22"
   },
   {
    "co": "agl",
@@ -309,7 +349,9 @@
      "mechanical engineering",
      "energy assets"
     ]
-   }
+   },
+   "fp": "senior mechanical engineer renewables|agl|docklands|vic",
+   "fs": "2026-11-26"
   },
   {
    "co": "moderna",
@@ -321,7 +363,9 @@
    "d": "2026-11-04",
    "u": "https://to.indeed.com/aa8wfv4m7mzv",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior engineer i cqv drug product engineering|moderna|melbourne|vic",
+   "fs": "2026-11-04"
   },
   {
    "co": "ldc",
@@ -333,7 +377,9 @@
    "src": "Indeed",
    "cn": "Louis Dreyfus Company",
    "sf": 25,
-   "sw": "Oilseed crushing plant"
+   "sw": "Oilseed crushing plant",
+   "fp": "maintenance planner|ldc|moree|nsw",
+   "fs": "2026-11-09"
   },
   {
    "co": "embedded",
@@ -345,7 +391,9 @@
    "d": "2026-11-07",
    "u": "https://www.seek.com.au/job/95232074",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "mechanical commissioning engineer refinery project|embedded|perth|wa",
+   "fs": "2026-11-07"
   },
   {
    "co": "gpa",
@@ -357,7 +405,9 @@
    "src": "Indeed",
    "cn": "GPA Engineering",
    "sf": 21,
-   "sw": "EPCM process-plant consultancy"
+   "sw": "EPCM process-plant consultancy",
+   "fp": "project engineer mechanical or process 12 month|gpa|brisbane|qld",
+   "fs": "2026-11-13"
   },
   {
    "co": "ausenco",
@@ -409,7 +459,9 @@
      "commissioning",
      "project controls"
     ]
-   }
+   },
+   "fp": "planner|ausenco|south brisbane|qld",
+   "fs": "2026-11-04"
   },
   {
    "co": "sedgman",
@@ -461,7 +513,9 @@
      "procurement"
     ],
     "note": "Listed on Indeed under CIMIC Group; travel to project sites may be needed."
-   }
+   },
+   "fp": "project engineer|sedgman|brisbane|qld",
+   "fs": "2026-11-03"
   },
   {
    "co": "grengineering",
@@ -473,7 +527,9 @@
    "d": "2026-10-29",
    "u": "https://to.indeed.com/aajyqfhk4wcm",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior mechanical engineer|grengineering|perth|wa",
+   "fs": "2026-10-29"
   },
   {
    "co": "equinox",
@@ -485,7 +541,9 @@
    "d": "2026-10-29",
    "u": "https://to.indeed.com/aaghtbzjphzy",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "project engineer brisbane australia|equinox|brisbane|qld",
+   "fs": "2026-10-29"
   },
   {
    "co": "gpa",
@@ -536,7 +594,9 @@
      "commissioning"
     ],
     "note": "Applications close 13 Nov 2026."
-   }
+   },
+   "fp": "lead mechanical engineer mining minerals processing industrial perth|gpa|perth|wa",
+   "fs": "2026-10-28"
   },
   {
    "co": "enscope",
@@ -557,7 +617,9 @@
      "mechanical"
     ],
     "note": "Posting date not shown; date is when Seek emailed it."
-   }
+   },
+   "fp": "mechanical engineer onshore pipelines|enscope|spring hill|qld",
+   "fs": "2026-11-18"
   },
   {
    "co": "icon",
@@ -572,7 +634,9 @@
    "src": "Seek",
    "sum": {
     "note": "You started an application for this role via Seek on 3 Nov 2026 but haven't submitted it yet."
-   }
+   },
+   "fp": "engineering project delivery design|icon|perth|wa",
+   "fs": "2026-11-05"
   },
   {
    "co": "synertec",
@@ -584,7 +648,9 @@
    "d": "2026-11-02",
    "u": "https://www.seek.com.au/job/95541744",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "mechanical piping designer|synertec|camberwell|vic",
+   "fs": "2026-11-02"
   },
   {
    "co": "equinox",
@@ -596,7 +662,9 @@
    "d": "2026-10-29",
    "u": "https://to.indeed.com/aa4m6nlzl6lt",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior project engineer brisbane australia|equinox|brisbane|qld",
+   "fs": "2026-10-29"
   },
   {
    "co": "profoundqld",
@@ -612,7 +680,9 @@
    "sum": {
     "sal": "AUD 140000 - 200000 per annum",
     "note": "Seek recommendation tagged Process Plant; Seek rated you a strong applicant."
-   }
+   },
+   "fp": "mechanical engineer|profoundqld|brisbane|qld",
+   "fs": "2026-11-01"
   },
   {
    "co": "shell",
@@ -668,7 +738,9 @@
      "management of change"
     ],
     "note": "Listed as an early-careers role; also recommended to you by Seek."
-   }
+   },
+   "fp": "mechanical planner|shell|curtis island|qld",
+   "fs": "2026-11-01"
   },
   {
    "co": "repurposeit",
@@ -687,7 +759,9 @@
      "circular economy",
      "recycling"
     ]
-   }
+   },
+   "fp": "project engineer|repurposeit|epping|vic",
+   "fs": "2026-11-27"
   },
   {
    "co": "iff",
@@ -706,7 +780,9 @@
      "process engineering",
      "food ingredients"
     ]
-   }
+   },
+   "fp": "process engineer|iff|dandenong south|vic",
+   "fs": "2026-11-27"
   },
   {
    "co": "chobani",
@@ -726,7 +802,9 @@
      "performance",
      "continuous improvement"
     ]
-   }
+   },
+   "fp": "utilities performance improvement engineer|chobani|dandenong south|vic",
+   "fs": "2026-11-26"
   },
   {
    "co": "nxblue",
@@ -748,7 +826,9 @@
      "day shift"
     ],
     "note": "You applied on 25 Nov via Seek"
-   }
+   },
+   "fp": "production projects engineer|nxblue|wetherill park|nsw",
+   "fs": "2026-11-24"
   },
   {
    "co": "hpe",
@@ -768,7 +848,9 @@
      "FMCG",
      "projects"
     ]
-   }
+   },
+   "fp": "project engineer fmcg|hpe|sydney|nsw",
+   "fs": "2026-11-24"
   },
   {
    "co": "peters",
@@ -780,7 +862,9 @@
    "d": "2026-11-03",
    "u": "https://www.seek.com.au/job/95140424",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "maintenance engineer|peters|mulgrave|vic",
+   "fs": "2026-11-03"
   },
   {
    "co": "godfreyhirst",
@@ -796,7 +880,9 @@
    "sum": {
     "sal": "Annual Salary + Superannuation",
     "note": "Recommended by Seek on 1 Nov 2026 as a job matching your experience."
-   }
+   },
+   "fp": "mechanical engineer|godfreyhirst|south geelong|vic",
+   "fs": "2026-11-01"
   },
   {
    "co": "scalzo",
@@ -808,7 +894,9 @@
    "d": "2026-10-30",
    "u": "https://www.seek.com.au/job/95153031",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "project engineer|scalzo|ravenhall|vic",
+   "fs": "2026-10-30"
   },
   {
    "co": "glencore",
@@ -858,7 +946,9 @@
      "RPEQ"
     ],
     "note": "Applications close 30 Nov 2026; apply via glencore.com/careers."
-   }
+   },
+   "fp": "senior mechanical engineer pyrometallurgy|glencore|brisbane|qld",
+   "fs": "2026-10-30"
   },
   {
    "co": "civmec",
@@ -870,7 +960,9 @@
    "src": "Indeed",
    "cn": "Civmec",
    "sf": 17,
-   "sw": "SMP construction and shutdowns"
+   "sw": "SMP construction and shutdowns",
+   "fp": "project engineer smp|civmec|south west|wa",
+   "fs": "2026-10-27"
   },
   {
    "co": "civmec",
@@ -882,7 +974,9 @@
    "src": "Indeed",
    "cn": "Civmec",
    "sf": 17,
-   "sw": "SMP construction and shutdowns"
+   "sw": "SMP construction and shutdowns",
+   "fp": "senior project engineer|civmec|south west|wa",
+   "fs": "2026-10-27"
   },
   {
    "co": "kraftheinz",
@@ -894,7 +988,9 @@
    "d": "2026-10-25",
    "u": "https://www.seek.com.au/job/95468344",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "project engineer|kraftheinz|northgate|qld",
+   "fs": "2026-10-25"
   },
   {
    "co": "glencore",
@@ -944,7 +1040,9 @@
      "budget control"
     ],
     "note": "Remote FIFO site in WA Goldfields; closes 26 Nov 2026."
-   }
+   },
+   "fp": "maintenance superintendent refinery|glencore|murrin murrin fifo ex perth|wa",
+   "fs": "2026-10-25"
   },
   {
    "co": "sanitarium",
@@ -990,7 +1088,9 @@
      "Food safety",
      "FMCG"
     ]
-   }
+   },
+   "fp": "senior maintenance planner|sanitarium|berkeley vale|nsw",
+   "fs": "2026-10-23"
   },
   {
    "co": "etex",
@@ -1013,7 +1113,9 @@
      "quality",
      "operational excellence"
     ]
-   }
+   },
+   "fp": "reliability engineer|etex|matraville|nsw",
+   "fs": "2026-11-25"
   },
   {
    "co": "c2o",
@@ -1026,7 +1128,9 @@
    "u": "https://www.seek.com.au/job/96017985",
    "lvl": "Mid",
    "src": "Seek",
-   "cat": "chem"
+   "cat": "chem",
+   "fp": "chemical process engineer|c2o|bondi junction|nsw",
+   "fs": "2026-11-24"
   },
   {
    "co": "stanbroke",
@@ -1038,7 +1142,9 @@
    "src": "Indeed",
    "cn": "Stanbroke Beef",
    "sf": 16,
-   "sw": "Meat processing plant"
+   "sw": "Meat processing plant",
+   "fp": "maintenance planner|stanbroke|grantham|qld",
+   "fs": "2026-11-13"
   },
   {
    "co": "nupure",
@@ -1050,7 +1156,9 @@
    "src": "Indeed",
    "cn": "Nu-Pure",
    "sf": 16,
-   "sw": "Beverage bottling plant"
+   "sw": "Beverage bottling plant",
+   "fp": "maintenance planner|nupure|horsley park|nsw",
+   "fs": "2026-11-09"
   },
   {
    "co": "biotecheng",
@@ -1062,7 +1170,9 @@
    "src": "Indeed",
    "cn": "Biotech Engineering",
    "sf": 16,
-   "sw": "Process equipment engineering"
+   "sw": "Process equipment engineering",
+   "fp": "process engineer|biotecheng|port melbourne|vic",
+   "fs": "2026-11-09"
   },
   {
    "co": "bayside",
@@ -1074,7 +1184,9 @@
    "d": "2026-11-01",
    "u": "https://www.seek.com.au/job/95258335",
    "lvl": "Manager",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "maintenance manager food manufacturing|bayside|chelsea heights|vic",
+   "fs": "2026-11-01"
   },
   {
    "co": "unicorn",
@@ -1086,7 +1198,9 @@
    "d": "2026-11-01",
    "u": "https://www.seek.com.au/job/95546689",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "maintenance mechanical engineer|unicorn|rocklea|qld",
+   "fs": "2026-11-01"
   },
   {
    "co": "airliquide",
@@ -1098,7 +1212,9 @@
    "d": "2026-10-28",
    "u": "https://to.indeed.com/aa79zcs224r2",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "production engineer|airliquide|henderson|wa",
+   "fs": "2026-10-28"
   },
   {
    "co": "orchardhro",
@@ -1118,7 +1234,9 @@
      "new equipment",
      "production"
     ]
-   }
+   },
+   "fp": "production engineer|orchardhro|ringwood|vic",
+   "fs": "2026-11-26"
   },
   {
    "co": "titanrec",
@@ -1133,7 +1251,9 @@
    },
    "cn": "Titan Recruitment",
    "sf": 15,
-   "sw": "Plant projects & commissioning"
+   "sw": "Plant projects & commissioning",
+   "fp": "project engineer mechanical or process|titanrec|brisbane|qld",
+   "fs": "2026-11-25"
   },
   {
    "co": "sundrive",
@@ -1146,7 +1266,9 @@
    "u": "https://to.indeed.com/aaky8g26ck7k",
    "lvl": "Senior",
    "src": "Indeed",
-   "cat": "mfg"
+   "cat": "mfg",
+   "fp": "senior manufacturing engineer process quality systems|sundrive|kurnell|nsw",
+   "fs": "2026-11-23"
   },
   {
    "co": "arnotts",
@@ -1158,7 +1280,9 @@
    "d": "2026-11-22",
    "u": "https://to.indeed.com/aajqzzhcyhfx",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "reliability engineer|arnotts|huntingwood|nsw",
+   "fs": "2026-11-22"
   },
   {
    "co": "downer",
@@ -1170,7 +1294,9 @@
    "src": "Indeed",
    "cn": "Downer Group",
    "sf": null,
-   "sw": null
+   "sw": null,
+   "fp": "project engineer maintenance|downer|melbourne|vic",
+   "fs": "2026-11-18"
   },
   {
    "co": "bega",
@@ -1185,7 +1311,9 @@
    "sw": null,
    "sum": {
     "note": "Also on Seek (job 95985678): permanent full-time, Seek marks it a profile salary match; leads a team and works with operations and maintenance."
-   }
+   },
+   "fp": "reliability engineer|bega|port melbourne|vic",
+   "fs": "2026-11-19"
   },
   {
    "co": "interquip",
@@ -1200,7 +1328,9 @@
    "sw": "Process equipment supplier",
    "sum": {
     "note": "Posting date not shown; date is when Seek emailed it."
-   }
+   },
+   "fp": "project engineer mechanical|interquip|west perth|wa",
+   "fs": "2026-11-18"
   },
   {
    "co": "gough",
@@ -1220,7 +1350,9 @@
      "project engineering"
     ],
     "note": "Recruiter ad via Gough Recruitment; client not named."
-   }
+   },
+   "fp": "senior project engineer|gough|port kembla|nsw",
+   "fs": "2026-11-17"
   },
   {
    "co": "wood",
@@ -1229,7 +1361,9 @@
    "d": "2026-11-15",
    "u": "https://to.indeed.com/aa4kt7kdmc4w",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "project engineer|wood|broadmeadows|vic",
+   "fs": "2026-11-15"
   },
   {
    "co": "aurecon",
@@ -1238,7 +1372,9 @@
    "d": "2026-11-06",
    "u": "https://to.indeed.com/aaj2j2vbtz4m",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "mechanical piping engineer|aurecon|greater adelaide|sa",
+   "fs": "2026-11-06"
   },
   {
    "co": "ansto",
@@ -1250,7 +1386,9 @@
    "src": "Indeed",
    "cn": "ANSTO",
    "sf": null,
-   "sw": null
+   "sw": null,
+   "fp": "radioactive plant engineer|ansto|lucas heights|nsw",
+   "fs": "2026-11-12"
   },
   {
    "co": "downer",
@@ -1262,7 +1400,9 @@
    "src": "Indeed",
    "cn": "Downer Group",
    "sf": null,
-   "sw": null
+   "sw": null,
+   "fp": "senior engineer|downer|cardiff|nsw",
+   "fs": "2026-11-11"
   },
   {
    "co": "pilbarapps",
@@ -1277,7 +1417,9 @@
    "sw": "Brownfield project delivery",
    "sum": {
     "sal": "$180,000 – $250,000 per year"
-   }
+   },
+   "fp": "project engineer pm brownfield projects pt hedland resi or perth fifo|pilbarapps|port hedland|wa",
+   "fs": "2026-11-10"
   },
   {
    "co": "ansto",
@@ -1289,7 +1431,9 @@
    "src": "Indeed",
    "cn": "ANSTO",
    "sf": null,
-   "sw": null
+   "sw": null,
+   "fp": "system engineer mechanical process|ansto|lucas heights|nsw",
+   "fs": "2026-11-08"
   },
   {
    "co": "sunset",
@@ -1304,7 +1448,9 @@
    "src": "Seek",
    "sum": {
     "sal": "$90,000 – $110,000 per year"
-   }
+   },
+   "fp": "engineering maintenance manager|sunset|pakenham|vic",
+   "fs": "2026-11-07"
   },
   {
    "co": "bega",
@@ -1353,7 +1499,9 @@
      "KPI",
      "contractor management"
     ]
-   }
+   },
+   "fp": "asset care planner|bega|koroit|vic",
+   "fs": "2026-11-06"
   },
   {
    "co": "cpb",
@@ -1400,7 +1548,9 @@
      "performance reporting"
     ],
     "note": "Direct applications only – no recruitment agencies."
-   }
+   },
+   "fp": "planning manager|cpb|truganina|vic",
+   "fs": "2026-11-05"
   },
   {
    "co": "ghd",
@@ -1447,7 +1597,9 @@
      "CPEng"
     ],
     "note": "Can be based at any GHD office in Queensland; no agency CVs."
-   }
+   },
+   "fp": "senior mechanical engineer mining|ghd|brisbane|qld",
+   "fs": "2026-11-05"
   },
   {
    "co": "ugl",
@@ -1496,7 +1648,9 @@
      "scheduling"
     ],
     "note": "Found on an aggregator (PitchMeAI) showing it posted about 2 days ago; check UGL careers before applying. Local Newcastle applicants preferred."
-   }
+   },
+   "fp": "project engineer|ugl|bennetts green|nsw",
+   "fs": "2026-11-04"
   },
   {
    "co": "wood",
@@ -1547,7 +1701,9 @@
      "Ampol Lytton"
     ]
    },
-   "jd": "Wood has a collaborative maintenance contract with Ampol to deliver leading maintenance and project services to their Lytton Refinery.\n\nWe are recruiting for a Mechanical Maintenance Planner with rotating & fixed asset experience to join our team.\n\nThis role will support the Lead Planner with the ongoing development and implementation of various planning and quality processes, whilst assuming responsibility for scoping, estimating & planning all work in a designated process across site.\n\nThis is a great opportunity to progress and thrive by working collectively and making an active contribution to the team.\n\nApplicants must have full work rights in Australia to be considered for this role.\n\nWood's \"Operations\" APAC East business delivers brownfields engineering, procurement, construction, optimisation, and technical services to the Oil & Gas industry and enjoys long-term partnerships with some of the region's most prominent producers.\n\nWhat we can offer\n- Meaningful and interesting projects – critical energy infrastructure that powers Australia\n- Flexible working arrangements – balance work and life with ease\n- Commitment to Diversity and Inclusion – we welcome talent from all backgrounds.\n- Competitive remuneration package – get rewarded for your skills and expertise\n- Culture of Innovation and Collaboration – work with industry leading experts in a high-performance environment\n\nReview CMMS daily for approved notifications, creating work orders\nConduct site inspections to provide a detailed scope of work\nPopulate the work order & workpack with the tasks, discipline hours, materials, specialist vendor requirements, PMRs and other services required to execute the work\nMaintain integrity of the CMMS\nReserve all stock materials, identify part numbers and all information required for the purchase of non-stock items\nAttend/Chair the Weekly Planning & Scheduling meetings\nTake feedback on the work at the completion of the job and continually improve information for future work – Create job specific tasklists, update critical BOM's\nParticipate in the development & control of the R&M Area Budgets\nDemonstrate a pro-active role in identifying safety improvements\nProvide pro-active, constructive and innovate input which will enhance present practices.\n\nEssential\nDegree or diploma in Engineering or Mechanical trade qualification\nCMMS knowledge and demonstrated experience (SAP)\nDemonstrated experience within a similar industry or related industry workplace\nHighly effective verbal and written communication skills.\n\nHighly desirable\nHighly skilled in MS Suite Skills\nActively commits to being a OH&S Leader\nWork behaviours enhance the Company's reputation\nDemonstrates discipline expertise, integrity, and the ability to influence and challenge others to behave in ways consistent with the interest of the organisation.\n\nThe successful candidate will undergo medical and background checks."
+   "jd": "Wood has a collaborative maintenance contract with Ampol to deliver leading maintenance and project services to their Lytton Refinery.\n\nWe are recruiting for a Mechanical Maintenance Planner with rotating & fixed asset experience to join our team.\n\nThis role will support the Lead Planner with the ongoing development and implementation of various planning and quality processes, whilst assuming responsibility for scoping, estimating & planning all work in a designated process across site.\n\nThis is a great opportunity to progress and thrive by working collectively and making an active contribution to the team.\n\nApplicants must have full work rights in Australia to be considered for this role.\n\nWood's \"Operations\" APAC East business delivers brownfields engineering, procurement, construction, optimisation, and technical services to the Oil & Gas industry and enjoys long-term partnerships with some of the region's most prominent producers.\n\nWhat we can offer\n- Meaningful and interesting projects – critical energy infrastructure that powers Australia\n- Flexible working arrangements – balance work and life with ease\n- Commitment to Diversity and Inclusion – we welcome talent from all backgrounds.\n- Competitive remuneration package – get rewarded for your skills and expertise\n- Culture of Innovation and Collaboration – work with industry leading experts in a high-performance environment\n\nReview CMMS daily for approved notifications, creating work orders\nConduct site inspections to provide a detailed scope of work\nPopulate the work order & workpack with the tasks, discipline hours, materials, specialist vendor requirements, PMRs and other services required to execute the work\nMaintain integrity of the CMMS\nReserve all stock materials, identify part numbers and all information required for the purchase of non-stock items\nAttend/Chair the Weekly Planning & Scheduling meetings\nTake feedback on the work at the completion of the job and continually improve information for future work – Create job specific tasklists, update critical BOM's\nParticipate in the development & control of the R&M Area Budgets\nDemonstrate a pro-active role in identifying safety improvements\nProvide pro-active, constructive and innovate input which will enhance present practices.\n\nEssential\nDegree or diploma in Engineering or Mechanical trade qualification\nCMMS knowledge and demonstrated experience (SAP)\nDemonstrated experience within a similar industry or related industry workplace\nHighly effective verbal and written communication skills.\n\nHighly desirable\nHighly skilled in MS Suite Skills\nActively commits to being a OH&S Leader\nWork behaviours enhance the Company's reputation\nDemonstrates discipline expertise, integrity, and the ability to influence and challenge others to behave in ways consistent with the interest of the organisation.\n\nThe successful candidate will undergo medical and background checks.",
+   "fp": "mechanical maintenance planner|wood|lytton|qld",
+   "fs": "2026-11-04"
   },
   {
    "co": "ugl",
@@ -1592,7 +1748,9 @@
      "maintenance campaigns"
     ],
     "note": "Must be a local Perth resident on a 5/2 roster."
-   }
+   },
+   "fp": "mid term scheduler|ugl|perth|wa",
+   "fs": "2026-11-01"
   },
   {
    "co": "babbage",
@@ -1607,7 +1765,9 @@
    "src": "Seek",
    "sum": {
     "note": "Recruiter ad (Babbage.co.nz); Seek rated you a very strong applicant. Check the ad for the end client."
-   }
+   },
+   "fp": "process project engineer|babbage|melbourne|vic",
+   "fs": "2026-11-01"
   },
   {
    "co": "perdaman",
@@ -1650,7 +1810,9 @@
      "GMP"
     ],
     "note": "Start ASAP; enquiries to careers@perdaman.com."
-   }
+   },
+   "fp": "manager ammonia|perdaman|karratha|wa",
+   "fs": "2026-10-30"
   },
   {
    "co": "alcon",
@@ -1662,7 +1824,9 @@
    "d": "2026-10-30",
    "u": "https://www.seek.com.au/job/95546746",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "production engineer 18 months|alcon|mulgrave|vic",
+   "fs": "2026-10-30"
   },
   {
    "co": "nepean",
@@ -1674,7 +1838,9 @@
    "d": "2026-10-30",
    "u": "https://to.indeed.com/aacdyx8nwxyc",
    "lvl": "Manager",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "project manager|nepean|kurri kurri|nsw",
+   "fs": "2026-10-30"
   },
   {
    "co": "ugl",
@@ -1724,7 +1890,9 @@
      "continuous improvement"
     ],
     "note": "Focus is electricity network field work, so a planning background outside ESI is a stretch but other utilities are considered."
-   }
+   },
+   "fp": "planning manager|ugl|tullamarine|vic",
+   "fs": "2026-10-29"
   },
   {
    "co": "ugl",
@@ -1733,7 +1901,9 @@
    "d": "2026-10-29",
    "u": "https://to.indeed.com/aa4d6hz2rh4n",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior planner|ugl|tullamarine|vic",
+   "fs": "2026-10-29"
   },
   {
    "co": "cpb",
@@ -1782,7 +1952,9 @@
      "Tier 1 contractor"
     ],
     "note": "Applications close 30 Nov 2026; building-services style systems, not process plant."
-   }
+   },
+   "fp": "project engineer mechanical mei north east link|cpb|melbourne|vic",
+   "fs": "2026-10-29"
   },
   {
    "co": "ansto",
@@ -1792,7 +1964,9 @@
    "u": "https://to.indeed.com/aadqnkvjpzpq",
    "lvl": "Mid",
    "src": "Indeed",
-   "cn": "ANSTO"
+   "cn": "ANSTO",
+   "fp": "maintenance planner|ansto|lucas heights|nsw",
+   "fs": "2026-10-29"
   },
   {
    "co": "cpb",
@@ -1801,7 +1975,9 @@
    "d": "2026-10-29",
    "u": "https://to.indeed.com/aawxpcw2gzy8",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "planner|cpb|brisbane|qld",
+   "fs": "2026-10-29"
   },
   {
    "co": "santos",
@@ -1847,7 +2023,9 @@
      "schedule compliance"
     ],
     "note": "Applications close COB 13 November 2026."
-   }
+   },
+   "fp": "mechanical maintenance planner|santos|brisbane|qld",
+   "fs": "2026-10-29"
   },
   {
    "co": "aurecon",
@@ -1892,7 +2070,9 @@
      "industrial facilities",
      "mentoring"
     ]
-   }
+   },
+   "fp": "lead mechanical engineer|aurecon|brisbane|qld",
+   "fs": "2026-10-29"
   },
   {
    "co": "worley",
@@ -1938,7 +2118,9 @@
      "Reporting",
      "Onshore energy"
     ]
-   }
+   },
+   "fp": "project engineer or senior project engineer|worley|melbourne|vic",
+   "fs": "2026-10-28"
   },
   {
    "co": "orchardhro",
@@ -1950,7 +2132,9 @@
    "d": "2026-10-28",
    "u": "https://www.seek.com.au/job/95509721",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "manufacturing engineer|orchardhro|ringwood|vic",
+   "fs": "2026-10-28"
   },
   {
    "co": "tdw",
@@ -1960,7 +2144,9 @@
    "u": "https://to.indeed.com/aacbtvr8r47v",
    "lvl": "Manager",
    "src": "Indeed",
-   "cn": "T.D. Williamson"
+   "cn": "T.D. Williamson",
+   "fp": "project manager ii|tdw|melbourne|vic",
+   "fs": "2026-10-28"
   },
   {
    "co": "monadelphous",
@@ -2007,7 +2193,9 @@
      "Bunbury"
     ]
    },
-   "jd": "Ref # 300061428. Region: Perth, WA, South West, WA. Classification: Professionals. Date Posted: 27-Oct-2026\n\nMonadelphous is seeking interest from an experienced Project Engineer to join our team in the South West Region of WA, supporting our Maintenance and Industrial Services Division. This role will support the South West branch across various sites.\n\nWorking with Monadelphous offers many benefits, some of which include:\nTake advantage of the South West lifestyle with a Monday to Friday role based out of Bunbury, with occasional site-based roster or travel requirements\nLong term permanent opportunity with yearly salary reviews\nOpportunity to contribute to complex Projects\nOn the job mentoring and coaching\nInternal transfer and secondment opportunities within the business\nAccess to discounted health insurance, car hire, hotels and Microsoft 365 for your home\n\nKey Responsibilities:\nBuild and foster positive relationships with key stakeholders\nReview of internal and subcontractor quality documentation\nDevelopment of RFQ's, review of quotations, manage technical queries\nCompile work packs, have input into HSE and quality documentation\nInterpret drawings, standards, and client procedures\nProvide occasional on-site support to supervisors and crews, assisting with planning, execution and resolution of project-related issues.\n\nWhat you'll bring:\nExperience in a similar role, ideally in a mining environment\nPrevious on-site experience\nDemonstrated problem solving ability\nStrong technical knowledge with an ability to influence scope development and adapt to changing conditions\nExcellent written and verbal communication skills paired with strong interpersonal skills\nProof of right to work in Australia\n\nLife at Monadelphous\nThere's lots to get involved in, celebratory or cultural events and so much more. We work hard to make Monadelphous a truly great place to work.\nWe celebrate our diversity and shared values and are committed to inclusion and equal opportunities for all. We're committed to hiring locally, encourage people of all diverse backgrounds to apply and strongly encourage women and First Nations people to submit an application\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.\nOur Maintenance and Industrial Services division specialises in providing comprehensive, multidisciplinary maintenance and improvement solutions for customers across Australia and internationally, through a network of supporting workshops and operations in key regional areas, within the resources, energy and industrial sectors. Our expertise encompasses a wide range of services including the planning, management and execution of mechanical and electrical maintenance services, shutdowns, civil and infrastructure works, fixed plant maintenance services, access solutions, specialist coatings and rail maintenance services.\nWe have been part of the Bunbury and surrounding community for more than 10 years, proud to be providing jobs for the local region in gold, lithium and alumina projects."
+   "jd": "Ref # 300061428. Region: Perth, WA, South West, WA. Classification: Professionals. Date Posted: 27-Oct-2026\n\nMonadelphous is seeking interest from an experienced Project Engineer to join our team in the South West Region of WA, supporting our Maintenance and Industrial Services Division. This role will support the South West branch across various sites.\n\nWorking with Monadelphous offers many benefits, some of which include:\nTake advantage of the South West lifestyle with a Monday to Friday role based out of Bunbury, with occasional site-based roster or travel requirements\nLong term permanent opportunity with yearly salary reviews\nOpportunity to contribute to complex Projects\nOn the job mentoring and coaching\nInternal transfer and secondment opportunities within the business\nAccess to discounted health insurance, car hire, hotels and Microsoft 365 for your home\n\nKey Responsibilities:\nBuild and foster positive relationships with key stakeholders\nReview of internal and subcontractor quality documentation\nDevelopment of RFQ's, review of quotations, manage technical queries\nCompile work packs, have input into HSE and quality documentation\nInterpret drawings, standards, and client procedures\nProvide occasional on-site support to supervisors and crews, assisting with planning, execution and resolution of project-related issues.\n\nWhat you'll bring:\nExperience in a similar role, ideally in a mining environment\nPrevious on-site experience\nDemonstrated problem solving ability\nStrong technical knowledge with an ability to influence scope development and adapt to changing conditions\nExcellent written and verbal communication skills paired with strong interpersonal skills\nProof of right to work in Australia\n\nLife at Monadelphous\nThere's lots to get involved in, celebratory or cultural events and so much more. We work hard to make Monadelphous a truly great place to work.\nWe celebrate our diversity and shared values and are committed to inclusion and equal opportunities for all. We're committed to hiring locally, encourage people of all diverse backgrounds to apply and strongly encourage women and First Nations people to submit an application\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.\nOur Maintenance and Industrial Services division specialises in providing comprehensive, multidisciplinary maintenance and improvement solutions for customers across Australia and internationally, through a network of supporting workshops and operations in key regional areas, within the resources, energy and industrial sectors. Our expertise encompasses a wide range of services including the planning, management and execution of mechanical and electrical maintenance services, shutdowns, civil and infrastructure works, fixed plant maintenance services, access solutions, specialist coatings and rail maintenance services.\nWe have been part of the Bunbury and surrounding community for more than 10 years, proud to be providing jobs for the local region in gold, lithium and alumina projects.",
+   "fp": "project engineer|monadelphous|perth|wa",
+   "fs": "2026-10-27"
   },
   {
    "co": "coogee",
@@ -2055,7 +2243,9 @@
      "RPEQ"
     ],
     "note": "Asks for a chemical engineering degree; closes 24 Nov 2026."
-   }
+   },
+   "fp": "senior process engineer|coogee|lytton|qld",
+   "fs": "2026-10-27"
   },
   {
    "co": "monadelphous",
@@ -2064,7 +2254,9 @@
    "d": "2026-10-27",
    "u": "https://to.indeed.com/aazmtnykxfhs",
    "lvl": "Lead",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "mechanical supervisor|monadelphous|perth|wa",
+   "fs": "2026-10-27"
   },
   {
    "co": "furmanite",
@@ -2076,7 +2268,9 @@
    "src": "Seek",
    "sum": {
     "note": "You applied on 2026-10-29 via Seek; Seek said on 1 Nov the application is unlikely to progress."
-   }
+   },
+   "fp": "mechanical engineer|furmanite|laverton north|vic",
+   "fs": "2026-10-27"
   },
   {
    "co": "kbr",
@@ -2123,7 +2317,9 @@
      "process plant"
     ],
     "note": "Citizenship is preferred, which may limit PR holders on Defence work."
-   }
+   },
+   "fp": "senior mechanical engineer industrial|kbr|perth|wa",
+   "fs": "2026-10-27"
   },
   {
    "co": "furmanite",
@@ -2133,7 +2329,9 @@
    "u": "https://to.indeed.com/aa9bljm7yxpt",
    "lvl": "Mid",
    "src": "Indeed",
-   "cn": "Furmanite Australia"
+   "cn": "Furmanite Australia",
+   "fp": "design engineer|furmanite|laverton north|vic",
+   "fs": "2026-10-26"
   },
   {
    "co": "downer",
@@ -2177,7 +2375,9 @@
      "work scopes"
     ],
     "note": "Requires a mechanical trade qualification."
-   }
+   },
+   "fp": "mechanical supervisor eraring|downer|eraring|nsw",
+   "fs": "2026-10-25"
   },
   {
    "co": "jameshardie",
@@ -2189,7 +2389,9 @@
    "d": "2026-10-25",
    "u": "https://www.seek.com.au/job/95423508",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "process engineer|jameshardie|carole park|qld",
+   "fs": "2026-10-25"
   },
   {
    "co": "monadelphous",
@@ -2235,7 +2437,9 @@
      "BOSIET",
      "HUET"
     ]
-   }
+   },
+   "fp": "offshore mechanical coordinator|monadelphous|perth|wa",
+   "fs": "2026-10-23"
   },
   {
    "co": "clough",
@@ -2278,7 +2482,9 @@
      "19:9 roster",
      "Karratha"
     ]
-   }
+   },
+   "fp": "smp supervisor|clough|perth|wa",
+   "fs": "2026-10-23"
   },
   {
    "co": "fenner",
@@ -2290,7 +2496,9 @@
    "d": "2026-10-23",
    "u": "https://www.seek.com.au/job/95305922",
    "lvl": "Mid / lead",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "project engineer|fenner|west footscray|vic",
+   "fs": "2026-10-23"
   },
   {
    "co": "bega",
@@ -2330,7 +2538,9 @@
      "Reliability",
      "Change management"
     ]
-   }
+   },
+   "fp": "mechanical engineer|bega|wetherill park|nsw",
+   "fs": "2026-10-23"
   },
   {
    "co": "sulzer",
@@ -2339,7 +2549,9 @@
    "d": "2026-10-23",
    "u": "https://to.indeed.com/aas4y4t4s2pq",
    "lvl": "Lead",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "mechanical supervisor|sulzer|perth|wa",
+   "fs": "2026-10-23"
   },
   {
    "co": "sharpcarter",
@@ -2359,7 +2571,9 @@
      "process improvement"
     ],
     "note": "Newly created role at a household-name manufacturer with a modern site."
-   }
+   },
+   "fp": "process engineer|sharpcarter|melbourne|vic",
+   "fs": "2026-11-22"
   },
   {
    "co": "talentpropeller",
@@ -2371,7 +2585,9 @@
    "d": "2026-11-15",
    "u": "https://to.indeed.com/aarjwzvynnn4",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "project engineer manufacturing site consolidation|talentpropeller|melbourne|vic",
+   "fs": "2026-11-15"
   },
   {
    "co": "atwell",
@@ -2383,7 +2599,9 @@
    "src": "Indeed",
    "cn": "Atwell",
    "sf": 14,
-   "sw": "Pipelines & facilities engineering"
+   "sw": "Pipelines & facilities engineering",
+   "fp": "mechanical engineer pipelines facilities|atwell|perth|wa",
+   "fs": "2026-11-12"
   },
   {
    "co": "khg",
@@ -2398,7 +2616,9 @@
    "sw": "Industrial contractor",
    "sum": {
     "note": "Posting date not shown; date is when Seek emailed it."
-   }
+   },
+   "fp": "mechanical engineer|khg|perth|wa",
+   "fs": "2026-11-18"
   },
   {
    "co": "mss",
@@ -2413,7 +2633,9 @@
    "sw": "Maintenance & reliability services",
    "sum": {
     "sal": "Hourly rate + super (temp to perm)"
-   }
+   },
+   "fp": "reliability engineer|mss|melbourne fifo dido|vic",
+   "fs": "2026-11-13"
   },
   {
    "co": "evolution",
@@ -2425,7 +2647,9 @@
    "src": "Indeed",
    "cn": "Evolution Mining",
    "sf": 14,
-   "sw": "Minerals processing"
+   "sw": "Minerals processing",
+   "fp": "maintenance shutdown planner|evolution|lake cowal|nsw",
+   "fs": "2026-11-10"
   },
   {
    "co": "equans",
@@ -2471,7 +2695,9 @@
      "solar",
      "BESS"
     ]
-   }
+   },
+   "fp": "planner epc f m|equans|sydney|nsw",
+   "fs": "2026-10-30"
   },
   {
    "co": "kannegiesser",
@@ -2483,7 +2709,9 @@
    "d": "2026-10-29",
    "u": "https://www.seek.com.au/job/95546573",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "project engineer industrial machinery|kannegiesser|melbourne|vic",
+   "fs": "2026-10-29"
   },
   {
    "co": "acciona",
@@ -2530,7 +2758,9 @@
      "LOTO"
     ],
     "note": "Degree asked for is process/chemical or I&C rather than mechanical."
-   }
+   },
+   "fp": "site engineer commissioning|acciona|perth|wa",
+   "fs": "2026-10-26"
   },
   {
    "co": "steritech",
@@ -2542,7 +2772,9 @@
    "d": "2026-10-24",
    "u": "https://www.seek.com.au/job/95450037",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "process engineer|steritech|mickleham|vic",
+   "fs": "2026-10-24"
   },
   {
    "co": "acciona",
@@ -2588,7 +2820,9 @@
      "desalination",
      "handover"
     ]
-   }
+   },
+   "fp": "project engineer mechanical|acciona|perth|wa",
+   "fs": "2026-10-23"
   },
   {
    "co": "acciona",
@@ -2635,7 +2869,9 @@
      "LOTO",
      "Alkimos"
     ]
-   }
+   },
+   "fp": "process engineer|acciona|perth|wa",
+   "fs": "2026-10-23"
   },
   {
    "co": "jadestone",
@@ -2650,7 +2886,9 @@
    "sw": "Oil & gas production",
    "sum": {
     "note": "You applied on 18 Nov 2026 via Seek. Location taken from Seek's similar-jobs search (Perth)."
-   }
+   },
+   "fp": "mechanical project engineer|jadestone|perth|wa",
+   "fs": "2026-11-18"
   },
   {
    "co": "apa",
@@ -2662,7 +2900,9 @@
    "d": "2026-11-01",
    "u": "https://www.seek.com.au/job/95602616",
    "lvl": "Senior",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "senior mechanical engineer project|apa|brisbane|qld",
+   "fs": "2026-11-01"
   },
   {
    "co": "programmed",
@@ -2682,7 +2922,9 @@
      "FMCG",
      "manufacturing"
     ]
-   }
+   },
+   "fp": "maintenance engineer fmcg|programmed|mulgrave|vic",
+   "fs": "2026-11-26"
   },
   {
    "co": "grg",
@@ -2697,7 +2939,9 @@
    "src": "Seek",
    "sum": {
     "note": "You applied on 25 Nov via Seek. Location taken from the email's similar-jobs search link."
-   }
+   },
+   "fp": "project engineer|grg|melbourne|vic",
+   "fs": "2026-11-25"
   },
   {
    "co": "woolworths",
@@ -2716,7 +2960,9 @@
      "reliability",
      "maintenance planning"
     ]
-   }
+   },
+   "fp": "reliability planner melbourne north|woolworths|broadmeadows|vic",
+   "fs": "2026-11-24"
   },
   {
    "co": "austcorp",
@@ -2732,7 +2978,9 @@
    "cn": "Austcorp Executive (client undisclosed)",
    "sf": 12,
    "sw": "Recruiter, process plant role",
-   "cat": "rec"
+   "cat": "rec",
+   "fp": "mechanical engineer|austcorp|auburn|nsw",
+   "fs": "2026-11-24"
   },
   {
    "co": "gm3",
@@ -2754,7 +3002,9 @@
      "commissioning",
      "demonstration project"
     ]
-   }
+   },
+   "fp": "project engineer vam project|gm3|wollongong|nsw",
+   "fs": "2026-11-23"
   },
   {
    "co": "entech",
@@ -2770,7 +3020,9 @@
    "sum": {
     "sal": "Excellent rewards (not stated)",
     "note": "Seek marks you as a strong applicant and a profile salary match. Melbourne or other major hubs considered; APAC exposure."
-   }
+   },
+   "fp": "senior mechanical engineer|entech|melbourne|vic",
+   "fs": "2026-11-21"
   },
   {
    "co": "minres",
@@ -2782,7 +3034,9 @@
    "src": "Indeed",
    "cn": "Mineral Resources",
    "sf": 12,
-   "sw": "Mining and processing"
+   "sw": "Mining and processing",
+   "fp": "maintenance planner|minres|onslow|wa",
+   "fs": "2026-11-16"
   },
   {
    "co": "austcorp",
@@ -2797,7 +3051,9 @@
    "sw": "Recruiter, process plant role",
    "sum": {
     "note": "You applied on 18 Nov 2026 via Seek. Location taken from Seek's similar-jobs search (Orange NSW)."
-   }
+   },
+   "fp": "senior process engineer|austcorp|orange|nsw",
+   "fs": "2026-11-18"
   },
   {
    "co": "coretalent",
@@ -2813,7 +3069,9 @@
    "sum": {
     "sal": "AUD 90 - 100 per hour",
     "note": "Posting date not shown; date is when Seek emailed it."
-   }
+   },
+   "fp": "mechanical project engineer|coretalent|perth|wa",
+   "fs": "2026-11-18"
   },
   {
    "co": "bureauveritas",
@@ -2825,7 +3083,9 @@
    "src": "Indeed",
    "cn": "Bureau Veritas",
    "sf": 12,
-   "sw": "Inspection & commissioning services"
+   "sw": "Inspection & commissioning services",
+   "fp": "mechanical commissioning engineer melbourne|bureauveritas|melbourne|vic",
+   "fs": "2026-11-16"
   },
   {
    "co": "vacupack",
@@ -2840,7 +3100,9 @@
    "sw": "Packaging machinery manufacturer",
    "sum": {
     "sal": "$80,000 – $85,000 per year"
-   }
+   },
+   "fp": "mechanical engineer|vacupack|moorabbin|vic",
+   "fs": "2026-11-13"
   },
   {
    "co": "astrum",
@@ -2852,7 +3114,9 @@
    "src": "Seek",
    "cn": "Astrum",
    "sf": 12,
-   "sw": "Major hydro project mechanical"
+   "sw": "Major hydro project mechanical",
+   "fp": "mechanical preservation engineer fifo|astrum|cooma|nsw",
+   "fs": "2026-11-10"
   },
   {
    "co": "seegroup",
@@ -2864,7 +3128,9 @@
    "src": "Indeed",
    "cn": "SEE Group",
    "sf": 12,
-   "sw": "Engineering and fabrication"
+   "sw": "Engineering and fabrication",
+   "fp": "mechanical engineer|seegroup|yatala|qld",
+   "fs": "2026-11-01"
   },
   {
    "co": "evaris",
@@ -2913,7 +3179,9 @@
     ],
     "note": "Applications close Friday 20 November 2026; cover letter required."
    },
-   "jd": "Project Engineer – Capital Projects (12-month Fixed Term Contract)\nPay Rate: $135,000 AUD – $140,000 AUD (Annum). On-site, Contract, Full-time.\n\nAt Evaris Pharma, we are committed to evolving medicines. As a growing pharmaceutical company, we take pride in our innovation, integrity and impact on patient care. We manufacture and distribute high-quality, trusted therapeutic solutions that help support healthcare professionals to effectively prevent or treat a range of medical conditions.\n\nReporting to the Engineering, Maintenance and Utilities Manager, the focus of this role is to lead and support Capital Expenditure (CAPEX) projects within our pharmaceutical manufacturing facility. Projects include major infrastructure, facility modifications, and equipment installation projects from initial concept and scoping through procurement, construction, commissioning, and validation.\n\nDuties and responsibilities:\n1. Projects\nProjects may range from small projects related to change controls, CAPA's, feasibility studies, and improvement projects to major facility, technical transfer projects or equipment upgrades. Project roles may vary from project team member to Project Lead.\nPrepare basis of design documentation to allow project feasibility including technical / engineering review, budget estimation and initial project schedule.\nPrepare financial justification and capital proposals.\nPrepare facility, utility, equipment and process design in conjunction with contractors and consultants as required.\nCo-ordinate key functional stakeholders to deliver required project outcomes.\nExecute and manage projects to achieve budget and schedule commitments.\nSupervise contractors to ensure required deliverables are provided on time and budget.\nCommission new systems, processes and equipment.\nEvaluate projects to verify objectives are achieved.\nProvide technical assistance for equipment and process fault finding as required.\nPerform validation of facilities, utilities and equipment as required.\n2. Continuous Improvement\nLead and participate in continuous Improvement projects. Provide technical and subject matter expert support to continuous improvement teams. Identify opportunities for improvements and efficiencies in production environment.\n3. Technical Support\nProvide technical and engineering support to other departments in engineering solutions, problem solving, data analysis and feasibility assessments.\n4. Quality\nProvide Engineering and Technical advice to Quality investigations and recommend or review proposed corrective and preventative actions.\n5. Safety\nEncourage a culture of Safety & Health throughout organization.\n\nKnowledge, Experience and Education requirements:\nDegree qualifications in Engineering\nOver 5 years' experience in the pharmaceutical industry.\nOver 5 years' practical engineering experience.\nExperience in equipment and process design.\nExceptional skills in organization, planning and communication.\nEffective general office and computer skills.\n\nPlease submit a covering letter and resume by Friday 20 November 2026."
+   "jd": "Project Engineer – Capital Projects (12-month Fixed Term Contract)\nPay Rate: $135,000 AUD – $140,000 AUD (Annum). On-site, Contract, Full-time.\n\nAt Evaris Pharma, we are committed to evolving medicines. As a growing pharmaceutical company, we take pride in our innovation, integrity and impact on patient care. We manufacture and distribute high-quality, trusted therapeutic solutions that help support healthcare professionals to effectively prevent or treat a range of medical conditions.\n\nReporting to the Engineering, Maintenance and Utilities Manager, the focus of this role is to lead and support Capital Expenditure (CAPEX) projects within our pharmaceutical manufacturing facility. Projects include major infrastructure, facility modifications, and equipment installation projects from initial concept and scoping through procurement, construction, commissioning, and validation.\n\nDuties and responsibilities:\n1. Projects\nProjects may range from small projects related to change controls, CAPA's, feasibility studies, and improvement projects to major facility, technical transfer projects or equipment upgrades. Project roles may vary from project team member to Project Lead.\nPrepare basis of design documentation to allow project feasibility including technical / engineering review, budget estimation and initial project schedule.\nPrepare financial justification and capital proposals.\nPrepare facility, utility, equipment and process design in conjunction with contractors and consultants as required.\nCo-ordinate key functional stakeholders to deliver required project outcomes.\nExecute and manage projects to achieve budget and schedule commitments.\nSupervise contractors to ensure required deliverables are provided on time and budget.\nCommission new systems, processes and equipment.\nEvaluate projects to verify objectives are achieved.\nProvide technical assistance for equipment and process fault finding as required.\nPerform validation of facilities, utilities and equipment as required.\n2. Continuous Improvement\nLead and participate in continuous Improvement projects. Provide technical and subject matter expert support to continuous improvement teams. Identify opportunities for improvements and efficiencies in production environment.\n3. Technical Support\nProvide technical and engineering support to other departments in engineering solutions, problem solving, data analysis and feasibility assessments.\n4. Quality\nProvide Engineering and Technical advice to Quality investigations and recommend or review proposed corrective and preventative actions.\n5. Safety\nEncourage a culture of Safety & Health throughout organization.\n\nKnowledge, Experience and Education requirements:\nDegree qualifications in Engineering\nOver 5 years' experience in the pharmaceutical industry.\nOver 5 years' practical engineering experience.\nExperience in equipment and process design.\nExceptional skills in organization, planning and communication.\nEffective general office and computer skills.\n\nPlease submit a covering letter and resume by Friday 20 November 2026.",
+   "fp": "project engineer capital projects|evaris|balcatta|wa",
+   "fs": "2026-11-06"
   },
   {
    "co": "ccind",
@@ -2928,7 +3196,9 @@
    "src": "Seek",
    "sum": {
     "sal": "$50 – $60 per hour"
-   }
+   },
+   "fp": "mechanical design engineer|ccind|unanderra|nsw",
+   "fs": "2026-11-05"
   },
   {
    "co": "nsr",
@@ -2977,7 +3247,9 @@
      "MS Project",
      "FIFO"
     ]
-   }
+   },
+   "fp": "senior maintenance planner|nsr|jundee|wa",
+   "fs": "2026-11-04"
   },
   {
    "co": "elquip",
@@ -2989,7 +3261,9 @@
    "d": "2026-11-04",
    "u": "https://to.indeed.com/aa6k94rjvrqw",
    "lvl": "Mid",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "mechanical engineer|elquip|rydalmere|nsw",
+   "fs": "2026-11-04"
   },
   {
    "co": "coretalent",
@@ -3005,7 +3279,9 @@
    "sum": {
     "sal": "AUD 210000 - 340000 per annum",
     "note": "Seen in Seek's 'jobs that match your experience' list on 1 Nov 2026."
-   }
+   },
+   "fp": "mechanical engineer|coretalent|sydney|nsw",
+   "fs": "2026-11-01"
   },
   {
    "co": "engie",
@@ -3052,7 +3328,9 @@
      "CPEng"
     ],
     "note": "Advertised from Southbank VIC but the plant (Pelican Point) is in Adelaide, SA."
-   }
+   },
+   "fp": "senior mechanical engineer|engie|southbank|vic",
+   "fs": "2026-10-30"
   },
   {
    "co": "regroup",
@@ -3097,7 +3375,9 @@
      "KPIs"
     ],
     "note": "You applied on 1 Nov via Seek"
-   }
+   },
+   "fp": "reliability engineer|regroup|dandenong|vic",
+   "fs": "2026-10-29"
   },
   {
    "co": "boral",
@@ -3142,7 +3422,9 @@
      "Reporting",
      "Quarry operations"
     ]
-   }
+   },
+   "fp": "maintenance planner|boral|sydney|nsw",
+   "fs": "2026-10-29"
   },
   {
    "co": "engie",
@@ -3186,7 +3468,9 @@
      "continuous improvement"
     ],
     "note": "Junior-to-mid level; plant (Pelican Point) is in Adelaide, SA."
-   }
+   },
+   "fp": "mechanical engineer|engie|southbank|vic",
+   "fs": "2026-10-29"
   },
   {
    "co": "minres",
@@ -3198,7 +3482,9 @@
    "d": "2026-10-28",
    "u": "https://to.indeed.com/aagnbtnsvrmb",
    "lvl": "Senior",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "senior mechanical engineer|minres|osborne park|wa",
+   "fs": "2026-10-28"
   },
   {
    "co": "fortescue",
@@ -3210,7 +3496,9 @@
    "d": "2026-10-26",
    "u": "https://to.indeed.com/aaps7zqhzqvc",
    "lvl": "Lead",
-   "src": "Indeed"
+   "src": "Indeed",
+   "fp": "lead construction planner blacksmith|fortescue|perth|wa",
+   "fs": "2026-10-26"
   },
   {
    "co": "programmed",
@@ -3222,7 +3510,9 @@
    "d": "2026-10-23",
    "u": "https://www.seek.com.au/job/95419748",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "project engineer|programmed|brooklyn|vic",
+   "fs": "2026-10-23"
   },
   {
    "co": "jdn",
@@ -3234,7 +3524,9 @@
    "d": "2026-10-23",
    "u": "https://www.seek.com.au/job/95390284",
    "lvl": "Senior",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "senior mechanical engineer|jdn|dandenong south|vic",
+   "fs": "2026-10-23"
   },
   {
    "co": "privadv",
@@ -3254,7 +3546,9 @@
      "permanent",
      "9-day fortnight"
     ]
-   }
+   },
+   "fp": "mechanical engineer|privadv|port melbourne|vic",
+   "fs": "2026-11-26"
   },
   {
    "co": "defendtex",
@@ -3266,7 +3560,9 @@
    "src": "Seek",
    "cn": "DefendTex",
    "sf": 10,
-   "sw": "Defence manufacturing"
+   "sw": "Defence manufacturing",
+   "fp": "senior mechanical engineer|defendtex|dandenong south|vic",
+   "fs": "2026-11-21"
   },
   {
    "co": "defendtex",
@@ -3278,7 +3574,9 @@
    "src": "Seek",
    "cn": "DefendTex",
    "sf": 10,
-   "sw": "Defence manufacturing"
+   "sw": "Defence manufacturing",
+   "fp": "mechanical engineers|defendtex|dandenong south|vic",
+   "fs": "2026-11-15"
   },
   {
    "co": "ausdrill",
@@ -3290,7 +3588,9 @@
    "src": "Indeed",
    "cn": "Ausdrill",
    "sf": 10,
-   "sw": "Mining services maintenance"
+   "sw": "Mining services maintenance",
+   "fp": "maintenance planner|ausdrill|kewdale|wa",
+   "fs": "2026-11-08"
   },
   {
    "co": "pacnat",
@@ -3302,7 +3602,9 @@
    "src": "Indeed",
    "cn": "Pacific National",
    "sf": 10,
-   "sw": "Rail maintenance facilities"
+   "sw": "Rail maintenance facilities",
+   "fp": "infrastructure maintenance engineer|pacnat|tighes hill|nsw",
+   "fs": "2026-11-01"
   },
   {
    "co": "maxilift",
@@ -3317,7 +3619,9 @@
    "src": "Seek",
    "sum": {
     "sal": "$90,000 – $110,000 per year"
-   }
+   },
+   "fp": "mechanical engineer|maxilift|dandenong south|vic",
+   "fs": "2026-10-28"
   },
   {
    "co": "chandler",
@@ -3361,7 +3665,9 @@
      "reliability"
     ],
     "note": "Mandarin fluency is essential; recruiter is Mark Seery."
-   }
+   },
+   "fp": "mechanical enginneer|chandler|rutherford|nsw",
+   "fs": "2026-10-28"
   },
   {
    "co": "espartners",
@@ -3373,7 +3679,9 @@
    "d": "2026-10-23",
    "u": "https://www.seek.com.au/job/95312934",
    "lvl": "Mid",
-   "src": "Seek"
+   "src": "Seek",
+   "fp": "commissioning engineer|espartners|truganina|vic",
+   "fs": "2026-10-23"
   },
   {
    "co": "acquiretalent",
@@ -3386,7 +3694,9 @@
    "u": "https://www.seek.com.au/job/95956820",
    "lvl": "Mid",
    "src": "Seek",
-   "cat": "rec"
+   "cat": "rec",
+   "fp": "project engineer|acquiretalent|sydney|nsw",
+   "fs": "2026-11-24"
   },
   {
    "co": "deel",
@@ -3399,7 +3709,9 @@
    "u": "https://to.indeed.com/aar42njdx2ml",
    "lvl": "Mid",
    "src": "Indeed",
-   "cat": "rec"
+   "cat": "rec",
+   "fp": "mechanical engineer|deel|melbourne|vic",
+   "fs": "2026-11-24"
   },
   {
    "co": "qube",
@@ -3411,7 +3723,9 @@
    "src": "Indeed",
    "cn": "Qube",
    "sf": 8,
-   "sw": "Ports and logistics"
+   "sw": "Ports and logistics",
+   "fp": "maintenance planner|qube|port melbourne|vic",
+   "fs": "2026-11-19"
   },
   {
    "co": "alstom",
@@ -3426,7 +3740,9 @@
    "sw": "Rail rolling stock",
    "sum": {
     "note": "Contract role."
-   }
+   },
+   "fp": "reliability engineer|alstom|melbourne|vic",
+   "fs": "2026-11-17"
   },
   {
    "co": "goalindig",
@@ -3438,7 +3754,9 @@
    "src": "Seek",
    "cn": "Goal Indigenous Services",
    "sf": 8,
-   "sw": "Infrastructure asset management"
+   "sw": "Infrastructure asset management",
+   "fp": "asset engineer|goalindig|williamstown|vic",
+   "fs": "2026-11-13"
   },
   {
    "co": "cimic",
@@ -3450,7 +3768,9 @@
    "src": "Indeed",
    "cn": "CIMIC Group",
    "sf": 8,
-   "sw": "Construction and infrastructure"
+   "sw": "Construction and infrastructure",
+   "fp": "senior project engineer|cimic|brisbane|qld",
+   "fs": "2026-11-09"
   }
  ],
  "news": [
@@ -5378,121 +5698,126 @@
     "e": "BHCTGpkHsQ2lCovZ1vyLYYXEEbqxDAcV7N/T8Yhd71bwEZGGZrGZ5Q5EWQqcZX4DKFw9PaouqzzW8+0AoSyghDU=",
     "iv": "397pbxdFaO9E9BS0",
     "ct": "WTkW4Gm1odXvQ4Xp25mxrRN5gXmEndhNLs/Y3rUVBShCiYLmSzTXPhMBlO5gtnJkk2TmD28Lj9kF4BFxDlS6a1CufuLSEAl1loTyBO/1Ciafs54nuVcPYJ7YVmIOU0hhZpE+hC8w2mL7aD1sm/d2zUKGUYqFCV/oOkGfeMpj/TquX4HocwMSDgSWfaNhL8Bgppe+iaUFXvclF1jllaL9Z9sc5YS/gPj7YOxsTRv7Czwfms365WfenOalJrCfnsf/gPMZsv/lLV82zEOBbn2yqwJa5sRLWNlKb2tic/7m4uW+tqROn9Al0aYhk5SfkkmZq+lDd4aJA6xgVQH1ZKtQRRfCdCrQobuK4hX4KVLCVKPnoXpKp30N0VrfKkr+vTSqUq3SFDRTszbKFabVRBRnbFEOO9lgAai1AShyO5QfZNBZ4iSZjxt/KoRGeb1eLT/2MJJCRGnf2GQ3bEvEi9OcidJI0ikH5ZusuIdnic0Jl5K4jvFWEIueE7/4thLlvyS1ASaOCXXELt9GLlR35wdP3skQee5FVNLytBns3apnaBFY/I/q2SY="
+   },
+   {
+    "e": "BMEGYHyL0NYF3U0qneKwZ8lCHlBsF+ntF+lykOhoqm5rw8fa4uxsy6gd7uUwWo2VBk4b46EThUbpt6Z73THLAQw=",
+    "iv": "dd1YWKMyXj6hn/Ut",
+    "ct": "KcyhnuZfc2cLLPGm4gHTcxKMiLIXUZLOGwrlAel/M/30TsHiwuGMz1/URExgG/eKIqesEXkBSBvNKKQ8aI0oUzVga/9T+h6mke9zNo0NoU4sThyrSnFxXZgg1Zkn/SQhE0sYqq+fSGeJVVY4LmMEWGieBnKpUi0jl6fMGvibUrmnFrJoLfPevs5Hgqvo/TncXWtSywyMIzafN0zDFmp2XkIlzHTC7sA3D33JrqHhpm2WjqCeeL0n6MrTe80kUqU5rgnKFUA3J9zNGkLa2+J/EVOyDZPPlFQs/9W3YOvzPyTbg2jMz4PfCPm7Sc0ge93R+BSH2HkDvwMGkmD7/jiRWWPQJO1yDuGJH+nYLeNgiACdC2Vbxifccm14OQQ4kj+RQ4Gf636Ba7D/BJNeZxCtnidf1SvsdGS72R0ex3hExO6U39tsNcyEA/Yk4obmqFM0GIXkSp1rPeA2AG8bRdMF1hNw4RLo9Qgv9OPvVpDr7dinXRcrjgNXaIb75bZoEIWw3KX/2vA6fPbQL0uqEXVf+mee"
    }
   ],
   "seen": [
-   "f6c079e4ea6f348b1d5a",
-   "ef1e0099caffbc0245b3",
-   "a184d56cca060e9cd1f9",
-   "ff19754be78b534e37d8",
-   "a22fae197e016fb8dd0f",
-   "211090a27a4c6095b8f8",
-   "5e7796230bcce508091f",
-   "a64225d9328d470edadb",
-   "545be243c5bd1f65df95",
    "2ed4618d58bcbbf4a9b1",
-   "7b6569b884ba56229a8a",
-   "a2fe1acf98d13f109dfb",
-   "76e6a0f326a353418eba",
-   "46126aeabcea500626ff",
-   "1c66a6e0de9a9b189ea7",
-   "6225e5ce15da6c0c6942",
-   "447e26887aed50f65625",
-   "8778b74cfdcb4f14feb8",
-   "47639ec6529c95008325",
-   "80c89dedc04e7e2f85a8",
-   "4557fb0f10ac2d0e1d64",
-   "7fe9a7a6862ef0411cd4",
-   "776cf0256b195dde2083",
-   "749041aa125e14689523",
-   "51786894ff3584906836",
-   "7e779944fbbcbbcc0470",
-   "a768091796da8efa24bc",
-   "cb8da3bf7071261d4395",
-   "b70b28558b60b289d713",
-   "23174ca6b4947498554d",
-   "22fb7bb2b36cabbd4390",
-   "b10513c8a96543e6522d",
-   "4c0d9bcff00535efdb26",
-   "4203085fed4c231ded12",
-   "d42150835da301ac7907",
-   "c6b4132259fcd9438f28",
    "baf3620ce414ea02e393",
-   "69e4bcd030cade44366f",
-   "eb48005ec7b1681a28e6",
-   "c6a03045a88903bbef5c",
-   "bd290747ff15a850d134",
-   "b72309ad037d1802acde",
-   "896e7cea87f18e0c223f",
-   "dc5181b1956e3dbb1b0c",
-   "445c53738d660f1b13df",
-   "7f7ff2757425d08c3378",
-   "61b38883277ee40232bd",
-   "e44ffe37e125f206434e",
-   "7633b9ab3e7dd3f91d36",
-   "cc5e77b1ef823ddc55a0",
-   "327d2a2e055205d33e32",
-   "bec623035cc89bbb2150",
-   "2c08ef697afe94854670",
-   "ccab4ceac217d64e29b7",
-   "bdf49bb3ec2b9d2333e3",
-   "58bf7d86e605df0deb43",
-   "e65ea8d62f1c82fc26c3",
-   "85012032d8e86ffcd4ec",
-   "a0d165fc1b858aefe12e",
-   "b20b0e48ed9f7d949f8a",
-   "df11cf8b69ee19c7a084",
-   "38da7d3866c75478b972",
+   "6225e5ce15da6c0c6942",
+   "c895f3413ea16a0bad5c",
+   "58ecfc506ac0be9f511c",
+   "8b4b6dca1eafe61100c6",
+   "776cf0256b195dde2083",
+   "c918bd4aafc67b4b75b3",
    "71e10bb85dc123d3bfd3",
-   "5b64a816d971c81e26e8",
-   "f37bef1f868be188ad47",
-   "053855b76fae0ab13af5",
-   "b314eddf41a7d369ade1",
-   "a528bd8e0ba4cebaab8a",
-   "392e17f8b46d51f862d8",
-   "0f6ae5835115ad6d518b",
-   "b7c49997d0f6486be0ef",
-   "e6476b56ad62c7ee3d5f",
-   "21834ae1fdfe400dfff8",
-   "45f2f87fd8f625c1803b",
+   "211090a27a4c6095b8f8",
+   "b10513c8a96543e6522d",
+   "df11cf8b69ee19c7a084",
    "334962941b4442c4816d",
-   "9319d84892692d6a5e63",
-   "1340b66b2236e3bf99ae",
+   "bd290747ff15a850d134",
+   "bec623035cc89bbb2150",
+   "69e4bcd030cade44366f",
+   "c6a03045a88903bbef5c",
+   "76e6a0f326a353418eba",
+   "8778b74cfdcb4f14feb8",
+   "80c89dedc04e7e2f85a8",
+   "5e7796230bcce508091f",
+   "f6c079e4ea6f348b1d5a",
+   "d42150835da301ac7907",
+   "a768091796da8efa24bc",
+   "a0d165fc1b858aefe12e",
+   "87a785f22d551d01e67d",
+   "8255115f4fdff02c0f4a",
+   "4557fb0f10ac2d0e1d64",
+   "a3c5c9e2cec94c4b1b63",
+   "a184d56cca060e9cd1f9",
+   "ef1e0099caffbc0245b3",
+   "eb48005ec7b1681a28e6",
+   "e44ffe37e125f206434e",
+   "cb8da3bf7071261d4395",
    "cbb9c568382cfde7ae20",
-   "31bb37a4b06e3b949fd1",
-   "f3856b0d05209efe03ef",
-   "319a088765e08277682d",
+   "e63149344ebbf1b21125",
+   "ff19754be78b534e37d8",
+   "07d4774a2453cd7d1b26",
+   "4c0d9bcff00535efdb26",
+   "22fb7bb2b36cabbd4390",
+   "bdf49bb3ec2b9d2333e3",
+   "b20b0e48ed9f7d949f8a",
+   "2692296e33ad7e99d696",
+   "7fe9a7a6862ef0411cd4",
    "00afaa8ef75c2d2c367d",
-   "6a392d583a1050821c7e",
-   "4bffb59abce715a361e4",
-   "4ba2fe183ed9f94c571f",
-   "425472b1dd802b90bc2e",
-   "0df5bf3d7d37f2d8e8f3",
-   "9d58d30dd6945b81ab1e",
+   "61b38883277ee40232bd",
    "d24ce4fa6b47b1829b4c",
-   "36ddf1439632f1dc6596",
+   "ccab4ceac217d64e29b7",
+   "896e7cea87f18e0c223f",
+   "7e779944fbbcbbcc0470",
+   "9d58d30dd6945b81ab1e",
+   "73a7ed89d2358c227a41",
+   "392e17f8b46d51f862d8",
+   "4203085fed4c231ded12",
    "242643079ebe2793b3e9",
+   "584e74d942712fa8ac1a",
+   "81afc5973c5cffdb49aa",
+   "6a392d583a1050821c7e",
+   "0f6ae5835115ad6d518b",
+   "053855b76fae0ab13af5",
+   "45f2f87fd8f625c1803b",
+   "23174ca6b4947498554d",
+   "02c8e093dc73afc1f4e6",
+   "327d2a2e055205d33e32",
+   "38da7d3866c75478b972",
+   "cc5e77b1ef823ddc55a0",
+   "a22fae197e016fb8dd0f",
+   "85012032d8e86ffcd4ec",
+   "0df5bf3d7d37f2d8e8f3",
+   "7d5866c1a38dd4819417",
+   "e65ea8d62f1c82fc26c3",
+   "c6b4132259fcd9438f28",
+   "b314eddf41a7d369ade1",
+   "425472b1dd802b90bc2e",
+   "1c66a6e0de9a9b189ea7",
+   "21834ae1fdfe400dfff8",
+   "2c08ef697afe94854670",
+   "7f7ff2757425d08c3378",
+   "f37bef1f868be188ad47",
+   "46126aeabcea500626ff",
+   "51786894ff3584906836",
+   "dc5181b1956e3dbb1b0c",
+   "a2fe1acf98d13f109dfb",
+   "e6476b56ad62c7ee3d5f",
+   "f3856b0d05209efe03ef",
+   "36ddf1439632f1dc6596",
+   "749041aa125e14689523",
+   "447e26887aed50f65625",
+   "b1c02169c1d3b06001d9",
+   "b70b28558b60b289d713",
+   "b7c49997d0f6486be0ef",
+   "1340b66b2236e3bf99ae",
+   "077896cf6edf6248b6f3",
+   "b72309ad037d1802acde",
+   "58bf7d86e605df0deb43",
+   "319a088765e08277682d",
    "962ff4ac2ddfce2ba3ec",
    "ec8a1883b18c318359e3",
-   "077896cf6edf6248b6f3",
-   "07d4774a2453cd7d1b26",
-   "584e74d942712fa8ac1a",
-   "fbcd2e7e4227da023cd0",
-   "58ecfc506ac0be9f511c",
-   "b1c02169c1d3b06001d9",
-   "2692296e33ad7e99d696",
-   "c895f3413ea16a0bad5c",
-   "73a7ed89d2358c227a41",
+   "7633b9ab3e7dd3f91d36",
+   "a528bd8e0ba4cebaab8a",
+   "31bb37a4b06e3b949fd1",
+   "5b64a816d971c81e26e8",
+   "a64225d9328d470edadb",
+   "7b6569b884ba56229a8a",
+   "9319d84892692d6a5e63",
    "8dc6823e83bb94e4cb85",
-   "8b4b6dca1eafe61100c6",
-   "c918bd4aafc67b4b75b3",
-   "81afc5973c5cffdb49aa",
-   "a3c5c9e2cec94c4b1b63",
-   "8255115f4fdff02c0f4a",
-   "87a785f22d551d01e67d",
-   "e63149344ebbf1b21125",
-   "7d5866c1a38dd4819417",
-   "02c8e093dc73afc1f4e6"
+   "47639ec6529c95008325",
+   "4ba2fe183ed9f94c571f",
+   "4bffb59abce715a361e4",
+   "445c53738d660f1b13df",
+   "fbcd2e7e4227da023cd0",
+   "545be243c5bd1f65df95"
   ]
  }
 }
