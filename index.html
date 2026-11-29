@@ -658,6 +658,32 @@ html.locked #lock{display:grid;position:fixed;inset:0;z-index:5000;background:#f
 .lockerr{min-height:20px;color:#b42318;font-size:13.5px;font-weight:500}
 @media (prefers-reduced-motion:no-preference){.lockbox.shake{animation:shake .35s}}
 @keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+
+/* Phase 3-4: bands, breakdown, gaps, job pins, roadmap */
+.band{display:inline-block;font:600 11.5px/1 var(--body);padding:4px 8px;border-radius:999px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.b-strong{background:#dcfce7;color:#166534}.b-good{background:#dbeafe;color:#1e3a8a}.b-maybe{background:#fef3c7;color:#92400e}.b-weak{background:#eef0f2;color:#5d6662}
+.mparts{display:grid;gap:8px}
+.mp{display:grid;grid-template-columns:140px 1fr 48px;grid-template-areas:"l b v" "w w w";column-gap:10px;row-gap:2px;align-items:center;font-size:14px}
+.mp .ml{grid-area:l;font-weight:600}.mp .mbar{grid-area:b}.mp .mv{grid-area:v;text-align:right;font-variant-numeric:tabular-nums;color:var(--faint)}.mp .mw{grid-area:w;font-size:12.5px;color:var(--faint)}
+.mbar{display:block;height:7px;border-radius:99px;background:#eef0f2;overflow:hidden}.mbar i{display:block;height:100%;background:var(--ink);border-radius:99px}
+.mp.neg .mbar i{background:#c0262d}.mp.neg .mv{color:#c0262d}
+.gh{font:600 13px var(--body);margin:14px 0 8px;color:var(--ink)}.gh .n{color:var(--faint);font-weight:500;margin-left:4px}
+.kws.gap span{background:#fff7ed;border-color:#fed7aa;color:#9a3412;display:inline-flex;align-items:center;gap:6px}
+.kws.gap button{font:600 11.5px var(--body);border:1px solid #fdba74;background:#fff;color:#9a3412;border-radius:999px;padding:2px 8px;cursor:pointer}
+.jpin{display:grid;place-items:center;min-width:28px;height:20px;padding:0 4px;border-radius:6px;font:700 11px/1 var(--body);border:1.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.jpin.b-strong{background:#16a34a;color:#fff}.jpin.b-good{background:#2563eb;color:#fff}.jpin.b-maybe{background:#f59e0b;color:#111}.jpin.b-weak{background:#9aa19e;color:#fff}
+.jpop h4{margin:8px 0 4px;font:600 15px/1.3 var(--display)}.jpop p{margin:0 0 8px;font-size:13px}.jpop .btn{display:inline-block;margin-bottom:6px}.jpop .muted{font-size:11.5px;margin:0}
+.road .rhead{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}.seg button{font:500 13.5px var(--body);padding:8px 12px;border:0;background:#fff;color:var(--ink);cursor:pointer}.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.rcard{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}.rcard h3{margin:0 0 6px;font:600 15px var(--display)}.rcard h4{font:600 12.5px var(--body);margin:12px 0 6px;color:var(--faint)}.rcard p{margin:0}
+.rstats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.rstats span{display:flex;flex-direction:column;font-size:12px;color:var(--faint)}.rstats b{font:700 20px var(--display);color:var(--ink)}
+.dm{display:grid;grid-template-columns:minmax(0,1fr) 70px 22px auto;gap:8px;align-items:center;font-size:13px;margin:5px 0}.dm span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dm b{text-align:right;font-variant-numeric:tabular-nums}
+.mini{font:600 11.5px var(--body);border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 8px;cursor:pointer;color:var(--ink)}
+.miles{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}.miles li{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff}
+.miles label{display:flex;gap:10px;align-items:center;font-size:14.5px;cursor:pointer}.miles input{width:18px;height:18px;accent-color:#16a34a}.miles li.done span{text-decoration:line-through;color:var(--faint)}
+.road h3 .n{color:var(--faint);font:500 13px var(--body);margin-left:6px}
+@media (max-width:600px){.mp{grid-template-columns:110px 1fr 42px}.rgrid{grid-template-columns:1fr}.dm{grid-template-columns:minmax(0,1fr) 54px 20px auto}}
 </style>
 </head>
 <body>
@@ -1218,10 +1244,20 @@ function mapVisible(it){const f=mapFilter;
   if(f.hire&&!it.jobs.length)return false;if(f.cat&&!it.cats.includes(f.cat))return false;
   if(f.q){const hay=(it.n+" "+cos(it).map(coName).join(" ")+" "+it.loc+" "+it.cats.map(c=>CATS[c].l).join(" ")).toLowerCase();if(!hay.includes(f.q))return false}
   return true}
-function drawMarkers(){if(!map)return;ITEMS.forEach(it=>{const v=mapVisible(it);if(v&&!map.hasLayer(it.m))it.m.addTo(map);if(!v&&map.hasLayer(it.m))map.removeLayer(it.m)});if(typeof drawMySites==="function"&&typeof MYSITES!=="undefined")drawMySites()}
+const GEO={"melbourne":[-37.814,144.963],"laverton north":[-37.835,144.79],"laverton":[-37.86,144.77],"tullamarine":[-37.7,144.88],"broadmeadows":[-37.68,144.92],"hallam":[-38.0,145.27],"clayton":[-37.925,145.12],"newcastle":[-32.927,151.776],"corio":[-38.07,144.36],"geelong":[-38.15,144.36],"south geelong":[-38.165,144.36],"mayfield":[-32.9,151.73],"footscray":[-37.8,144.9],"west footscray":[-37.8,144.875],"boronia":[-37.86,145.285],"silverwater":[-33.835,151.045],"bomaderry":[-34.85,150.61],"nowra":[-34.88,150.6],"rooty hill":[-33.77,150.84],"kemps creek":[-33.88,150.79],"docklands":[-37.815,144.945],"moree":[-29.46,149.84],"perth":[-31.95,115.86],"brisbane":[-27.47,153.025],"south brisbane":[-27.48,153.02],"spring hill":[-27.46,153.025],"camberwell":[-37.84,145.07],"gladstone":[-23.84,151.26],"curtis island":[-23.75,151.2],"epping":[-37.65,145.03],"dandenong south":[-38.02,145.21],"dandenong":[-37.99,145.21],"wetherill park":[-33.85,150.9],"sydney":[-33.87,151.21],"mulgrave":[-37.93,145.18],"ravenhall":[-37.77,144.75],"northgate":[-27.39,153.07],"berkeley vale":[-33.34,151.43],"matraville":[-33.96,151.23],"bondi junction":[-33.89,151.25],"grantham":[-27.58,152.2],"horsley park":[-33.84,150.85],"port melbourne":[-37.84,144.93],"chelsea heights":[-38.04,145.13],"rocklea":[-27.54,153.0],"henderson":[-32.16,115.77],"ringwood":[-37.815,145.23],"kurnell":[-34.01,151.2],"huntingwood":[-33.8,150.88],"west perth":[-31.95,115.84],"port kembla":[-34.47,150.89],"wollongong":[-34.42,150.89],"unanderra":[-34.45,150.85],"adelaide":[-34.93,138.6],"lucas heights":[-34.05,150.98],"cardiff":[-32.94,151.66],"port hedland":[-20.31,118.6],"pakenham":[-38.07,145.48],"koroit":[-38.29,142.37],"truganina":[-37.82,144.73],"bennetts green":[-32.995,151.69],"lytton":[-27.42,153.15],"karratha":[-20.74,116.85],"kurri kurri":[-32.82,151.48],"eraring":[-33.06,151.52],"lake macquarie":[-33.0,151.6],"carole park":[-27.62,152.93],"lake cowal":[-33.65,147.4],"mickleham":[-37.55,144.91],"auburn":[-33.85,151.03],"onslow":[-21.64,115.11],"orange":[-33.28,149.1],"moorabbin":[-37.94,145.06],"cooma":[-36.24,149.12],"yatala":[-27.75,153.22],"balcatta":[-31.87,115.82],"jundee":[-26.36,120.62],"rydalmere":[-33.81,151.03],"southbank":[-37.825,144.96],"osborne park":[-31.9,115.81],"brooklyn":[-37.82,144.85],"kewdale":[-31.98,115.95],"tighes hill":[-32.91,151.75],"rutherford":[-32.72,151.53],"williamstown":[-37.86,144.9],"south west wa":[-33.33,115.64],"murrin murrin":[-28.77,121.89],"goldfields":[-30.75,121.47],"maitland":[-32.73,151.55],"kwinana":[-32.24,115.77],"altona":[-37.87,144.83],"somerton":[-37.64,144.95],"campbellfield":[-37.66,144.96],"thomastown":[-37.68,145.01],"derrimut":[-37.8,144.77],"keilor park":[-37.72,144.85],"botany":[-33.95,151.2],"smithfield":[-33.85,150.94],"ingleburn":[-34.0,150.87],"kooragang":[-32.87,151.75],"tomago":[-32.82,151.72],"pinkenba":[-27.43,153.12],"narangba":[-27.2,152.96],"numurkah":[-36.09,145.44],"hastings":[-38.3,145.19],"bayswater":[-37.84,145.27],"scoresby":[-37.9,145.23],"braeside":[-38.0,145.12],"seven hills":[-33.77,150.94],"penrith":[-33.75,150.69],"blacktown":[-33.77,150.91],"parramatta":[-33.815,151.0],"liverpool":[-33.92,150.92],"campbelltown":[-34.07,150.82],"gosford":[-33.43,151.34],"hunter":[-32.75,151.4],"illawarra":[-34.5,150.85],"shoalhaven":[-34.87,150.6],"ipswich":[-27.61,152.76],"townsville":[-19.26,146.82],"darwin":[-12.46,130.84],"hobart":[-42.88,147.33],"canberra":[-35.28,149.13],"bunbury":[-33.33,115.64],"kalgoorlie":[-30.75,121.47],"albury":[-36.08,146.92],"wodonga":[-36.12,146.89],"bendigo":[-36.76,144.28],"ballarat":[-37.56,143.85],"morwell":[-38.24,146.4],"latrobe valley":[-38.2,146.4],"griffith":[-34.29,146.05],"wagga wagga":[-35.12,147.37],"narrabri":[-30.33,149.78],"tottenham":[-37.8,144.86]};
+const GEO_KEYS=Object.keys(GEO).sort((a,b)=>b.length-a.length);
+function jobGeo(j){const l=(j.loc||"").toLowerCase();for(const k of GEO_KEYS){if(new RegExp("(^|[^a-z])"+k+"($|[^a-z])").test(l))return GEO[k]}return null}
+let JOBMK=null;
+function buildJobMarkers(){JOBMK=[];const seen={};JOBS.forEach(j=>{if(isPoor(j))return;const g=jobGeo(j);if(!g)return;const key=g.join();const n=seen[key]=(seen[key]||0)+1;const ang=n*2.4,r=n>1?0.007*Math.sqrt(n):0;const m=matchOf(j);
+  const mk=L.marker([g[0]+r*Math.sin(ang),g[1]+r*Math.cos(ang)],{icon:L.divIcon({className:"",html:`<span class="jpin b-${m.band}">${m.score}</span>`,iconSize:[28,20],iconAnchor:[14,10],popupAnchor:[0,-10]}),title:j.t,zIndexOffset:600});
+  mk.bindPopup(()=>`<div class="jpop">${bandChip(m)} <b>${m.score}% match</b><h4>${esc(j.t)}</h4><p>${esc(jobCo(j))}<br>${esc(j.loc)}</p><a class="btn primary" href="${jobHref(j)}">Open job</a><p class="muted">Pinned to the suburb, not the exact site.</p></div>`,{maxWidth:280,minWidth:220});
+  JOBMK.push({j,mk})})}
+function resetJobMk(){if(JOBMK&&map)JOBMK.forEach(x=>map.removeLayer(x.mk));JOBMK=null;if(map&&mapFilter.jobs)drawMarkers()}
+function drawMarkers(){if(!map)return;
+  if(mapFilter.jobs){if(!JOBMK)buildJobMarkers();JOBMK.forEach(({j,mk})=>{const v=!mapFilter.q||(j.t+" "+jobCo(j)+" "+j.loc).toLowerCase().includes(mapFilter.q);if(v&&!map.hasLayer(mk))mk.addTo(map);if(!v&&map.hasLayer(mk))map.removeLayer(mk)})}else if(JOBMK)JOBMK.forEach(({mk})=>{if(map.hasLayer(mk))map.removeLayer(mk)});ITEMS.forEach(it=>{const v=mapVisible(it);if(v&&!map.hasLayer(it.m))it.m.addTo(map);if(!v&&map.hasLayer(it.m))map.removeLayer(it.m)});if(typeof drawMySites==="function"&&typeof MYSITES!=="undefined")drawMySites()}
 function mapChips(){
   const f=mapFilter;const c=(label,pressed,act,dot)=>`<button class="chip" aria-pressed="${pressed}" data-act="${act}">${dot?`<i class="d" style="--c:${dot}"></i>`:""}${label}</button>`;
-  $("#mapchips").innerHTML=c("Everything",f.kind==="all"&&!f.hire&&!f.cat,"all")+c("Plants",f.kind==="plant","kind:plant")+c("Projects",f.kind==="project","kind:project")+c("Offices",f.kind==="office","kind:office")+c("My sites",f.kind==="mine","kind:mine","#2a5bd7")+c("Hiring now",f.hire,"hire","#22c55e")+
+  $("#mapchips").innerHTML=c("Everything",f.kind==="all"&&!f.hire&&!f.cat,"all")+c("Plants",f.kind==="plant","kind:plant")+c("Projects",f.kind==="project","kind:project")+c("Offices",f.kind==="office","kind:office")+c("My sites",f.kind==="mine","kind:mine","#2a5bd7")+c("Hiring now",f.hire,"hire","#22c55e")+c("Jobs by match",!!f.jobs,"jobs","#7c3aed")+
    (f.cat?c(CATS[f.cat].l+" ✕",true,"cat:",col(f.cat)):"")+
    Object.keys(CATS).filter(k=>k!==f.cat).map(k=>c(CATS[k].l,false,"cat:"+k,col(k))).join("");
 }
@@ -1229,6 +1265,7 @@ $("#mapchips").addEventListener("click",e=>{const b=e.target.closest("[data-act]
   if(a==="all")mapFilter={kind:"all",cat:null,hire:false,q:mapFilter.q};
   else if(a.startsWith("kind:")){const k=a.slice(5);mapFilter.kind=mapFilter.kind===k?"all":k}
   else if(a==="hire")mapFilter.hire=!mapFilter.hire;
+  else if(a==="jobs")mapFilter.jobs=!mapFilter.jobs;
   else if(a.startsWith("cat:"))mapFilter.cat=a.slice(4)||null;
   mapChips();drawMarkers()});
 $("#mq").addEventListener("input",e=>{mapFilter.q=e.target.value.trim().toLowerCase();drawMarkers()});
@@ -1385,7 +1422,7 @@ let DATA_SKILLS=[];
 const userSkills=()=>[...new Set([...DATA_SKILLS,...LOCAL_SKILLS].map(x=>String(x).trim()).filter(Boolean))];
 const _skRe={};
 function skillRe(x){return _skRe[x]||(_skRe[x]=new RegExp("(^|[^a-z0-9])"+x.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z0-9])","i"))}
-function saveSkills(){try{localStorage.setItem(SKILLKEY,JSON.stringify(LOCAL_SKILLS))}catch(e){}JOBS.forEach(j=>delete j._m)}
+function saveSkills(){try{localStorage.setItem(SKILLKEY,JSON.stringify(LOCAL_SKILLS))}catch(e){}JOBS.forEach(j=>{delete j._m;delete j._g})}
 /* Industry and role categories */
 const INDUSTRIES=[
  ["rec","Recruiter ads (employer not named)",/recruit|client undisclosed|talent|jobscout|personnel|staffing/i],
@@ -1428,6 +1465,11 @@ function setNote(k,n){const j=JOBS.find(x=>jid(x)===k);const cur=j?trk(j):TRACK[
 function trackedAll(){const m={...TRACK_REMOTE,...TRACK};JOBS.forEach(j=>{const k=jid(j);if(!m[k]){const t=trk(j);if(t)m[k]={...t,...snap(j)}}});return Object.entries(m).filter(([,e])=>e&&e.s)}
 function stSelK(k,cur){return `<label class="stsel st-${cur||"none"}"><select data-trk="${k}" aria-label="Application status"><option value="">${cur?"Clear status":"Set status"}</option>${STATUSES.map(([v,l])=>`<option value="${v}"${cur===v?" selected":""}>${l}</option>`).join("")}</select></label>`}
 function jobText(j){const s=j.sum||{};return [j.t,s.about,(s.req||[]).join(" "),(s.duties||[]).join(" "),(s.kw||[]).join(" "),j.jd||""].join(" ")}
+const BANDS=[["strong","Strong",80],["good","Good",65],["maybe","Maybe",45],["weak","Weak",0]];
+const bandOf=x=>BANDS.find(b=>x>=b[2]);
+const bandChip=m=>`<span class="band b-${m.band}">${m.bandL}</span>`;
+const MODEKEY="pa_mode_v1";
+let CMODE=(()=>{try{return localStorage.getItem(MODEKEY)||"active"}catch(e){return "active"}})();
 function matchOf(j){
   if(j._m)return j._m;
   let t=[0,"Role not matched"];for(const [re,s,why] of TITLE_FIT){if(re.test(j.t)){t=[s,why];break}}
@@ -1435,14 +1477,36 @@ function matchOf(j){
   const cvh=CV_SKILLS.filter(([,re])=>re.test(txt)).map(h=>h[0]);const uh=userSkills().filter(x=>skillRe(x).test(txt));
   const sk=Math.min(25,hits.reduce((n,[,,w])=>n+w,0)+(j.jd||j.sum?0:Math.min(6,hits.length*2))+Math.min(6,cvh.length)+uh.length*3);
   const s=SECTOR_FIT[j.co]||(j.sf?[j.sf,j.sw||"Process industry"]:[8,"Process industry"]);
-  const lv=lvlClass(j.lvl||"");const lvPts=lv==="senior"||lv==="mid"?10:lv==="manager"?6:2;
+  const lv=lvlClass(j.lvl||"");const lvPts=CMODE==="passive"?(lv==="senior"?10:lv==="manager"?8:lv==="mid"?4:0):(lv==="senior"||lv==="mid"?10:lv==="manager"?6:2);
   const pr=PRIORITY_COS.has(j.co)?5:0;
   const bad=/\b(e&i|electrical|instrument|civil|structural|software|hvac|building services)\b/i.test(j.t)?-20:0;
   const tier=tierOf(j.loc);const reg=inTarget(j)?3:tier>=5?-3:-1;const sal=salaryOf(j);const salPts=sal>=(CAREER.salaryMin||120000)?4:0;const pw=poorWhy(j);const poor=pw?-25:0;
   const score=Math.max(5,Math.min(99,Math.round((t[0]+sk+s[0]+lvPts+pr+bad+reg+salPts+poor)/99*100)));
   const why=[t[1]];if(uh.length)why.push("Your skills: "+uh.slice(0,3).join(", "));if(hits.length)why.push("Skills: "+hits.slice(0,3).map(h=>h[0].toLowerCase()).join(", "));why.push(s[1]);if(pr)why.push("Priority employer");if(salPts)why.push("Salary meets your target");if(tier<5)why.push(TIERS[tier-1].l);if(pw)why.unshift("Poor fit: "+pw);
-  return j._m={score,tier,why,skills:[...new Set([...hits.map(h=>h[0]),...cvh,...uh])]};
+  const skl=[...new Set([...hits.map(h=>h[0]),...cvh,...uh])];
+  const parts=[["Role fit",t[0],34,t[1]],["Skills in the ad",sk,25,skl.length?skl.slice(0,4).join(", "):(j.jd||j.sum?"None of your CV skills found in the ad":"Ad text not stored yet; title only")],["Sector",s[0],25,s[1]],["Level",lvPts,10,(j.lvl||"Not stated")+(CMODE==="passive"?" (growth mode)":"")],["Priority employer",pr,5,pr?"On your priority list":"Not on your priority list"],["Location",reg,3,tier<5?TIERS[tier-1].l:"Outside your regions"],["Salary",salPts,4,sal?"About $"+Math.round(sal/1000)+"k":"Not stated"]];
+  if(bad+poor)parts.push(["Penalty",bad+poor,0,pw||"Discipline you excluded"]);
+  const bd=bandOf(score);
+  return j._m={score,tier,why,skills:skl,parts,band:bd[0],bandL:bd[1]};
 }
+const GAP_TERMS=[["SAP PM","\\bsap\\b",1],["IBM Maximo","maximo",0],["Ellipse / Pronto / MEX","\\bellipse\\b|pronto|\\bmex\\b",1],["MaintainX or other CMMS","cmms|maintainx",1],["Primavera P6","primavera|\\bp6\\b",1],["MS Project","ms project|microsoft project",1],["AutoCAD","autocad",1],["SolidWorks","solidworks",1],["Inventor / Creo","\\binventor\\b|\\bcreo\\b",0],["Navisworks / 3D model review","navisworks|3d model",1],["CAESAR II pipe stress","caesar|pipe stress|stress analysis",1],["Plant 3D / CADWorx","plant ?3d|cadworx|\\bpdms\\b|\\be3d\\b|smartplant",1],["Power BI / data analysis","power ?bi|data analy",0],["Reliability-centred maintenance (RCM)","\\brcm\\b|reliability[- ]cent(er|re)d",0],["FMEA / FMECA","fmeca?|failure mode",0],["Root cause analysis","root cause|\\brca\\b",1],["Weibull / reliability modelling","weibull|reliability model|\\bmtbf\\b|\\bmttr\\b",1],["Vibration analysis","vibration",1],["Oil analysis / tribology","oil analysis|tribolog|lubrication",1],["Thermography","thermograph|infrared",1],["NDT / inspection","\\bndt\\b|non-destructive|ultrason",0],["Risk-based inspection","risk[- ]based inspection|\\brbi\\b",0],["Lean / Six Sigma","\\blean\\b|six sigma|green belt|black belt",0],["TPM / OEE","\\btpm\\b|\\boee\\b|total productive",0],["Continuous improvement","continuous improvement|kaizen",0],["AS 4041 / ASME B31.3","as ?4041|b31\\.3",1],["AS 1210 / ASME VIII pressure vessels","as ?1210|asme (sec(tion)? )?viii|pressure vessel",1],["AS 3788 in-service inspection","as ?3788",0],["API 510 / 570 / 653","api ?(510|570|653)",0],["API 610 pumps","api ?610",0],["AS 4024 machine safety","as ?4024|machine guard|machine safety",0],["HAZOP / risk assessment","hazop|risk assess",1],["SIL / functional safety","\\bsil\\b|functional safety|iec ?6151",0],["Hazardous areas","hazardous area|iecex|atex",1],["Confined space / working at heights","confined space|working at height",0],["Permit to work","permit to work|\\bptw\\b",0],["ISO 55000 asset management","iso ?5500|asset management",1],["ISO 45001 / 14001","iso ?(45001|14001)",0],["ISO 9001","iso ?9001",1],["HACCP / food safety","haccp|food safety",1],["GMP / TGA","\\bgmp\\b|\\btga\\b|pic/?s",1],["Validation (IQ/OQ/PQ)","\\biq\\b|\\boq\\b|\\bpq\\b|validation",1],["CIP / hygienic design","\\bcip\\b|clean[- ]in[- ]place|hygienic",1],["Budget & cost control","budget|cost control|cost management",1],["Contract management","contract management|contract admin",0],["Stakeholder management","stakeholder",1],["PMP / PRINCE2","\\bpmp\\b|prince ?2",0],["Team leadership","lead(ing)? (a )?team|team lead|people leader|mentor",0],["Business cases & capex approval","business case|capex (approval|justification)|cost[- ]benefit",0],["CPEng / NER (chartered)","cpeng|\\bner\\b|chartered",1],["RPEQ","rpeq",0],["Driver's licence","driver'?s? licen|driving licen",1],["White Card","white card|construction induction",0],["Rotating equipment","rotating|pumps?\\b|compressor|gearbox",1],["Static equipment / tanks","static equipment|tanks?\\b|vessels?\\b",1],["Boilers & steam","boiler|steam",1],["Compressed air & utilities","compressed air|utilit",1],["Conveyors & bulk handling","conveyor|bulk material",1],["Hydraulics & pneumatics","hydraulic|pneumatic",1],["Welding & fabrication","welding|fabricat",1],["Cranes & lifting","crane|lifting",1],["Packaging lines","packaging|filling line|bottling",1],["Process safety management","process safety|\\bpsm\\b",0]].map(([l,p,c])=>[l,new RegExp(p,"i"),c]);
+function gapOf(j){if(j._g)return j._g;const txt=jobText(j);const us=userSkills().map(x=>x.toLowerCase());const have=[],gap=[];
+  GAP_TERMS.forEach(([l,re,c])=>{if(!re.test(txt))return;const mine=c||us.some(u=>u===l.toLowerCase()||re.test(u));(mine?have:gap).push(l)});
+  return j._g={have,gap,txt:!!(j.jd||j.sum)}}
+function matchSec(j,m){return `<section class="dsec"><h2>How it matches your CV ${bandChip(m)} <span class="muted" style="font:500 14px var(--body)">${m.score}%</span></h2><div class="mparts">${m.parts.map(([l,p,mx,w])=>{const neg=p<0;const pc=mx?Math.max(0,Math.min(100,Math.round(p/mx*100))):0;return `<div class="mp${neg?" neg":""}"><span class="ml">${esc(l)}</span><span class="mbar"><i style="width:${neg?100:pc}%"></i></span><span class="mv">${neg?p:p+"/"+mx}</span><span class="mw">${esc(w)}</span></div>`}).join("")}</div><p class="muted" style="font-size:12.5px;margin:8px 0 0">Bands: Strong 80%+, Good 65%+, Maybe 45%+, Weak below.</p></section>`}
+function gapSec(j){const g=gapOf(j);const H=`<section class="dsec"><h2>CV gap check</h2>`;
+  if(!g.txt)return H+`<p class="muted" style="font-size:14.5px">The full ad isn't stored yet, so the gap check can't run. It appears once an update adds the ad text.</p></section>`;
+  if(!g.have.length&&!g.gap.length)return H+`<p class="muted" style="font-size:14.5px">This ad doesn't name specific tools, standards or tickets.</p></section>`;
+  return H+`<p class="muted" style="font-size:14px;margin:0 0 10px">Tools, standards, methods and tickets this ad asks for, compared with your Master CV.</p>${g.gap.length?`<h3 class="gh">Not in your CV <span class="n">${g.gap.length}</span></h3><div class="kws gap">${g.gap.map(x=>`<span>${esc(x)}<button data-skadd="${esc(x)}" title="Add to my skills">I have this</button></span>`).join("")}</div><p class="muted" style="font-size:13px;margin:6px 0 0">If you have any of these, mention them in your CV for this job. Tap "I have this" so future matches count it.</p>`:`<p class="dnote">Your CV covers everything specific this ad asks for.</p>`}${g.have.length?`<h3 class="gh">Already in your CV <span class="n">${g.have.length}</span></h3><div class="kws">${g.have.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}</section>`}
+function coFitSec(k,nm,js){const ms=js.map(matchOf);const best=ms.length?Math.max(...ms.map(m=>m.score)):0;const avg=ms.length?Math.round(ms.reduce((a,m)=>a+m.score,0)/ms.length):0;
+  const n=nm.toLowerCase();const hist=trackedAll().filter(([key,e])=>{const jj=JOBS.find(x=>jid(x)===key);return jj?jj.co===k:(e.co||"").toLowerCase()===n}).sort((a,b)=>(b[1].at||"").localeCompare(a[1].at||""));
+  const sf=SECTOR_FIT[k]||(js[0]&&js[0].sf?[js[0].sf,js[0].sw||""]:null);const c=COMPANIES.find(x=>x.k===k);
+  const gaps={};js.forEach(j=>gapOf(j).gap.forEach(x=>gaps[x]=(gaps[x]||0)+1));const gl=Object.entries(gaps).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  const tags=[PRIORITY_COS.has(k)?"Priority employer":"",c&&c.watch?"On your watchlist":"",js[0]?(INDUSTRIES.find(x=>x[0]===catOf(js[0]))||[0,""])[1]:""].filter(Boolean);
+  const bb=bandOf(best);
+  return `<section class="dsec cofit"><h2>Fit for you</h2>${tags.length?`<div class="kws">${tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}<div class="dfacts" style="margin-top:10px">${js.length?`<span>Best match <b>${best}%</b> (${bb[1]})</span><span>Average <b>${avg}%</b></span>`:`<span>No open jobs to score</span>`}${sf?`<span>Sector fit <b>${sf[0]}/25</b> ${esc(sf[1]||"")}</span>`:""}</div>
+   <h3 class="gh">Your history here</h3>${hist.length?`<div class="drows">${hist.map(([key,e])=>`<div class="drow"><span style="min-width:0"><b>${esc(e.t||"Job")}</b><span>${esc(e.loc||"")}</span></span><span class="r"><span class="stp st-${e.s}">${stLabel(e.s)}</span>${e.at?" "+fmtD(e.at):""}</span></div>`).join("")}</div>`:`<p class="muted" style="font-size:14px">No tracked applications at ${esc(nm)} yet.${VAULT_OK?"":" Unlock with your PIN to include Gmail-tracked ones."}</p>`}
+   ${gl.length?`<h3 class="gh">Skills their ads ask for that aren't in your CV</h3><div class="kws gap">${gl.map(([x,c])=>`<span>${esc(x)} <small>×${c}</small></span>`).join("")}</div>`:""}</section>`}
 function salaryOf(j){const s=((j.sum&&j.sum.sal)||"").toLowerCase();if(!s)return 0;
   const nums=[...s.matchAll(/\$?\s*(\d[\d,]*(?:\.\d+)?)\s*(k\b)?/g)].map(m=>parseFloat(m[1].replace(/,/g,""))*(m[2]?1000:1)).filter(n=>n>=20);
   if(!nums.length)return 0;let v=Math.max(...nums);if(/hour|hr\b|ph\b/.test(s)&&v<500)v*=1976;else if(/day/.test(s)&&v<3000)v*=230;return v<20000?0:v}
@@ -1452,7 +1516,7 @@ function ring(score){const c=score>=80?"var(--ok)":score>=65?"var(--ink)":score>
 
 /* ---------- jobs ---------- */
 const SEEK_SEARCHES=[["Melbourne","https://www.seek.com.au/mechanical-project-engineer-jobs/in-All-Melbourne-VIC?daterange=14"],["Geelong","https://www.seek.com.au/project-engineer-jobs/in-Geelong-VIC?daterange=14"],["Sydney","https://www.seek.com.au/mechanical-project-engineer-jobs/in-All-Sydney-NSW?daterange=14"],["Newcastle & Hunter","https://www.seek.com.au/mechanical-engineer-jobs/in-Newcastle,-Maitland-&-Hunter-NSW?daterange=14"],["Wollongong","https://www.seek.com.au/mechanical-engineer-jobs/in-Wollongong,-Illawarra-&-South-Coast-NSW?daterange=14"],["Brisbane","https://www.seek.com.au/mechanical-project-engineer-jobs/in-All-Brisbane-QLD?daterange=14"],["Perth","https://www.seek.com.au/mechanical-project-engineer-jobs/in-All-Perth-WA?daterange=14"],["Maintenance planner, VIC","https://www.seek.com.au/maintenance-planner-jobs/in-Victoria-VIC?daterange=14"],["Shutdown planner, all AU","https://www.seek.com.au/shutdown-planner-jobs?daterange=14"]];
-let jobF={type:"all",lvl:"all",src:"all",q:"",sort:"match",age:"all",st:"all",min:"0",sum:"all",trk:"active",cat:"all",role:"all",sal:"all",fit:"good"};
+let jobF={type:"all",lvl:"all",src:"all",q:"",sort:"match",age:"all",st:"all",min:"0",sum:"all",trk:"active",cat:"all",role:"all",sal:"all",fit:"good",band:"all"};
 const jobCo=j=>j.cn||coName(j.co);
 const CVPKEY="pa_cvproj_v1";
 let CVPROJ=(()=>{try{return localStorage.getItem(CVPKEY)||""}catch(e){return ""}})();
@@ -1465,7 +1529,7 @@ function cvPrompt(kind,j){const nm=jobCo(j);
   return `${intro} Compare my CV with this job description. I'll attach the CV I want checked. Give me the match score, strengths, weak points, missing ATS keywords and the questions I should answer; after I answer, revise the CV and give me .docx and .pdf.\n\n${head}${jd}`}
 function cvLink(kind,j){const base=CVPROJ||"https://claude.ai/new";return base+(base.includes("?")?"&":"?")+"q="+enc(cvPrompt(kind,j))}
 function jobRow(j){const nm=jobCo(j);const m=matchOf(j);const id=JOBS.indexOf(j);
-  return `<div class="jobwrap"><a class="job" href="${jobHref(j)}">${ring(m.score)}<span><b>${esc(j.t)}</b>${(()=>{const t=trk(j);return t?`<span class="stp st-${t.s}">${stLabel(t.s)}</span>`:""})()}<span class="sub">${miniLogo(j.co)}${esc(nm)}, ${esc(j.loc)}${j.sum?'<span class="sumtag">Summary ready</span>':""}</span><span class="why">${m.why.slice(0,3).map(w=>`<i>${esc(w)}</i>`).join("")}</span>${salaryOf(j)?`<span class="salx">${esc(j.sum.sal)}</span>`:""}</span><span class="right"><span class="lvl ${lvlClass(j.lvl||"")}">${esc(j.lvl||"Level not stated")}</span><span>${fmtD(j.d)} on <span class="srcb${j.src==="Seek"?" seek":""}">${esc(j.src||"web")}</span></span></span></a>
+  return `<div class="jobwrap"><a class="job" href="${jobHref(j)}">${ring(m.score)}<span><b>${esc(j.t)}</b>${bandChip(m)}${(()=>{const t=trk(j);return t?`<span class="stp st-${t.s}">${stLabel(t.s)}</span>`:""})()}<span class="sub">${miniLogo(j.co)}${esc(nm)}, ${esc(j.loc)}${j.sum?'<span class="sumtag">Summary ready</span>':""}</span><span class="why">${m.why.slice(0,3).map(w=>`<i>${esc(w)}</i>`).join("")}</span>${salaryOf(j)?`<span class="salx">${esc(j.sum.sal)}</span>`:""}</span><span class="right"><span class="lvl ${lvlClass(j.lvl||"")}">${esc(j.lvl||"Level not stated")}</span><span>${fmtD(j.d)} on <span class="srcb${j.src==="Seek"?" seek":""}">${esc(j.src||"web")}</span></span></span></a>
    <div class="cvbar">${stSelK(jid(j),(trk(j)||{}).s||"")}<a class="cvb" data-cv="cv" data-j="${id}" href="${cvLink("cv",j)}" target="_blank" rel="noopener">Create CV</a><a class="cvb" data-cv="cl" data-j="${id}" href="${cvLink("cl",j)}" target="_blank" rel="noopener">Cover letter</a><a class="cvb" data-cv="cmp" data-j="${id}" href="${cvLink("cmp",j)}" target="_blank" rel="noopener">Compare with JD</a></div></div>`}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-cv]");if(!b)return;const j=JOBS[+b.dataset.j];if(!j)return;const t=cvPrompt(b.dataset.cv,j);
   try{navigator.clipboard&&navigator.clipboard.writeText(t).catch(()=>{})}catch(_){}
@@ -1492,7 +1556,7 @@ async function applyVault(){if(!VAULT_KEY||!LIVE||!LIVE.vault)return;const tr={}
     if(b.profile)Object.assign(CAREER,b.profile);
     if(Array.isArray(b.skills))DATA_SKILLS=[...new Set([...DATA_SKILLS,...b.skills])];
     if(Array.isArray(b.skillsRemove))DATA_SKILLS=DATA_SKILLS.filter(x=>!b.skillsRemove.includes(x))}
-  TRACK_REMOTE=tr;EVENTS=[...ev.values()];VAULT_OK=true;JOBS.forEach(j=>delete j._m);
+  TRACK_REMOTE=tr;EVENTS=[...ev.values()];VAULT_OK=true;JOBS.forEach(j=>{delete j._m;delete j._g});
   renderJobs();renderCareer();renderCalendar();renderApps();if(current==="detail")renderDetail(location.hash.slice(1))}
 
 /* ---------- calendar ---------- */
@@ -1560,6 +1624,7 @@ function renderCareer(){const V=$("#v-career");if(!V)return;const all=trackedAll
   const prompt="Update my Plants Atlas career profile. My new priorities are: ";
   V.innerHTML=`<div class="vhead"><div class="grow"><h1>My career</h1><p>${esc(CAREER.stage)}. ${esc(CAREER.goal)}.</p></div><a class="btn" id="chgprio" href="https://claude.ai/new?q=${enc(prompt)}" target="_blank" rel="noopener">Change my priorities</a></div>
    <div class="kpis">${[["Tracked",all.length],["To apply",by("toapply").length],["Applied",by("applied").length],["Interviews",by("interview").length],["Strong matches waiting",top.filter(j=>matchOf(j).score>=75).length]].map(([l,n])=>`<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join("")}</div>
+   ${roadmapSec()}
    <section class="csec"><h2>Best matches you haven't acted on</h2><p class="muted">Top jobs in your target regions with no status yet. Set a status to move them onto your board.</p>
      ${top.length?`<div class="joblist2">${top.map(jobRow).join("")}</div>`:`<div class="empty">Nothing waiting. Say "update now" to Claude to find new jobs.</div>`}</section>
    <section class="csec"><h2>Application board</h2><div class="board">${cols.map(([v,l])=>{const c=by(v);return `<div class="bcol st-${v}"><h3><i></i>${l}<span class="n">${c.length}</span></h3>${c.length?c.map(careerCard).join(""):`<p class="bempty">None yet</p>`}</div>`}).join("")}</div>
@@ -1575,14 +1640,50 @@ function renderCareer(){const V=$("#v-career");if(!V)return;const all=trackedAll
       ${lastRun?`<h3 style="margin-top:18px">Last job search</h3><p class="muted">${fmtD(String(lastRun.at).slice(0,10))}: ${lastRun.added} new job${lastRun.added===1?"":"s"}. ${esc(lastRun.note||"")}</p>`:""}</section></div>`;
   const sb=$("#skbtn"),si=$("#skadd");if(sb){const add=()=>{const v=si.value.trim();if(v&&!userSkills().some(x=>x.toLowerCase()===v.toLowerCase())){LOCAL_SKILLS.push(v);saveSkills()}renderCareer();renderJobs()};sb.onclick=add;si.onkeydown=e=>{if(e.key==="Enter")add()}}
 }
+const ROADKEY="pa_road_v1";
+let ROAD=(()=>{try{const o=JSON.parse(localStorage.getItem(ROADKEY)||"{}");return {done:o.done||{},custom:Array.isArray(o.custom)?o.custom:[]}}catch(e){return {done:{},custom:[]}}})();
+const saveRoad=()=>{try{localStorage.setItem(ROADKEY,JSON.stringify(ROAD))}catch(e){}};
+function roadSteps(topGap){const a=CMODE==="passive"?[["settle","Pass probation and settle into the new role"],["proj","Lead a capital project end to end in Australia"],["cpeng","Get chartered: CPEng / NER"],["gap","Close your top skill gap"+(topGap?": "+topGap:"")],["senior","Step up to Senior or Lead engineer"],["mgr","Move into engineering or maintenance management"]]
+  :[["cv","Tailor your CV to the top skill gaps"],["strong","Apply to every Strong match in your target regions"],["follow","Follow up each application after 7 days"],["iv","Turn applications into interviews"],["land","Land a mechanical or project engineering role in a process plant"],["cpeng","Get chartered: CPEng / NER"]];
+  return [...a,...ROAD.custom.map(c=>["c:"+c.id,c.t,1])]}
+function roadmapSec(){
+  const all=trackedAll();const cnt=a=>all.filter(([,e])=>a.includes(e.s)).length;
+  const sent=cnt(["applied","interview","chance","rejected","offer"]),heard=cnt(["interview","chance","offer"]),rej=cnt(["rejected"]);const rate=sent?Math.round(heard/sent*100):0;
+  const pool=[...JOBS].filter(j=>!isPoor(j)&&inTarget(j)).sort((a,b)=>matchOf(b).score-matchOf(a).score).slice(0,40);const withTxt=pool.filter(j=>gapOf(j).txt);
+  const gaps={};withTxt.forEach(j=>gapOf(j).gap.forEach(x=>gaps[x]=(gaps[x]||0)+1));const gl=Object.entries(gaps).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  const good=JOBS.filter(j=>!isPoor(j)&&(matchOf(j).band==="strong"||matchOf(j).band==="good"));
+  const tally=(f,list)=>{const o={};good.forEach(j=>{const k=f(j);o[k]=(o[k]||0)+1});return Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,4).map(([k,n])=>[(list.find(x=>x[0]===k)||[0,k])[1],n])};
+  const inds=tally(catOf,INDUSTRIES),roles=tally(roleOf,ROLES);
+  const steps=roadSteps(gl[0]&&gl[0][0]);const doneN=steps.filter(x=>ROAD.done[x[0]]).length;
+  const bar=(l,n,max)=>`<div class="dm"><span>${esc(l)}</span><span class="mbar"><i style="width:${max?Math.round(n/max*100):0}%"></i></span><b>${n}</b></div>`;
+  return `<section class="csec road"><div class="rhead"><div><h2>Career roadmap</h2><p class="muted">${CMODE==="passive"?"Growth mode: you're settled in a role. Jobs rank toward your next step up (senior, lead and manager roles), and milestones focus on growing your career.":"Job search mode: the roadmap focuses on landing your next role."}</p></div>
+   <div class="seg" role="group" aria-label="Career mode"><button data-cmode="active" aria-pressed="${CMODE!=="passive"}">Job search</button><button data-cmode="passive" aria-pressed="${CMODE==="passive"}">Settled in a role</button></div></div>
+   <div class="rgrid">
+    <div class="rcard"><h3>Where you are now</h3><p>${esc(CAREER.stage)}</p><div class="rstats"><span><b>${sent}</b>applications</span><span><b>${heard}</b>interviews</span><span><b>${rate}%</b>response rate</span><span><b>${rej}</b>rejected</span></div>${VAULT_OK?"":`<p class="muted" style="font-size:12.5px;margin:8px 0 0">Unlock with your PIN to include your Gmail-tracked applications.</p>`}</div>
+    <div class="rcard"><h3>Next goal</h3><p>${esc(CAREER.goal)}</p><p class="muted" style="font-size:13.5px;margin:6px 0 0">Target ${esc(CAREER.salary)}<br>${esc((CAREER.titles||[]).slice(0,4).join(" · "))}</p></div>
+    <div class="rcard"><h3>Skills to build next</h3>${gl.length?`<p class="muted" style="font-size:13px;margin:0 0 8px">Asked for in your top ${withTxt.length} matching ads but not in your CV.</p>${gl.map(([x,n])=>`<div class="dm"><span>${esc(x)}</span><span class="mbar"><i style="width:${Math.round(n/gl[0][1]*100)}%"></i></span><b>${n}</b><button class="mini" data-skadd="${esc(x)}" title="I already have this">I have it</button></div>`).join("")}`:`<p class="muted">Not enough ad text yet. Gaps appear as updates add job descriptions.</p>`}</div>
+    <div class="rcard"><h3>Where the demand is</h3><p class="muted" style="font-size:13px;margin:0 0 8px">Across your ${good.length} Strong and Good matches.</p>${inds.map(([l,n])=>bar(l,n,inds[0][1])).join("")}<h4>Role types</h4>${roles.map(([l,n])=>bar(l,n,roles[0][1])).join("")}</div>
+   </div>
+   <h3 style="margin-top:18px">Milestones <span class="n">${doneN} of ${steps.length}</span></h3>
+   <ul class="miles">${steps.map(([k,t,c])=>`<li${ROAD.done[k]?' class="done"':""}><label><input type="checkbox" data-road="${esc(k)}"${ROAD.done[k]?" checked":""}><span>${esc(t)}</span></label>${c?`<button class="mini" data-roaddel="${esc(k.slice(2))}" aria-label="Remove milestone">×</button>`:""}</li>`).join("")}</ul>
+   <div class="cvrow" style="margin-top:8px"><input id="roadadd" placeholder="Add your own milestone"><button class="btn" id="roadbtn">Add</button></div>
+   <p class="dnote" style="margin-top:14px">${CMODE==="passive"?"When you're ready to move again, switch back to Job search.":`Got the job? Switch to "Settled in a role", then <a class="xl" href="https://claude.ai/new?q=${enc("I got a new job. Update my Plants Atlas career profile for growth mode. My new role is ")}" target="_blank" rel="noopener">tell Claude about your new role</a> so your profile and priorities update.`} Milestones are saved on this device.</p></section>`}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-skadd]");if(a){const v=a.dataset.skadd;if(!userSkills().some(x=>x.toLowerCase()===v.toLowerCase())){LOCAL_SKILLS.push(v);saveSkills()}rerenderTrk();return}
+  const m=e.target.closest("[data-cmode]");if(m){CMODE=m.dataset.cmode;try{localStorage.setItem(MODEKEY,CMODE)}catch(_){}JOBS.forEach(j=>{delete j._m;delete j._g});rerenderTrk();return}
+  const d=e.target.closest("[data-roaddel]");if(d){ROAD.custom=ROAD.custom.filter(c=>c.id!==d.dataset.roaddel);delete ROAD.done["c:"+d.dataset.roaddel];saveRoad();renderCareer();return}
+  if(e.target.closest("#roadbtn")){const i=$("#roadadd");const v=i&&i.value.trim();if(v){ROAD.custom.push({id:Date.now().toString(36),t:v.slice(0,140)});saveRoad();renderCareer()}}});
+document.addEventListener("change",e=>{const r=e.target.closest("[data-road]");if(!r)return;if(r.checked)ROAD.done[r.dataset.road]=new Date().toISOString().slice(0,10);else delete ROAD.done[r.dataset.road];saveRoad();renderCareer()});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="roadadd"){e.preventDefault();$("#roadbtn").click()}});
 function rerenderTrk(){renderJobs();renderCareer();renderCalendar();renderApps();if(current==="detail")renderDetail(location.hash.slice(1))}
 function archRow([k,e]){return `<div class="jobwrap arch"><a class="job" href="${esc(e.u||"#")}" target="_blank" rel="noopener"><span class="ring" style="--p:0;--rc:#b4bab6"><b>–</b></span><span><b>${esc(e.t||"Job")}</b><span class="stp st-${e.s}">${stLabel(e.s)}</span><span class="sub">${esc(e.co||"")}${e.loc?", "+esc(e.loc):""}<span class="sumtag">No longer in the job list</span></span>${e.n?`<span class="why"><i>${esc(e.n)}</i></span>`:""}</span><span class="right"><span>${e.at?"Updated "+fmtD(e.at):""}</span></span></a><div class="cvbar">${stSelK(k,e.s)}</div></div>`}
 function trkOk(j){const f=jobF.trk||"all";if(f==="all")return true;const t=trk(j);if(f==="active")return !t||!["rejected","no"].includes(t.s);if(f==="tracked")return !!t;if(f==="none")return !t;return !!t&&t.s===f}
 function salOk(j){return jobF.sal==="all"||(jobF.sal==="listed"?salaryOf(j)>0:salaryOf(j)>=+jobF.sal*1000)}
+const bandOk=j=>{const b=matchOf(j).band;return jobF.band==="all"||(jobF.band==="strong"?b==="strong":jobF.band==="good"?b==="strong"||b==="good":jobF.band==="maybe"?b!=="weak":true)};
 function renderJobs(){
   const V=$("#v-jobs");const today=new Date();const ageOk=j=>{if(jobF.age==="all")return true;const dd=(today-new Date(j.d+"T00:00:00"))/864e5;return dd<=+jobF.age};
   const base=[...JOBS].filter(j=>(jobF.type==="all"||(jobF.type==="con")===CONTRACTORS.has(j.co))&&(jobF.lvl==="all"||lvlClass(j.lvl||"")===jobF.lvl)&&(jobF.src==="all"||(j.src||"").toLowerCase()===jobF.src)
-    &&(jobF.st==="all"||(jobF.st==="vicnsw"?matchOf(j).tier<=2:stateOf(j.loc)===jobF.st))&&ageOk(j)&&trkOk(j)&&salOk(j)&&(jobF.cat==="all"||catOf(j)===jobF.cat)&&(jobF.role==="all"||roleOf(j)===jobF.role)&&(jobF.fit==="all"||!isPoor(j))&&matchOf(j).score>=+jobF.min&&(jobF.sum==="all"||(jobF.sum==="yes"?!!(j.sum&&j.sum.req):jobF.sum==="pri"?PRIORITY_COS.has(j.co):true))
+    &&(jobF.st==="all"||(jobF.st==="vicnsw"?matchOf(j).tier<=2:stateOf(j.loc)===jobF.st))&&ageOk(j)&&trkOk(j)&&salOk(j)&&(jobF.cat==="all"||catOf(j)===jobF.cat)&&(jobF.role==="all"||roleOf(j)===jobF.role)&&(jobF.fit==="all"||!isPoor(j))&&matchOf(j).score>=+jobF.min&&bandOk(j)&&(jobF.sum==="all"||(jobF.sum==="yes"?!!(j.sum&&j.sum.req):jobF.sum==="pri"?PRIORITY_COS.has(j.co):true))
     &&(!jobF.q||(j.t+" "+jobCo(j)+" "+j.loc+" "+((j.sum&&j.sum.kw)||[]).join(" ")).toLowerCase().includes(jobF.q)));
   const ch=(grp,val,label,cur)=>`<button class="chip" data-jf="${grp}:${val}" aria-pressed="${cur===val}">${label}</button>`;
   const sel=(id,cur,opts,label)=>`<label class="jsel${cur!==opts[0][0]?" on":""}"><span>${label}</span><select data-js="${id}">${opts.map(([v,l])=>`<option value="${v}"${cur===v?" selected":""}>${l}</option>`).join("")}</select></label>`;
@@ -1605,6 +1706,7 @@ function renderJobs(){
     ${sel("fit",jobF.fit,[["good","Hide poor fits"],["all","Show all"]],"Fit")}
     ${sel("age",jobF.age,[["all","Any time"],["3","Last 3 days"],["7","Last 7 days"],["14","Last 14 days"],["30","Last 30 days"]],"Posted")}
     ${sel("min",jobF.min,[["0","Any match"],["60","60% and up"],["70","70% and up"],["80","80% and up"]],"Match")}
+    ${sel("band",jobF.band,[["all","Any band"],["strong","Strong only"],["good","Good or better"],["maybe","Maybe or better"]],"Fit band")}
     ${sel("sum",jobF.sum,[["all","All jobs"],["yes","With summary"],["pri","Priority employers"]],"Show")}
     <span class="jcount">${js.length} of ${JOBS.length}</span></div>`;
   body=toolbar+body;
@@ -1612,7 +1714,7 @@ function renderJobs(){
     <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="jq" type="search" placeholder="Search roles, companies, cities" value="${esc(jobF.q)}" aria-label="Search jobs"></label></div>
    <div class="jobs-layout"><aside class="side">
      <div class="trkbox"><h3>My applications <a class="xl" style="font:500 13px var(--body);margin-left:6px" href="#career">Open board</a></h3><div class="chips">${STATUSES.map(([v,l])=>{const n=trackedAll().filter(([,e])=>e.s===v).length;return ch("trk",v,`${l} <span class="n">${n}</span>`,jobF.trk)}).join("")}</div><p class="muted" style="margin:8px 0 6px">Set a status on any job. Statuses and notes are saved on this device. To see them on your phone and work PC, copy them and paste to Claude.</p><button class="btn" id="trksync">Copy for my other devices</button></div>
-     <div class="me"><h3>Matched to your CV</h3><p>${esc(PROFILE.summary)}</p><p class="muted" style="margin:6px 0 0">The score weighs your skills found in the job title and ad, role type, sector, seniority, priority and watchlist employers, salary ($120k+ scores higher), and your target regions (Victoria and within 200 km of Sydney). Graduate, FIFO/DIDO, trade, sales, building-services and senior-management roles are marked poor fits.</p></div>
+     <div class="me"><h3>Matched to your CV</h3><p>${esc(PROFILE.summary)}</p><p class="muted" style="margin:6px 0 0">The score weighs your skills found in the job title and ad, role type, sector, seniority, priority and watchlist employers, salary ($120k+ scores higher), and your target regions (Victoria and within 200 km of Sydney). Graduate, FIFO/DIDO, trade, sales, building-services and senior-management roles are marked poor fits. Each job gets a band: Strong (80%+), Good (65%+), Maybe (45%+) or Weak. Open a job to see the full breakdown and a CV gap check.</p></div>
      <div class="skillbox"><h3>Your skills</h3><p class="muted" style="margin:0 0 8px">${CV_SKILLS.length} from your CV${userSkills().length?` and ${userSkills().length} you added`:""}. Jobs that mention them rank higher.</p><a class="btn" href="#career">Manage skills and profile</a></div>
      <div class="cvset"><h3>Your CV project</h3>${CVPROJ?`<p class="muted" style="margin:0 0 6px">CV buttons open your Claude project.</p>`:`<p class="muted" style="margin:0 0 6px">Paste the link to your Claude CV project so the CV buttons open it.</p>`}<div class="cvrow"><input id="cvproj" type="url" placeholder="https://claude.ai/project/…" value="${esc(CVPROJ)}"><button class="btn" id="cvsave">${CVPROJ?"Update":"Save"}</button></div></div>
      <div><h3>Employer</h3><div class="chips">${ch("type","all","All",jobF.type)}${ch("type","own","Owners & developers",jobF.type)}${ch("type","con","Contractors",jobF.type)}</div></div>
@@ -1627,10 +1729,11 @@ function renderJobs(){
    </aside><div>${body}</div></div>`;
   const cs=$("#cvsave");if(cs)cs.onclick=()=>{const v=$("#cvproj").value.trim();if(v&&!/^https:\/\/claude\.ai\/project\//.test(v)){cs.textContent="Use a claude.ai/project link";return}CVPROJ=v;try{localStorage.setItem(CVPKEY,v)}catch(e){}renderJobs()};
   const sb=$("#skbtn"),si=$("#skadd");if(sb){const add=()=>{const v=si.value.trim();if(v&&!userSkills().some(x=>x.toLowerCase()===v.toLowerCase())){LOCAL_SKILLS.push(v);saveSkills()}renderJobs()};sb.onclick=add;si.onkeydown=e=>{if(e.key==="Enter")add()}}
+  if(typeof resetJobMk==="function")resetJobMk();
   const qi=$("#jq");qi.oninput=e=>{jobF.q=e.target.value.trim().toLowerCase();const pos=qi.selectionStart;renderJobs();const n=$("#jq");n.focus();n.setSelectionRange(pos,pos)};
 }
 $("#v-jobs").addEventListener("click",e=>{const d=e.target.closest("[data-skdel]");if(d){LOCAL_SKILLS=LOCAL_SKILLS.filter(x=>x!==d.dataset.skdel);saveSkills();renderJobs();return}const b=e.target.closest("[data-jf]");if(!b)return;const[g,v]=b.dataset.jf.split(":");jobF[g]=v;renderJobs()});
-$("#v-jobs").addEventListener("change",e=>{const s=e.target.closest("[data-js]");if(!s)return;jobF[s.dataset.js]=s.value;try{localStorage.setItem("pa_jobf_v1",JSON.stringify({sort:jobF.sort,st:jobF.st,age:jobF.age,min:jobF.min,sum:jobF.sum,trk:jobF.trk,cat:jobF.cat,role:jobF.role,sal:jobF.sal,fit:jobF.fit}))}catch(_){}renderJobs()});
+$("#v-jobs").addEventListener("change",e=>{const s=e.target.closest("[data-js]");if(!s)return;jobF[s.dataset.js]=s.value;try{localStorage.setItem("pa_jobf_v1",JSON.stringify({sort:jobF.sort,st:jobF.st,age:jobF.age,min:jobF.min,sum:jobF.sum,trk:jobF.trk,cat:jobF.cat,role:jobF.role,sal:jobF.sal,fit:jobF.fit,band:jobF.band}))}catch(_){}renderJobs()});
 try{Object.assign(jobF,JSON.parse(localStorage.getItem("pa_jobf_v1")||"{}"))}catch(_){}
 document.addEventListener("change",e=>{const s=e.target.closest("[data-trk]");if(!s)return;setTrk(s.dataset.trk,s.value);rerenderTrk()});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-trkb]");if(b){const[k,v]=b.dataset.trkb.split(":");setTrk(k,v);rerenderTrk();return}
@@ -1741,9 +1844,9 @@ async function loadLive(){
     if(Array.isArray(d.people)&&d.people.length){PEOPLE.length=0;PEOPLE.push(...d.people)}
     if(d.updated)UPDATED=d.updated;
     /* LIVE_SITES: extra companies and sites added by the daily research run */
-    if(d.track&&typeof d.track==="object"&&!Array.isArray(d.track))TRACK_REMOTE=d.track;JOBS.forEach(j=>delete j._m);
+    if(d.track&&typeof d.track==="object"&&!Array.isArray(d.track))TRACK_REMOTE=d.track;JOBS.forEach(j=>{delete j._m;delete j._g});
     if(d.profile&&typeof d.profile==="object")Object.assign(CAREER,d.profile);
-    if(Array.isArray(d.skills)){DATA_SKILLS=d.skills.filter(x=>typeof x==="string");JOBS.forEach(j=>delete j._m)}
+    if(Array.isArray(d.skills)){DATA_SKILLS=d.skills.filter(x=>typeof x==="string");JOBS.forEach(j=>{delete j._m;delete j._g})}
     if(Array.isArray(d.companies))d.companies.forEach(c=>{if(!c||!c.k)return;if(!CO[c.k])CO[c.k]={n:c.n||c.k};if(c.dom&&!LOGO_DOMAINS[c.k])LOGO_DOMAINS[c.k]=c.dom;if(c.watch)PRIORITY_COS.add(c.k);const ex=COMPANIES.find(x=>x.k===c.k);if(ex){if(c.watch)ex.watch=true}else if(c.list)COMPANIES.push({k:c.k,n:c.n,t:c.t||"",hq:c.hq||"",f:c.f||"",tier:c.tier||undefined,watch:!!c.watch})});
     if(Array.isArray(d.sites))d.sites.forEach(s=>{if(!s||!s.n||typeof s.lat!=="number"||typeof s.lon!=="number"||!Array.isArray(s.cats))return;const cats=s.cats.filter(c=>CATS[c]);if(!cats.length)return;const key=s.n.toLowerCase();if(ITEMS.some(i=>i.n.toLowerCase()===key))return;
       const it={...s,cats,kind:s.kind==="project"?"project":"plant"};if(it.kind==="project"){it.st="prop";if(!STAGES[it.sg])it.sg="feas"}else if(!PST[it.st])it.st="op";
@@ -1809,7 +1912,7 @@ function renderJobDetail(id){
      ${s.kw&&s.kw.length?`<section class="dsec"><h2>Keywords for your CV</h2><div class="kws">${s.kw.map(k=>`<span>${esc(k)}</span>`).join("")}</div></section>`:""}
      ${s.note?`<section class="dsec"><h2>Good to know</h2><p class="dnote">${esc(s.note)}</p></section>`:""}`
    :`<section class="dsec"><h2>Summary</h2><p class="dnote">There's no summary for this job yet. The automatic update reads the full ad and adds its requirements, duties, benefits, salary and keywords here, starting with your best matches. To read it now, open the ad.</p></section>`}
-   <section class="dsec"><h2>How it matches your CV</h2><ul class="dlist ok">${m.why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></section>
+   ${matchSec(j,m)}${gapSec(j)}
    ${others.length?`<section class="dsec"><h2>More jobs at ${esc(nm)}</h2><div class="drows">${others.slice(0,8).map(dRowJob).join("")}</div></section>`:""}
    ${sites.length?`<section class="dsec"><h2>${esc(nm)} sites and projects</h2><div class="drows">${sites.slice(0,8).map(dRowSite).join("")}</div></section>`:""}`;
 }
@@ -1821,6 +1924,7 @@ function renderCoDetail(k){
    <div class="dhead"><span class="dlogo">${coAvatar(k,nm)}</span><div><h1>${esc(nm)}</h1><div class="dsub">${kind?`<span>${esc(kind)}</span>`:""}${c.tier?`<span>${esc(c.tier)}</span>`:""}</div></div></div>
    ${c.f?`<p style="max-width:68ch;margin:0 0 16px">${esc(c.f)}</p>`:""}
    <div class="dfacts"><span><b>${js.length}</b> open job${js.length===1?"":"s"}</span><span><b>${plants.length}</b> plant${plants.length===1?"":"s"}</span><span><b>${projs.length}</b> project${projs.length===1?"":"s"}</span></div>
+   ${coFitSec(k,nm,js)}
    <section class="dsec"><h2>Open jobs</h2>${js.length?`<div class="drows">${js.map(dRowJob).join("")}</div>`:`<p class="muted" style="font-size:14.5px">No engineering jobs listed right now. Use the job-board links below to check.</p>`}</section>
    ${sites.length?`<section class="dsec"><h2>Plants and projects</h2><div class="drows">${sites.map(dRowSite).join("")}</div></section>`:""}
    ${news.length?`<section class="dsec"><h2>In the news</h2><div class="drows">${news.slice(0,6).map(n=>`<a class="drow" href="${n.src}" target="_blank" rel="noopener"><span style="min-width:0"><b>${esc(n.h)}</b><span>${esc(n.s)}</span></span><span class="r">${fmtD(n.d)}</span></a>`).join("")}</div></section>`:""}
