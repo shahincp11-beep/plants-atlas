@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-05T18:04:53+11:00",
+ "updated": "2026-12-12T21:53:16+11:00",
  "jobs": [
+  {
+   "co": "ausenco",
+   "cn": "Ausenco",
+   "sf": 20,
+   "sw": "EPCM process plants",
+   "t": "Senior Planner",
+   "loc": "Brisbane QLD",
+   "d": "2026-12-04",
+   "u": "https://to.indeed.com/aafx9ys8zx6y",
+   "lvl": "Senior",
+   "src": "Indeed",
+   "fp": "senior planner|ausenco|brisbane|qld",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "btp",
+   "cn": "BTP Group",
+   "sf": 10,
+   "sw": "Mining equipment maintenance",
+   "t": "Maintenance Planner / Scheduler - Mining Equipment",
+   "loc": "Brisbane QLD",
+   "d": "2026-12-06",
+   "u": "https://to.indeed.com/aa7g4mvtgj9j",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "fp": "maintenance planner scheduler mining equipment|btp|brisbane|qld",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "tate",
+   "cn": "Tate Asia-Pacific",
+   "sf": 9,
+   "sw": "Building products manufacturer",
+   "t": "Mechanical Project Engineer",
+   "loc": "Parramatta, Sydney NSW",
+   "d": "2026-12-10",
+   "u": "https://to.indeed.com/aapkmv8xg84x",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "fp": "mechanical project engineer|tate|parramatta|nsw",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "nwec",
+   "cn": "NWEC",
+   "sf": 18,
+   "sw": "Heavy industrial plant construction",
+   "t": "Mechanical Engineer – Heavy Industrial Engineering & Plant Construction",
+   "loc": "Villawood, Sydney NSW",
+   "d": "2026-12-08",
+   "u": "https://to.indeed.com/aa7gr8fdfqyn",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "fp": "mechanical engineer heavy industrial engineering plant construction|nwec|villawood|nsw",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "safetech",
+   "cn": "Safetech",
+   "sf": 12,
+   "sw": "Industrial equipment manufacturer",
+   "t": "Project Engineer",
+   "loc": "Wetherill Park, Sydney NSW",
+   "d": "2026-12-08",
+   "u": "https://www.seek.com.au/job/96241249",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "project engineer|safetech|wetherill park|nsw",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "movingfwd",
+   "cn": "Moving Forward Recruitment",
+   "sf": 12,
+   "sw": "Manufacturing projects",
+   "t": "Project Engineer",
+   "loc": "Smithfield, Sydney NSW",
+   "d": "2026-12-08",
+   "u": "https://www.seek.com.au/job/96237416",
+   "lvl": "Mid",
+   "src": "Seek",
+   "sum": {
+    "sal": "$100,000 – $120,000 per year"
+   },
+   "fp": "project engineer|movingfwd|smithfield|nsw",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "primapmi",
+   "cn": "Prima PMI",
+   "sf": 12,
+   "sw": "Industrial machinery maintenance",
+   "t": "Repair and Maintenance Engineer",
+   "loc": "Noble Park North, Melbourne VIC",
+   "d": "2026-12-11",
+   "u": "https://www.seek.com.au/job/96343942",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "repair maintenance engineer|primapmi|noble park north|vic",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "cclsecure",
+   "cn": "CCL Secure",
+   "sf": 15,
+   "sw": "Polymer manufacturing plant",
+   "t": "Process Engineer",
+   "loc": "Craigieburn, Melbourne VIC",
+   "d": "2026-12-11",
+   "u": "https://www.seek.com.au/job/96391623",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "process engineer|cclsecure|craigieburn|vic",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "envirostream",
+   "cn": "Envirostream Australia",
+   "sf": 15,
+   "sw": "Battery recycling plant",
+   "t": "Senior Project Engineer",
+   "loc": "Derrimut, Melbourne VIC",
+   "d": "2026-12-11",
+   "u": "https://www.seek.com.au/job/96396213",
+   "lvl": "Senior",
+   "src": "Seek",
+   "sum": {
+    "sal": "$140,000 – $165,000 per year"
+   },
+   "fp": "senior project engineer|envirostream|derrimut|vic",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
+  {
+   "co": "bkb",
+   "cn": "BKB Pumping Solutions",
+   "sf": 22,
+   "sw": "Pumps and fluid systems",
+   "t": "Mechanical Engineer",
+   "loc": "Pakenham VIC",
+   "d": "2026-12-11",
+   "u": "https://www.seek.com.au/job/96344191",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "mechanical engineer|bkb|pakenham|vic",
+   "fs": "2026-12-12",
+   "ls": "2026-12-12"
+  },
   {
    "co": "airliquide",
    "cn": "Air Liquide",
@@ -17,7 +173,9 @@
      "maintenance",
      "hybrid"
     ]
-   }
+   },
+   "fp": "maintenance engineer|airliquide|melbourne|vic",
+   "fs": "2026-12-03"
   },
   {
    "co": "nesfircroft",
@@ -33,7 +191,10 @@
    "cat": "rec",
    "sum": {
     "sal": "Competitive"
-   }
+   },
+   "fp": "mechanical engineer|nesfircroft|melbourne|vic",
+   "fs": "2026-12-04",
+   "ls": "2026-12-12"
   },
   {
    "co": "brunel",
@@ -57,7 +218,9 @@
      "asset integration"
     ],
     "note": "Contract until October 2027"
-   }
+   },
+   "fp": "mechanical engineer eabu integration|brunel|docklands|vic",
+   "fs": "2026-12-04"
   },
   {
    "co": "airswift",
@@ -73,7 +236,10 @@
    "cat": "ref",
    "sum": {
     "note": "Contract until October 2027, Woodside office"
-   }
+   },
+   "fp": "process engineer|airswift|docklands|vic",
+   "fs": "2026-12-04",
+   "ls": "2026-12-12"
   },
   {
    "co": "energypowersystems",
@@ -93,7 +259,9 @@
      "data centre",
      "permanent"
     ]
-   }
+   },
+   "fp": "mechanical engineer|energypowersystems|mulgrave|vic",
+   "fs": "2026-12-05"
   },
   {
    "co": "cmpconsulting",
@@ -106,7 +274,10 @@
    "u": "https://www.seek.com.au/job/96282183",
    "lvl": "Senior",
    "src": "Seek",
-   "cat": "power"
+   "cat": "power",
+   "fp": "senior mechanical engineer|cmpconsulting|mulgrave|vic",
+   "fs": "2026-12-05",
+   "ls": "2026-12-12"
   },
   {
    "co": "interflow",
@@ -124,7 +295,10 @@
      "pipeline",
      "infrastructure projects"
     ]
-   }
+   },
+   "fp": "project engineer|interflow|scoresby|vic",
+   "fs": "2026-12-04",
+   "ls": "2026-12-12"
   },
   {
    "co": "plannedresources",
@@ -137,7 +311,10 @@
    "u": "https://www.seek.com.au/job/96213362",
    "lvl": "Mid",
    "src": "Seek",
-   "cat": "rec"
+   "cat": "rec",
+   "fp": "asset engineer|plannedresources|melbourne|vic",
+   "fs": "2026-12-05",
+   "ls": "2026-12-12"
   },
   {
    "co": "elastomers",
@@ -150,7 +327,10 @@
    "u": "https://www.seek.com.au/job/96300556",
    "lvl": "Mid",
    "src": "Seek",
-   "cat": "mfg"
+   "cat": "mfg",
+   "fp": "project engineer|elastomers|campbellfield|vic",
+   "fs": "2026-12-05",
+   "ls": "2026-12-12"
   },
   {
    "co": "akzonobel",
@@ -163,7 +343,9 @@
    "u": "https://www.seek.com.au/job/96209695",
    "lvl": "Mid",
    "src": "Seek",
-   "cat": "chem"
+   "cat": "chem",
+   "fp": "maintenance engineer|akzonobel|sunshine north|vic",
+   "fs": "2026-12-02"
   },
   {
    "co": "forwardtalent",
@@ -185,7 +367,10 @@
      "CSIRO spin-out",
      "250 kW"
     ]
-   }
+   },
+   "fp": "senior engineer|forwardtalent|clayton|vic",
+   "fs": "2026-12-02",
+   "ls": "2026-12-12"
   },
   {
    "co": "csr",
@@ -198,7 +383,9 @@
    "u": "https://to.indeed.com/aaprvnpgk4z8",
    "lvl": "Mid",
    "src": "Indeed",
-   "cat": "mfg"
+   "cat": "mfg",
+   "fp": "wcm process engineer|csr|cecil park|nsw",
+   "fs": "2026-12-02"
   },
   {
    "co": "grg",
@@ -212,7 +399,8 @@
    "lvl": "Mid",
    "src": "Seek",
    "fp": "project engineer|grg|sydney|nsw",
-   "fs": "2026-12-01"
+   "fs": "2026-12-01",
+   "ls": "2026-12-12"
   },
   {
    "co": "midfield",
@@ -244,20 +432,6 @@
    "fs": "2026-11-09"
   },
   {
-   "co": "abp",
-   "cn": "Australian Botanical Products",
-   "sf": 20,
-   "sw": "Botanical oils & extracts plant",
-   "t": "Reliability Engineer",
-   "loc": "Hallam, Melbourne VIC",
-   "d": "2026-10-23",
-   "u": "https://www.seek.com.au/job/95362842",
-   "lvl": "Mid / lead",
-   "src": "Seek",
-   "fp": "reliability engineer|abp|hallam|vic",
-   "fs": "2026-10-23"
-  },
-  {
    "co": "ppg",
    "cn": "PPG",
    "sf": 17,
@@ -271,34 +445,6 @@
    "cat": "chem",
    "fp": "maintenance planner|ppg|clayton|vic",
    "fs": "2026-11-23"
-  },
-  {
-   "co": "civmec",
-   "t": "Project Engineer SMP (contract)",
-   "loc": "South West WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aan78y7dwllr",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Civmec",
-   "sf": 17,
-   "sw": "SMP construction and shutdowns",
-   "fp": "project engineer smp|civmec|south west|wa",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "civmec",
-   "t": "Senior Project Engineer",
-   "loc": "South West WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aaygqrw2tnnx",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "cn": "Civmec",
-   "sf": 17,
-   "sw": "SMP construction and shutdowns",
-   "fp": "senior project engineer|civmec|south west|wa",
-   "fs": "2026-10-27"
   },
   {
    "co": "cargill",
@@ -806,170 +952,6 @@
    },
    "fp": "project engineer or senior project engineer|worley|melbourne|vic",
    "fs": "2026-10-28"
-  },
-  {
-   "co": "monadelphous",
-   "t": "Project Engineer",
-   "loc": "Perth WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aagj4h4wgbsv",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "sum": {
-    "about": "Monadelphous' maintenance and industrial services branch in Bunbury wants a project engineer to support projects at several South West WA sites.",
-    "type": "Permanent",
-    "req": [
-     "Experience in a similar project engineer role, ideally mining",
-     "On-site experience",
-     "Strong problem solving and technical knowledge",
-     "Good written and verbal communication",
-     "Australian work rights"
-    ],
-    "duties": [
-     "Prepare RFQs, review quotes and handle technical queries",
-     "Check internal and subcontractor quality documents",
-     "Compile work packs and HSE/quality documents",
-     "Interpret drawings, standards and client procedures",
-     "Support site supervisors and crews with planning and issues"
-    ],
-    "ben": [
-     "Monday–Friday in Bunbury with some site travel",
-     "Yearly salary reviews",
-     "Discounted health insurance and car hire"
-    ],
-    "kw": [
-     "Project Engineer",
-     "maintenance",
-     "industrial services",
-     "RFQ",
-     "work packs",
-     "quality documentation",
-     "drawings",
-     "subcontractors",
-     "shutdowns",
-     "mining",
-     "alumina",
-     "Bunbury"
-    ]
-   },
-   "jd": "Ref # 300061428. Region: Perth, WA, South West, WA. Classification: Professionals. Date Posted: 27-Oct-2026\n\nMonadelphous is seeking interest from an experienced Project Engineer to join our team in the South West Region of WA, supporting our Maintenance and Industrial Services Division. This role will support the South West branch across various sites.\n\nWorking with Monadelphous offers many benefits, some of which include:\nTake advantage of the South West lifestyle with a Monday to Friday role based out of Bunbury, with occasional site-based roster or travel requirements\nLong term permanent opportunity with yearly salary reviews\nOpportunity to contribute to complex Projects\nOn the job mentoring and coaching\nInternal transfer and secondment opportunities within the business\nAccess to discounted health insurance, car hire, hotels and Microsoft 365 for your home\n\nKey Responsibilities:\nBuild and foster positive relationships with key stakeholders\nReview of internal and subcontractor quality documentation\nDevelopment of RFQ's, review of quotations, manage technical queries\nCompile work packs, have input into HSE and quality documentation\nInterpret drawings, standards, and client procedures\nProvide occasional on-site support to supervisors and crews, assisting with planning, execution and resolution of project-related issues.\n\nWhat you'll bring:\nExperience in a similar role, ideally in a mining environment\nPrevious on-site experience\nDemonstrated problem solving ability\nStrong technical knowledge with an ability to influence scope development and adapt to changing conditions\nExcellent written and verbal communication skills paired with strong interpersonal skills\nProof of right to work in Australia\n\nLife at Monadelphous\nThere's lots to get involved in, celebratory or cultural events and so much more. We work hard to make Monadelphous a truly great place to work.\nWe celebrate our diversity and shared values and are committed to inclusion and equal opportunities for all. We're committed to hiring locally, encourage people of all diverse backgrounds to apply and strongly encourage women and First Nations people to submit an application\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.\nOur Maintenance and Industrial Services division specialises in providing comprehensive, multidisciplinary maintenance and improvement solutions for customers across Australia and internationally, through a network of supporting workshops and operations in key regional areas, within the resources, energy and industrial sectors. Our expertise encompasses a wide range of services including the planning, management and execution of mechanical and electrical maintenance services, shutdowns, civil and infrastructure works, fixed plant maintenance services, access solutions, specialist coatings and rail maintenance services.\nWe have been part of the Bunbury and surrounding community for more than 10 years, proud to be providing jobs for the local region in gold, lithium and alumina projects.",
-   "fp": "project engineer|monadelphous|perth|wa",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "monadelphous",
-   "t": "Mechanical Supervisor",
-   "loc": "Perth WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aazmtnykxfhs",
-   "lvl": "Lead",
-   "src": "Indeed",
-   "fp": "mechanical supervisor|monadelphous|perth|wa",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "monadelphous",
-   "t": "Offshore Mechanical Coordinator",
-   "loc": "Perth WA",
-   "d": "2026-10-23",
-   "u": "https://to.indeed.com/aah8rgyrcrcc",
-   "lvl": "Mid / lead",
-   "src": "Indeed",
-   "jd": "Ref # 300060801. Region: Perth, WA. Classification: Trades Supervision. Date Posted: 22-Oct-2026\n\nJoin Monadelphous and play a key role in delivering major offshore shutdowns and maintenance campaigns across some of Australia's most significant energy assets. With over 30 years of success and a workforce of more than 5,000 skilled professionals, Monadelphous offers the opportunity to build a rewarding career while working alongside industry experts.\n\nAbout the Role\nBased in our Perth office, you'll act as the critical link between clients, offshore operations teams, subcontractors and internal delivery personnel to ensure the safe and successful execution of offshore mechanical maintenance and shutdown activities. Regular offshore travel will form part of this role.\n\nKey Responsibilities\nCoordinate offshore mechanical maintenance, shutdown and campaign activities.\nDevelop and review work packs, job plans, risk assessments and execution documentation.\nSupport workforce and subcontractor planning to ensure project readiness.\nCoordinate materials, specialist equipment and vendor services.\nMonitor shutdown progress and provide ongoing execution support.\nDeliver technical guidance and mechanical expertise to offshore teams.\nUtilise SAP and maintenance systems to manage work orders and reporting.\nChampion a strong safety culture in line with Monadelphous values.\n\nWhat You'll Bring\nMechanical trade qualification, engineering qualification or equivalent industry experience.\nStrong offshore maintenance experience within oil & gas.\nProven experience coordinating shutdowns, turnarounds or campaign maintenance activities.\nSolid understanding of maintenance planning and work pack development.\nExperience using SAP or similar CMMS systems.\nStrong stakeholder management and team coordination skills.\nAbility to travel offshore as required.\nOffshore certifications such as BOSIET, HUET, MIST and MSIC are highly regarded.\n\nAt Monadelphous, we're committed to creating an inclusive workplace where everyone has the opportunity to succeed. If you're a seasoned offshore maintenance professional looking to take the next step in your career, we'd love to hear from you.\n\nAbout us\nMonadelphous is an ASX-200 company providing multidisciplinary construction, maintenance and industrial services to many of the largest companies in the resources, energy and infrastructure sectors. Established in 1972, we've been working in Australia and around the world for more than 50 years.",
-   "sum": {
-    "about": "Perth-based Monadelphous role coordinating offshore mechanical maintenance and shutdown campaigns on major oil and gas assets, with regular offshore travel.",
-    "req": [
-     "Mechanical trade or engineering qualification, or equivalent experience",
-     "Strong offshore oil and gas maintenance experience",
-     "Proven shutdown, turnaround or campaign coordination",
-     "Good grasp of maintenance planning and work packs",
-     "SAP or similar CMMS experience",
-     "BOSIET, HUET, MIST and MSIC highly regarded"
-    ],
-    "duties": [
-     "Coordinate offshore mechanical maintenance and shutdown activities",
-     "Prepare and review work packs, job plans and risk assessments",
-     "Support workforce and subcontractor planning for readiness",
-     "Coordinate materials, specialist equipment and vendors",
-     "Monitor shutdown progress and support execution",
-     "Manage work orders and reporting in SAP"
-    ],
-    "kw": [
-     "offshore",
-     "mechanical maintenance",
-     "shutdown",
-     "turnaround",
-     "campaign maintenance",
-     "work packs",
-     "job plans",
-     "risk assessment",
-     "SAP",
-     "CMMS",
-     "maintenance planning",
-     "subcontractor coordination",
-     "oil and gas",
-     "BOSIET",
-     "HUET"
-    ]
-   },
-   "fp": "offshore mechanical coordinator|monadelphous|perth|wa",
-   "fs": "2026-10-23"
-  },
-  {
-   "co": "cleanaway",
-   "t": "Process Engineer",
-   "loc": "Kemps Creek NSW",
-   "d": "2026-10-22",
-   "u": "https://to.indeed.com/aakbzsg6tpzv",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "fp": "process engineer|cleanaway|kemps creek|nsw",
-   "fs": "2026-10-22"
-  },
-  {
-   "co": "idt",
-   "cn": "IDT Australia",
-   "t": "Project Engineer",
-   "loc": "Boronia VIC",
-   "d": "2026-10-22",
-   "u": "https://to.indeed.com/aa2k2jqy8wf2",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "jd": "IDT Australia is an Australian pharmaceutical contract development and manufacturing organisation (CDMO). Operating from our facility in Boronia, Victoria, we support the development and manufacture of Active Pharmaceutical Ingredients (APIs) and Finished Dosage Forms, working within a highly regulated GMP environment.\nAbout the Role\nReporting to the Engineering Services Lead, this is an excellent opportunity for an engineer with approximately 4 years' industry experience who enjoys a combination of project delivery, hands-on engineering, process improvement and validation. From project scoping and equipment installation through to commissioning, qualification and operational handover, you will play an important role in improving manufacturing capability, reliability and efficiency.\nKey Responsibilities\n- Coordinate engineering and capital projects from concept and design through to commissioning and handover.\n- Develop project scopes, technical specifications, schedules, budgets and engineering documentation.\n- Work with suppliers, contractors and internal teams to deliver safe, compliant and cost-effective project outcomes.\n- Support process engineering activities, including manufacturing improvements, troubleshooting, process trials and scale-up.\n- Participate in equipment, facility and utility commissioning, qualification and validation activities (DQ, IQ, OQ and PQ).\n- Prepare and review technical documentation, risk assessments, change controls and validation protocols.\n- Identify and implement opportunities to improve equipment performance, process efficiency, manufacturing reliability and operational safety.\n- Ensure engineering activities comply with GMP, quality systems and WHS requirements.\nAbout You\n- A bachelor's degree in Mechanical, Chemical, Process, Electrical Engineering or a related discipline.\n- Approximately 4 years' experience in project engineering, process engineering or a related technical role.\n- Experience within pharmaceutical, biotechnology, chemical processing or another regulated manufacturing environment, essential.\n- Exposure to commissioning, qualification and validation activities, preferably within a GMP environment, essential.\nPay: $75,000 - $85,000 per year.",
-   "sum": {
-    "about": "Project engineer at IDT, a pharmaceutical manufacturer in Boronia. Runs capital projects from scoping and installation to commissioning and validation under GMP.",
-    "type": "Permanent, full-time",
-    "sal": "$75,000 – $85,000 a year",
-    "req": [
-     "Degree in mechanical, chemical, process or related engineering",
-     "About 4 years in project or process engineering",
-     "Regulated manufacturing (pharma, biotech, chemical): essential",
-     "Commissioning, qualification and validation exposure: essential"
-    ],
-    "duties": [
-     "Coordinate capital projects from concept to handover",
-     "Write scopes, specifications, schedules and budgets",
-     "Manage suppliers and contractors",
-     "Support troubleshooting, trials and scale-up",
-     "Run DQ/IQ/OQ/PQ qualification",
-     "Prepare risk assessments, change controls and protocols"
-    ],
-    "kw": [
-     "Project engineering",
-     "Equipment installation",
-     "Commissioning",
-     "Qualification",
-     "Validation",
-     "DQ/IQ/OQ/PQ",
-     "GMP",
-     "Change control",
-     "Pharmaceutical",
-     "Scope and specifications"
-    ],
-    "note": "The salary is below what your experience usually earns."
-   },
-   "fp": "project engineer|idt|boronia|vic",
-   "fs": "2026-10-22"
   },
   {
    "co": "agl",
@@ -1577,120 +1559,6 @@
    "fs": "2026-10-30"
   },
   {
-   "co": "kraftheinz",
-   "cn": "Kraft Heinz",
-   "sf": 17,
-   "sw": "Food manufacturing",
-   "t": "Project Engineer",
-   "loc": "Northgate, Brisbane QLD",
-   "d": "2026-10-25",
-   "u": "https://www.seek.com.au/job/95468344",
-   "lvl": "Mid",
-   "src": "Seek",
-   "fp": "project engineer|kraftheinz|northgate|qld",
-   "fs": "2026-10-25"
-  },
-  {
-   "co": "glencore",
-   "cn": "Glencore",
-   "sf": 17,
-   "sw": "Minerals processing and smelting",
-   "t": "Maintenance Superintendent – Refinery",
-   "loc": "Murrin Murrin (FIFO ex Perth) WA",
-   "d": "2026-10-25",
-   "u": "https://to.indeed.com/aamv8s94xzgz",
-   "lvl": "Manager",
-   "src": "Indeed",
-   "jd": "Maintenance Superintendent - Refinery. 8:6 / 4:3 Family Friendly Roster | FIFO Ex Perth. Superannuation paid at 15%. Job ID MMO - MSR1026. Closing date 26/11/2026.\nMurrin Murrin Operations has an opportunity for a Maintenance Superintendent - Refinery to join our established and dedicated team. Murrin Murrin Operations is Australia's largest cobalt producer and a major world producer of nickel. Our Murrin Murrin site in WA's northern Goldfields is an integrated nickel and cobalt mining and processing operation employing over 1,000 people. Murrin Murrin Operations is wholly owned by Glencore.\nThe Role\nThe successful candidate will become a member of a hardworking and committed team who manages and directs the activities of mechanical maintenance teams within our refinery area. They will also maintain the maintenance management systems and procedures, while effectively meeting all productivity requirements.\nYou will be responsible for:\nCoordinate the activities of the shift and day maintenance personnel to minimise plant disruptions due to mechanical failures.\nSchedule maintenance work to minimise impact on production.\nOversee all area ongoing maintenance and ensure all planned maintenance activities are carried out efficiently and in the shortest time frame.\nDirect the supervision of maintenance fitters working within the area of responsibility.\nDirect the supervision of sub-contractors working within the area of responsibility.\nEnsure suitability and availability of equipment spares.\nClose liaison with maintenance planners and schedulers.\nControl and accountability of approved maintenance operating budgets.\nActively contribute to our safety and environmental policy and implement change as directed by the management team.\nDirect responsibility for Refinery Shutdowns and Execution of work.\nDirect responsibility of Statutory/SCE compliance of the Refinery.\nAbout You\nReporting directly to the Maintenance Manager this role would suit a detailed and process oriented person who can provide clear and supportive leadership to the team.\nYou will also have:\nMechanical engineering degree or mechanical trades certificate.\nSuccessful completion of an approved WHS Risk management unit for statutory supervisors.\nEvidence of successfully passing an applicable legislation examination for statutory supervisors.\nExtensive experience within a complex metallurgical plant environment in a maintenance role.\nMinimum of 2 years' experience as a Superintendent/Coordinator or worker in a similar operation or industry.\nExperience in safety, quality, environmental and maintenance management systems.\nExperience in development managing costs and budgeting.\nExperience in SAP/Coupa systems.\nWhat We Offer\nA permanent position working directly for Murrin Murrin Operations; high safety standards; Employee Assistance Program; recognition and reward programs; variable compensation program; on-site gym facilities; above industry standard superannuation contribution of 15%; generous private health insurance allowance; on-the-job training and development programs; salary sacrifice for flights, parking, super and novated leasing.",
-   "sum": {
-    "about": "Glencore's Murrin Murrin nickel-cobalt operation needs a superintendent to run mechanical maintenance in its refinery area.",
-    "type": "Permanent, FIFO ex Perth (8:6 / 4:3)",
-    "req": [
-     "Mechanical engineering degree or mechanical trade",
-     "Statutory supervisor WHS and legislation exams",
-     "Extensive metallurgical plant maintenance experience",
-     "2+ years as superintendent or coordinator",
-     "Budget management",
-     "SAP/Coupa"
-    ],
-    "duties": [
-     "Direct mechanical maintenance crews and contractors",
-     "Schedule work to limit production impact",
-     "Lead refinery shutdowns and execution",
-     "Own statutory and SCE compliance",
-     "Manage maintenance budget and spares"
-    ],
-    "ben": [
-     "15% super",
-     "Health insurance allowance",
-     "Variable pay",
-     "On-site gym"
-    ],
-    "kw": [
-     "maintenance superintendent",
-     "refinery",
-     "hydrometallurgy",
-     "shutdowns",
-     "SCE compliance",
-     "SAP",
-     "maintenance scheduling",
-     "contractor supervision",
-     "budget control"
-    ],
-    "note": "Remote FIFO site in WA Goldfields; closes 26 Nov 2026."
-   },
-   "fp": "maintenance superintendent refinery|glencore|murrin murrin fifo ex perth|wa",
-   "fs": "2026-10-25"
-  },
-  {
-   "co": "sanitarium",
-   "cn": "Sanitarium",
-   "sf": 17,
-   "sw": "Food manufacturing plant",
-   "t": "Senior Maintenance Planner",
-   "loc": "Berkeley Vale NSW",
-   "d": "2026-10-23",
-   "u": "https://to.indeed.com/aaf7wt46fqvm",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "jd": "Great maintenance starts with great planning.\nWe're looking for an experienced Senior Maintenance Planner to help keep our Berkeley Vale manufacturing site operating safely, reliably and efficiently.\nReporting to the Site Maintenance & Reliability Manager, you'll bring together the people, parts, systems and schedules needed to deliver effective maintenance. Your scope will include preventative and corrective maintenance planning, shutdown coordination, maintenance systems, contractor coordination and oversight of the maintenance stores team.\nWhat you'll be doing\n- Develop detailed work plans covering labour, materials, tools, permits and contractor requirements, while maintaining an organised and prioritised maintenance backlog.\n- Bring together work scopes, resources and schedules, ensuring contractors are prepared and site requirements are met.\n- Be the site's key contact for the Computerised Maintenance Management System (CMMS), supporting accurate asset records, quality work orders and practical training for users.\n- Lead and support the stores team, coordinate purchasing and maintain critical spare parts availability.\n- Use maintenance data and equipment history to identify recurring issues, strengthen preventative and predictive maintenance programs, and support continuous improvement.\n- Work closely with production and maintenance stakeholders to align priorities, monitor progress and report on maintenance performance.\n- Build site safety, food safety, hygiene and compliance requirements into maintenance planning and contractor activities.\nWhat you'll bring\n- A trade or engineering qualification, or equivalent maintenance industry experience.\n- At least five years' experience in maintenance planning, scheduling or coordination.\n- Demonstrated experience using a CMMS within an FMCG or manufacturing environment.\n- Strong practical knowledge of preventative maintenance, work order planning and backlog management.\n- Strong analytical and reporting skills, with advanced Microsoft Office capability, particularly Excel.\n- The ability to lead, coach and support the maintenance stores team.\n- Experience in food manufacturing, shutdown planning, reliability-centred maintenance, predictive maintenance or technical training would be highly regarded.",
-   "sum": {
-    "about": "Senior planner at Sanitarium's Berkeley Vale food plant. Covers PM/CM planning, shutdown coordination, the CMMS, contractors and the maintenance stores team.",
-    "type": "Permanent, full-time",
-    "req": [
-     "Trade or engineering qualification, or equivalent experience",
-     "5+ years in maintenance planning, scheduling or coordination",
-     "CMMS use in FMCG or manufacturing",
-     "Preventative maintenance and backlog management",
-     "Advanced Excel",
-     "Highly regarded: food manufacturing, shutdown planning, RCM, predictive maintenance"
-    ],
-    "duties": [
-     "Build detailed work plans: labour, materials, tools, permits, contractors",
-     "Manage a prioritised maintenance backlog",
-     "Own the CMMS: asset records, work-order quality, user training",
-     "Lead the stores team and critical spares",
-     "Use failure history to strengthen PM and predictive programs",
-     "Build food safety and hygiene into maintenance"
-    ],
-    "kw": [
-     "Maintenance planning",
-     "Scheduling",
-     "Shutdown planning",
-     "CMMS",
-     "Backlog",
-     "Critical spares",
-     "Stores",
-     "RCM",
-     "Predictive maintenance",
-     "Food safety",
-     "FMCG"
-    ]
-   },
-   "fp": "senior maintenance planner|sanitarium|berkeley vale|nsw",
-   "fs": "2026-10-23"
-  },
-  {
    "co": "etex",
    "cn": "Etex Australia",
    "sf": 16,
@@ -1865,7 +1733,8 @@
    "sf": 15,
    "sw": "Plant projects & commissioning",
    "fp": "project engineer mechanical or process|titanrec|brisbane|qld",
-   "fs": "2026-11-25"
+   "fs": "2026-11-25",
+   "x": "2026-12-12"
   },
   {
    "co": "sundrive",
@@ -2443,83 +2312,6 @@
    "fs": "2026-10-28"
   },
   {
-   "co": "kbr",
-   "t": "Senior Mechanical Engineer - Industrial",
-   "loc": "Perth WA",
-   "d": "2026-10-27",
-   "u": "https://to.indeed.com/aanp2nqchjph",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "jd": "Senior Mechanical Engineer - Industrial (Perth, Western Australia, Full time, req R2131384)\nAre you a Senior Mechanical Engineer with a passion for leading high-quality engineering design across complex industrial projects? Do you enjoy combining hands on technical expertise with leadership, mentoring, and client engagement?\nDue to continued growth and project wins, we are seeking a Senior Mechanical Engineer - Industrial to join our Perth team, supporting the delivery of multidisciplinary projects across Australia.\nAs a Senior Mechanical Engineer, you will play a key technical and leadership role in the delivery of mechanical engineering design across a diverse portfolio of industrial projects. You will function as a technical authority within the discipline, providing design leadership, oversight, and governance while supporting and mentoring less experienced engineers and designers.\nYour experience will span detailed mechanical and piping design within industries such as process, mining, water, and heavy industrial infrastructure. Projects will range from concept and feasibility through to detailed design and construction support.\nKey Responsibilities:\nLead and deliver mechanical engineering design across industrial projects, providing technical direction and discipline leadership\nAct as a technical authority for mechanical and piping design, ensuring engineering quality, compliance, and fitness for purpose\nPlan, coordinate, and undertake complex engineering tasks across multiple projects or work packages\nPrepare, review, and approve mechanical designs, calculations, specifications, reports, and engineering deliverables\nProvide mentorship, guidance, and technical support to engineers, designers, and drafters\nReview and verify design calculations and drawings, including independent checking and design assurance\nCollaborate closely with multidisciplinary teams, including process, piping, electrical, and civil disciplines\nConsult with clients, OEMs, suppliers, statutory authorities, and other stakeholders as required\nContribute to continuous improvement of design processes, standards, and engineering procedures\nSkills & Experience Required:\nAccredited Bachelor of Mechanical Engineering (or equivalent)\nChartered Professional Engineer (CPEng) status, or eligibility to obtain\nSignificant post graduate experience in mechanical engineering design within industrial sectors\nDemonstrated experience leading mechanical design on multidisciplinary projects\nStrong understanding of Australian standards, codes, and industry practices\nProven experience preparing and checking engineering calculations using manual methods and industry standard software\nPractical experience with mechanical and piping design tools, such as AutoCAD / Plant 3D, E3D, Caesar II, AFT (or equivalent packages)\nExperience working with OEMs on equipment selection, specification, and integration into plant designs\nAbility to manage work to scope, schedule, and budget while maintaining high engineering quality\nEffective communication skills, with the ability to engage effectively with clients and project stakeholders\nExperience mentoring engineers and contributing to team capability development\nSecurity & Eligibility Requirements:\nAustralian Citizenship preferred, with the ability to obtain Defence clearance would be look upon favourably.\nAbout KBR: Work on high-profile industrial and defence projects; Industry-recognised technical leadership and expertise; Flexible working arrangem",
-   "sum": {
-    "about": "KBR's Perth office needs a senior mechanical engineer to lead mechanical and piping design on process, mining, water and heavy industrial projects.",
-    "type": "Full-time",
-    "req": [
-     "Mechanical engineering degree; CPEng or eligible",
-     "Significant industrial mechanical design experience",
-     "Lead mechanical design on multidisciplinary projects",
-     "Plant 3D / E3D, Caesar II, AFT or similar",
-     "OEM equipment selection and integration",
-     "Australian citizenship preferred (Defence clearance a plus)"
-    ],
-    "duties": [
-     "Lead mechanical design and act as discipline authority",
-     "Prepare and approve designs, calculations and specs",
-     "Independently check drawings and calculations",
-     "Mentor engineers, designers and drafters",
-     "Work with clients, OEMs and authorities"
-    ],
-    "ben": [
-     "Flexible working",
-     "Clear leadership or technical pathways"
-    ],
-    "kw": [
-     "mechanical design",
-     "piping design",
-     "Caesar II",
-     "E3D",
-     "Plant 3D",
-     "AFT",
-     "equipment specification",
-     "OEM",
-     "CPEng",
-     "design verification",
-     "process plant"
-    ],
-    "note": "Citizenship is preferred, which may limit PR holders on Defence work."
-   },
-   "fp": "senior mechanical engineer industrial|kbr|perth|wa",
-   "fs": "2026-10-27"
-  },
-  {
-   "co": "jameshardie",
-   "cn": "James Hardie",
-   "sf": 15,
-   "sw": "Building products manufacturing",
-   "t": "Process Engineer",
-   "loc": "Carole Park, Brisbane QLD",
-   "d": "2026-10-25",
-   "u": "https://www.seek.com.au/job/95423508",
-   "lvl": "Mid",
-   "src": "Seek",
-   "fp": "process engineer|jameshardie|carole park|qld",
-   "fs": "2026-10-25"
-  },
-  {
-   "co": "fenner",
-   "cn": "Fenner Conveyors",
-   "sf": 15,
-   "sw": "Capital projects & reliability",
-   "t": "Project Engineer",
-   "loc": "West Footscray, Melbourne VIC",
-   "d": "2026-10-23",
-   "u": "https://www.seek.com.au/job/95305922",
-   "lvl": "Mid / lead",
-   "src": "Seek",
-   "fp": "project engineer|fenner|west footscray|vic",
-   "fs": "2026-10-23"
-  },
-  {
    "co": "sharpcarter",
    "cn": "Sharp & Carter (client undisclosed)",
    "sf": 14,
@@ -2678,166 +2470,6 @@
    "src": "Seek",
    "fp": "project engineer industrial machinery|kannegiesser|melbourne|vic",
    "fs": "2026-10-29"
-  },
-  {
-   "co": "acciona",
-   "t": "Site Engineer, Commissioning (contract)",
-   "loc": "Perth WA",
-   "d": "2026-10-26",
-   "u": "https://to.indeed.com/aaknb48nvx6y",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Acciona",
-   "sf": 14,
-   "sw": "Water and energy infrastructure",
-   "jd": "Join ACCIONA on a flagship WA infrastructure project, with first production set for 2028. Long term work, strong job security and real career runway as more works get awarded.\n\nThe Project\nACCIONA is leading the Alkimos Seawater Desalination Plant in Perth, a $2.8 billion project delivered in alliance with Water Corporation and Jacobs. Stage 1 will produce 150 million litres of drinking water a day for Western Australians. The plant integrates seawater desalination with on-site groundwater treatment, a first for a plant of this scale in WA. Construction is underway, with commissioning targeted for 2028.\n\nThe Role\nWe're looking for a Commissioning Site Engineer (Process) to join the commissioning team, reporting to the Manager, Commissioning. You'll support the commissioning, start-up, performance testing and initial operation of the plant's desalination process systems, making sure equipment and plant operations meet design, safety and performance requirements. The role spans control room monitoring and field-based troubleshooting, working with mechanical, electrical, instrumentation and operations teams to support a safe, efficient start-up and the successful handover of systems to operations.\n\nKey Responsibilities\nDevelop working knowledge of assigned process systems and control logic\nSupport safe execution of commissioning activities to specification and procedure\nCollaborate with operators and the mechanical, electrical and instrumentation teams\nConduct system walkdowns, punch listing and completion verification\nSupport loop checks, sequence testing and cause-and-effect matrix testing\nAssist with system testing, troubleshooting, performance validation and operational readiness activities\nReview and analyse process trends and data to inform commissioning decisions\nApply HSSE systems including PTW, LOTO and risk assessments\nSupport compliance with safety, environmental and quality standards\nContribute to the handover of systems to operations\n\nRequired Skills and Competencies\nBachelor's degree in Engineering (Chemical, Process, or Instrumentation & Control)\nExperience commissioning or operating water treatment or desalination plants\nAbility to read and interpret PFDs, P&IDs and control philosophies\nWorking knowledge of SCADA or DCS control systems\nA genuine safety-first attitude\nWillingness to be fully site-based for the commissioning phase\n\nWhat We Offer\nA dynamic and challenging work environment where our employees can grow and develop their careers, with opportunities for professional development. ACCIONA has been given the Top Employer 2022, 2023, 2024 & 2025 certification in Australia.",
-   "sum": {
-    "about": "ACCIONA is commissioning the $2.8B Alkimos Seawater Desalination Plant in Perth and wants a process-focused Commissioning Site Engineer.",
-    "type": "Contract",
-    "req": [
-     "Engineering degree – Chemical, Process or I&C",
-     "Commissioning or operating water/desalination plants",
-     "Read PFDs, P&IDs and control philosophies",
-     "Working knowledge of SCADA or DCS",
-     "Fully site-based during commissioning"
-    ],
-    "duties": [
-     "Support commissioning and start-up of process systems",
-     "System walkdowns, punch lists and completion checks",
-     "Support loop checks and sequence testing",
-     "Troubleshoot and validate performance",
-     "Apply PTW, LOTO and risk assessments",
-     "Hand systems over to operations"
-    ],
-    "kw": [
-     "commissioning",
-     "desalination",
-     "water treatment",
-     "P&ID",
-     "PFD",
-     "SCADA",
-     "DCS",
-     "punch list",
-     "start-up",
-     "handover",
-     "PTW",
-     "LOTO"
-    ],
-    "note": "Degree asked for is process/chemical or I&C rather than mechanical."
-   },
-   "fp": "site engineer commissioning|acciona|perth|wa",
-   "fs": "2026-10-26"
-  },
-  {
-   "co": "steritech",
-   "cn": "Steritech",
-   "sf": 14,
-   "sw": "Sterilisation processing plant",
-   "t": "Process Engineer",
-   "loc": "Mickleham, Melbourne VIC",
-   "d": "2026-10-24",
-   "u": "https://www.seek.com.au/job/95450037",
-   "lvl": "Mid",
-   "src": "Seek",
-   "fp": "process engineer|steritech|mickleham|vic",
-   "fs": "2026-10-24"
-  },
-  {
-   "co": "acciona",
-   "t": "Project Engineer, Mechanical (contract)",
-   "loc": "Perth WA",
-   "d": "2026-10-23",
-   "u": "https://to.indeed.com/aaptfbwtqjlm",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Acciona",
-   "sf": 14,
-   "sw": "Water and energy infrastructure",
-   "jd": "Be part of commissioning one of Western Australia's most significant water infrastructure projects. ACCIONA is leading the Alkimos Seawater Desalination Plant in Perth, a $2.8 billion project delivered in alliance with Water Corporation and Jacobs. Stage 1 will produce 150 million litres of drinking water a day. Construction is underway, with commissioning targeted for 2028.\n\nReporting to the Manager, Commissioning, the Mechanical Project Engineer plays a critical role in the successful start-up, testing and handover of the plant's mechanical systems.\n\nKey Responsibilities\nDevelop and implement commissioning plans, procedures and schedules for mechanical systems, including pumps, piping, valves, pressure vessels and rotating equipment\nCoordinate with construction, operations and vendor teams to ensure readiness for commissioning activities\nConduct pre-commissioning checks, mechanical completion verification and punch list clearance\nPerform functional and performance tests on mechanical equipment\nMonitor system parameters (flow rates, pressures, vibration, alignment) during start-up\nDocument test results and prepare commissioning reports\nIdentify and resolve mechanical issues during commissioning, working closely with vendors and contractors\nSupport training and handover to operations teams\n\nRequired Skills and Competencies\nBachelor's degree in Mechanical Engineering or similar\nExperience commissioning mechanical systems on water, desalination or process plants highly regarded\nWorking knowledge of pumps, piping, valves, pressure vessels and rotating equipment\nAbility to read and interpret P&IDs and equipment specifications\nExperience in mechanical completion, performance testing and punch list management\nStrong troubleshooting skills\nA genuine safety-first attitude",
-   "sum": {
-    "about": "Acciona needs a mechanical project engineer on commissioning of the $2.8B Alkimos desalination plant in Perth, due to commission in 2028.",
-    "type": "Contract",
-    "req": [
-     "Mechanical engineering degree",
-     "Commissioning on water or process plants regarded",
-     "Pumps, piping, valves, vessels and rotating equipment",
-     "Read P&IDs and equipment specs",
-     "Mechanical completion and punch lists"
-    ],
-    "duties": [
-     "Write commissioning plans and procedures",
-     "Run pre-commissioning and completion checks",
-     "Performance-test mechanical equipment",
-     "Monitor flows, pressures and vibration at start-up",
-     "Fix issues with vendors and contractors",
-     "Prepare reports and hand over to operations"
-    ],
-    "kw": [
-     "Commissioning",
-     "mechanical completion",
-     "punch list",
-     "pumps",
-     "piping",
-     "valves",
-     "pressure vessels",
-     "rotating equipment",
-     "P&ID",
-     "performance testing",
-     "desalination",
-     "handover"
-    ]
-   },
-   "fp": "project engineer mechanical|acciona|perth|wa",
-   "fs": "2026-10-23"
-  },
-  {
-   "co": "acciona",
-   "t": "Process Engineer (contract)",
-   "loc": "Perth WA",
-   "d": "2026-10-23",
-   "u": "https://to.indeed.com/aa4qqcn228bd",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Acciona",
-   "sf": 14,
-   "sw": "Water and energy infrastructure",
-   "sum": {
-    "about": "Acciona needs a process engineer for commissioning and start-up of the $2.8B Alkimos seawater desalination plant north of Perth.",
-    "type": "Contract",
-    "req": [
-     "Degree in chemical, process or I&C engineering",
-     "Commissioning or operating water/desal plants",
-     "Read PFDs, P&IDs and control philosophies",
-     "SCADA or DCS knowledge",
-     "Fully site-based during commissioning"
-    ],
-    "duties": [
-     "Learn assigned process systems and control logic",
-     "Support commissioning to procedure",
-     "Walkdowns, punch lists and completion checks",
-     "Support loop checks and sequence testing",
-     "Review process trends during start-up",
-     "Apply PTW, LOTO and risk assessments"
-    ],
-    "kw": [
-     "process engineer",
-     "commissioning",
-     "start-up",
-     "desalination",
-     "water treatment",
-     "P&ID",
-     "PFD",
-     "SCADA",
-     "DCS",
-     "punch list",
-     "walkdown",
-     "PTW",
-     "LOTO",
-     "Alkimos"
-    ]
-   },
-   "fp": "process engineer|acciona|perth|wa",
-   "fs": "2026-10-23"
   },
   {
    "co": "jadestone",
@@ -3481,48 +3113,6 @@
    "fs": "2026-10-28"
   },
   {
-   "co": "fortescue",
-   "cn": "Fortescue",
-   "sf": 12,
-   "sw": "Mining project construction",
-   "t": "Lead Construction Planner - Blacksmith",
-   "loc": "Perth WA",
-   "d": "2026-10-26",
-   "u": "https://to.indeed.com/aaps7zqhzqvc",
-   "lvl": "Lead",
-   "src": "Indeed",
-   "fp": "lead construction planner blacksmith|fortescue|perth|wa",
-   "fs": "2026-10-26"
-  },
-  {
-   "co": "programmed",
-   "cn": "Programmed",
-   "sf": 12,
-   "sw": "Maintenance services contractor",
-   "t": "Project Engineer",
-   "loc": "Brooklyn, Melbourne VIC",
-   "d": "2026-10-23",
-   "u": "https://www.seek.com.au/job/95419748",
-   "lvl": "Mid",
-   "src": "Seek",
-   "fp": "project engineer|programmed|brooklyn|vic",
-   "fs": "2026-10-23"
-  },
-  {
-   "co": "jdn",
-   "cn": "JDN Monocrane",
-   "sf": 12,
-   "sw": "Lifting equipment manufacturer",
-   "t": "Senior Mechanical Engineer",
-   "loc": "Dandenong South, Melbourne VIC",
-   "d": "2026-10-23",
-   "u": "https://www.seek.com.au/job/95390284",
-   "lvl": "Senior",
-   "src": "Seek",
-   "fp": "senior mechanical engineer|jdn|dandenong south|vic",
-   "fs": "2026-10-23"
-  },
-  {
    "co": "novasource",
    "cn": "Novasource Power Services",
    "sf": 11,
@@ -3942,6 +3532,17 @@
  ],
  "runs": [
   {
+   "at": "2026-12-12T21:53:16+11:00",
+   "added": 10,
+   "seek": 6,
+   "indeed": 4,
+   "removed": 21,
+   "news": 0,
+   "jd": 22,
+   "github": "ok",
+   "note": "Seek recs (3 emails) + 3 Indeed searches; Job Alerts label still empty (Gmail filter not set up)"
+  },
+  {
    "at": "2026-12-05T18:04:53+11:00",
    "added": 9,
    "seek": 9,
@@ -4149,17 +3750,6 @@
    "jd": 42,
    "github": "ok",
    "note": "Update now: Seek email (repeat recommendation only), 5 Indeed searches incl. Geelong."
-  },
-  {
-   "at": "2026-11-18T17:20:19+11:00",
-   "added": 7,
-   "seek": 6,
-   "indeed": 1,
-   "removed": 7,
-   "news": 0,
-   "jd": 43,
-   "github": "ok",
-   "note": "Update now: Seek application emails (2 applied roles logged + similar jobs), 5 Indeed searches incl. Geelong, pharma/chemical and Latrobe Valley."
   }
  ],
  "sites": [
@@ -5628,129 +5218,142 @@
     "e": "BC1RsEXXalo5Thz2HW3EFboXtoOVlJGJ4onCttx4zTa2GwO+ctbBF/3Iegw+uNbtorK7Ss0fdbTBjO8Lvy8DXNs=",
     "iv": "1/Zfamm+YN1ixy1H",
     "ct": "imv/lWLKGwJ2qd+oW1d6ZiCP3HHym2JZA3L5QJ89RW4fnXPV7NJJ2kTXXLAVd9xrByEFxBJA/q7rMUASQROu1j19pK13sjeSfIB57vZcsBoUYtKYWcTsmSFhQ3jV4ApXaQ5VzqDebBAO4uFjEZyRooUExOxf4LRpWZsA9C2P+uw/sxOf8fu78dAjCykzT0/JdSlaDldJ79bjCPIj0emNLfACdwGKY7FGqtu2DW8KqpvEmotfqVhenvWrXA7Hyh0uP+Is8K+AZZtKErcJ5wtwQtPul+Lu3qD+yVLtYr3nKZpFc0bVVSn578sNhSeuftGh3TV4GBPwPQaCoRWXIz3rKFiQUZ0zUiql3XG/ucg7nMRf7ypg4oKJXXeVJ40QQYPUjWKIPwRein7pQRu4pm6VoNLt31Lrx+ZOq7xCa7hHWsIFl/fBjoOoHtbgSt/0dpaSnYmudBgmG7XcBEy/Zl4PoHmqepGw7Y/i/q8si6wO4s8n8pJtjkElegWA+VYhblu9JK1u3VpD90CVytVxBq76qWX3S80ILwRbotQrOU/hmni44A0cFCxBV6xZaR6y"
+   },
+   {
+    "e": "BLqDvGzrdLsSKcIn+V9WAZPrKG1dKuLaoLra2OEzrmr8aA/ePWfIeMC8ebHmA4e5yN3H9TzVIC6nzRTX1AJMZpI=",
+    "iv": "5zlUywgXpmEKkbhg",
+    "ct": "fm1iFlbKeAk5m8CFD7OR3NcYH5bEIa5nlMbIdkc0TUx+nhx42q4EdZuHKYeQXN69WD683/Jsyk5Wfv56jxX+xBxaD4ktjsDvtZVqAEEsqx8bDxzvs4vEVyG2wd403IELpWMKj2+ERiceVtXSl8Aq3Dc6dSjFBJBYtHaHG41Mtb3BAcdStUbft6kCKwW8bnQ73N5wmsFwj2TfPTayKStqLqcHoajL7r+fVougUkWuR93DmV/oraJVVQkuNftdv+pmTPs9swNyN5ffkq+Mw1dT+iEDRYibf6UphVtRaYKNCkQADXEmijIq9HL3ueJ8YFHZWtfgKAlGWE1uar4dBW92lch4hSh+dueLwc/KFQR72Eo8AcRotZxSQ8qqW/34cJQz50Vo82AkYL/ZzaCE/xB8T8C4JNc+vDIbw9TTlRzVxfobaluHpmr1VWm5iIG13lSN/tfyE48+2hObOthDn1FHu88Y8f6u2aEIkWKJsSCYX9Ja+xmb9BeTabOlbkhj0l+cpP3IuU4hEWfPg2tPL2uHDzFoFWmp2uk8MbWatd2MQrLMe3wuK3RlVsO9OV3xpiFISWLP/m+CMwbi8FWcH/21NUOrmo9CWmhMUmVpQ1havDMtJG+lUVXxab+BgGliwDQhppQD6f+QTtvFBJopm/RN5ssmVmAamX7tQc5kvnzkyHGem8OuUFw+sEbrTlQt/FsOJ3nUlM/k21/DYbYt/6LWSkURYiupeNmWC5rSC3o9FKeIM7Yx5noke85BCJMpK5yagIQZDTFDcytdsNLjfIls/7q+gIXrWcuoZiLj7FTmwBzbAAZ2eGT8qRHepD6KRHtct4yqAI277N8wcXNywgGDgVUjHmnWWdHeX52/FnCDZXMWNdz1jqj+VGFtTa9PA0Zkz6KcIzFp7+nEP4Pb1GbwRqy+uoj7pn1pAu7hqpwhYklEca3oCEVT5BIxOBcBT9Y9CLDfvWNXBPPbZyBL/Ab4argixdFKvpoO/kyxgK34YMCXc5aX2dLyCSSHdyBkX96J0xbtYbRlGNQGBDUWWTsLVX4iUbM35kMQDc0xXOKBIXqBYPl3SYY81HU8YFJHIhaY9oi0VvDBe/KIE4dp+37ZofEG/rzQJs24RoyStri1DASrtaZ9UKGGJWrpcuu+IBeq1cx9HfCv1ea0xzj23OpKF+xDbx7OcqY6OFs8/MxtKXRa2oKzRnkiB65Fs7MuPFy6IBoN5DB1y3959KV+oiAofCVI/YI5w8+EDduR1t7i/3daF0rJmUhTe+iKRjP6awOA5g=="
    }
   ],
   "seen": [
-   "d24ce4fa6b47b1829b4c",
-   "8dc6823e83bb94e4cb85",
-   "1340b66b2236e3bf99ae",
-   "896e7cea87f18e0c223f",
-   "45f2f87fd8f625c1803b",
-   "425472b1dd802b90bc2e",
-   "8b4b6dca1eafe61100c6",
-   "bdf49bb3ec2b9d2333e3",
-   "47639ec6529c95008325",
-   "319a088765e08277682d",
-   "e63149344ebbf1b21125",
-   "bd290747ff15a850d134",
-   "077896cf6edf6248b6f3",
-   "22fb7bb2b36cabbd4390",
-   "c6b4132259fcd9438f28",
-   "f3856b0d05209efe03ef",
-   "69e4bcd030cade44366f",
-   "81afc5973c5cffdb49aa",
-   "4c0d9bcff00535efdb26",
-   "e65ea8d62f1c82fc26c3",
-   "7633b9ab3e7dd3f91d36",
-   "749041aa125e14689523",
-   "b10513c8a96543e6522d",
-   "a2fe1acf98d13f109dfb",
-   "00afaa8ef75c2d2c367d",
-   "0df5bf3d7d37f2d8e8f3",
-   "07d4774a2453cd7d1b26",
-   "962ff4ac2ddfce2ba3ec",
-   "e44ffe37e125f206434e",
-   "71e10bb85dc123d3bfd3",
-   "2ed4618d58bcbbf4a9b1",
-   "ff19754be78b534e37d8",
-   "8255115f4fdff02c0f4a",
-   "61b38883277ee40232bd",
-   "c918bd4aafc67b4b75b3",
-   "7b6569b884ba56229a8a",
-   "b72309ad037d1802acde",
-   "87a785f22d551d01e67d",
-   "c6a03045a88903bbef5c",
-   "242643079ebe2793b3e9",
-   "cb8da3bf7071261d4395",
-   "65046e1348a183933974",
-   "23174ca6b4947498554d",
-   "a0d165fc1b858aefe12e",
-   "b314eddf41a7d369ade1",
-   "211090a27a4c6095b8f8",
-   "5b64a816d971c81e26e8",
-   "0f6ae5835115ad6d518b",
-   "6a392d583a1050821c7e",
-   "b1c02169c1d3b06001d9",
-   "327d2a2e055205d33e32",
-   "cc5e77b1ef823ddc55a0",
-   "dc5181b1956e3dbb1b0c",
-   "334962941b4442c4816d",
-   "51786894ff3584906836",
-   "bc5f9dc67d1a5ba5010c",
-   "392e17f8b46d51f862d8",
-   "a3c5c9e2cec94c4b1b63",
-   "a184d56cca060e9cd1f9",
-   "7e779944fbbcbbcc0470",
-   "4ba2fe183ed9f94c571f",
-   "b20b0e48ed9f7d949f8a",
-   "ec8a1883b18c318359e3",
-   "02c8e093dc73afc1f4e6",
-   "d61a4ecfb8e78de2c5e3",
-   "447e26887aed50f65625",
-   "baf3620ce414ea02e393",
-   "fbcd2e7e4227da023cd0",
-   "8fc4f6c5867c7c46faf6",
-   "38da7d3866c75478b972",
-   "a22fae197e016fb8dd0f",
-   "f37bef1f868be188ad47",
-   "9d58d30dd6945b81ab1e",
-   "85012032d8e86ffcd4ec",
-   "776cf0256b195dde2083",
-   "d42150835da301ac7907",
-   "b70b28558b60b289d713",
-   "2c08ef697afe94854670",
-   "a528bd8e0ba4cebaab8a",
-   "6225e5ce15da6c0c6942",
-   "c895f3413ea16a0bad5c",
    "7f7ff2757425d08c3378",
-   "ef1e0099caffbc0245b3",
-   "58bf7d86e605df0deb43",
-   "31bb37a4b06e3b949fd1",
-   "76e6a0f326a353418eba",
-   "7fe9a7a6862ef0411cd4",
-   "445c53738d660f1b13df",
-   "f6c079e4ea6f348b1d5a",
-   "df11cf8b69ee19c7a084",
-   "584e74d942712fa8ac1a",
-   "cbb9c568382cfde7ae20",
-   "ccab4ceac217d64e29b7",
-   "21834ae1fdfe400dfff8",
-   "a64225d9328d470edadb",
-   "9319d84892692d6a5e63",
-   "58ecfc506ac0be9f511c",
-   "dc1d2574115c98d7d6aa",
-   "4557fb0f10ac2d0e1d64",
-   "b7c49997d0f6486be0ef",
-   "545be243c5bd1f65df95",
-   "3f2bc082e4c788331992",
-   "a768091796da8efa24bc",
-   "7d5866c1a38dd4819417",
-   "eb48005ec7b1681a28e6",
-   "5a0eba453eaf8c6f041a",
-   "4bffb59abce715a361e4",
-   "80c89dedc04e7e2f85a8",
-   "2692296e33ad7e99d696",
-   "8778b74cfdcb4f14feb8",
    "36ddf1439632f1dc6596",
-   "4203085fed4c231ded12",
-   "5e7796230bcce508091f",
-   "a4acff9a9e578f6f2369",
-   "053855b76fae0ab13af5",
-   "e6476b56ad62c7ee3d5f",
-   "73a7ed89d2358c227a41",
+   "0df5bf3d7d37f2d8e8f3",
+   "077896cf6edf6248b6f3",
+   "45f2f87fd8f625c1803b",
+   "76e6a0f326a353418eba",
+   "21834ae1fdfe400dfff8",
+   "87a785f22d551d01e67d",
+   "65046e1348a183933974",
+   "2ed4618d58bcbbf4a9b1",
    "46126aeabcea500626ff",
+   "73a7ed89d2358c227a41",
+   "545be243c5bd1f65df95",
+   "58ecfc506ac0be9f511c",
+   "31bb37a4b06e3b949fd1",
+   "d61a4ecfb8e78de2c5e3",
+   "6225e5ce15da6c0c6942",
+   "baf3620ce414ea02e393",
+   "ec8a1883b18c318359e3",
+   "c051af0467b26e7fd86f",
+   "4bffb59abce715a361e4",
+   "7fe9a7a6862ef0411cd4",
+   "8dc6823e83bb94e4cb85",
+   "896e7cea87f18e0c223f",
+   "00afaa8ef75c2d2c367d",
+   "8b4b6dca1eafe61100c6",
+   "71e10bb85dc123d3bfd3",
+   "fa19e1ea647a6f586e47",
+   "a3c5c9e2cec94c4b1b63",
+   "2c08ef697afe94854670",
+   "4557fb0f10ac2d0e1d64",
+   "8778b74cfdcb4f14feb8",
+   "b72309ad037d1802acde",
+   "fbcd2e7e4227da023cd0",
+   "445c53738d660f1b13df",
+   "25a1e03dc263c8af738b",
+   "dc1d2574115c98d7d6aa",
+   "23174ca6b4947498554d",
+   "81afc5973c5cffdb49aa",
+   "85012032d8e86ffcd4ec",
+   "7633b9ab3e7dd3f91d36",
+   "053855b76fae0ab13af5",
+   "d42150835da301ac7907",
+   "7d5866c1a38dd4819417",
+   "4ba2fe183ed9f94c571f",
+   "a2fe1acf98d13f109dfb",
+   "327d2a2e055205d33e32",
+   "425472b1dd802b90bc2e",
+   "d24ce4fa6b47b1829b4c",
+   "e63149344ebbf1b21125",
+   "df11cf8b69ee19c7a084",
+   "a184d56cca060e9cd1f9",
+   "b314eddf41a7d369ade1",
+   "242643079ebe2793b3e9",
+   "58bf7d86e605df0deb43",
+   "b10513c8a96543e6522d",
+   "e037527d91803934b261",
+   "211090a27a4c6095b8f8",
+   "e44ffe37e125f206434e",
+   "f37bef1f868be188ad47",
+   "69e4bcd030cade44366f",
+   "61b38883277ee40232bd",
+   "b7c49997d0f6486be0ef",
+   "5a0eba453eaf8c6f041a",
+   "4203085fed4c231ded12",
+   "a768091796da8efa24bc",
+   "4f3f86d58d946c12b225",
+   "a22fae197e016fb8dd0f",
+   "776cf0256b195dde2083",
+   "bc5f9dc67d1a5ba5010c",
+   "ff19754be78b534e37d8",
+   "7b6569b884ba56229a8a",
+   "9319d84892692d6a5e63",
+   "e65ea8d62f1c82fc26c3",
+   "cc5e77b1ef823ddc55a0",
+   "a64225d9328d470edadb",
+   "b4798a87112a32c200c8",
+   "c6a03045a88903bbef5c",
+   "5e7796230bcce508091f",
+   "a528bd8e0ba4cebaab8a",
+   "392e17f8b46d51f862d8",
+   "1340b66b2236e3bf99ae",
+   "02c8e093dc73afc1f4e6",
+   "8fc4f6c5867c7c46faf6",
+   "4c0d9bcff00535efdb26",
+   "b70b28558b60b289d713",
+   "3f2bc082e4c788331992",
+   "bdf49bb3ec2b9d2333e3",
+   "f6c079e4ea6f348b1d5a",
+   "80c89dedc04e7e2f85a8",
+   "447e26887aed50f65625",
    "1c66a6e0de9a9b189ea7",
-   "bec623035cc89bbb2150"
+   "eb48005ec7b1681a28e6",
+   "bd290747ff15a850d134",
+   "319a088765e08277682d",
+   "cb8da3bf7071261d4395",
+   "7e779944fbbcbbcc0470",
+   "584e74d942712fa8ac1a",
+   "38da7d3866c75478b972",
+   "5b64a816d971c81e26e8",
+   "9d58d30dd6945b81ab1e",
+   "b1c02169c1d3b06001d9",
+   "c918bd4aafc67b4b75b3",
+   "749041aa125e14689523",
+   "962ff4ac2ddfce2ba3ec",
+   "334962941b4442c4816d",
+   "dc5181b1956e3dbb1b0c",
+   "cbb9c568382cfde7ae20",
+   "bec623035cc89bbb2150",
+   "e6476b56ad62c7ee3d5f",
+   "a0d165fc1b858aefe12e",
+   "22fb7bb2b36cabbd4390",
+   "f3856b0d05209efe03ef",
+   "50527cfa07fb62e26d90",
+   "47639ec6529c95008325",
+   "2692296e33ad7e99d696",
+   "0f6ae5835115ad6d518b",
+   "51786894ff3584906836",
+   "07d4774a2453cd7d1b26",
+   "6a392d583a1050821c7e",
+   "8255115f4fdff02c0f4a",
+   "ccab4ceac217d64e29b7",
+   "a4acff9a9e578f6f2369",
+   "b20b0e48ed9f7d949f8a",
+   "5f149ec8c0bc03af57fd",
+   "c895f3413ea16a0bad5c",
+   "c6b4132259fcd9438f28",
+   "ef1e0099caffbc0245b3"
   ]
  }
 }
