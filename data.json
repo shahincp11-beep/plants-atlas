@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-18T14:29:04+11:00",
+ "updated": "2026-12-21T16:26:20+11:00",
  "jobs": [
+  {
+   "co": "ansir",
+   "cn": "Ansir Systems",
+   "sf": 15,
+   "sw": "automated baggage handling plant",
+   "t": "Plant Engineer",
+   "loc": "Melbourne VIC",
+   "d": "2026-12-20",
+   "u": "https://to.indeed.com/aanl2vbqk2lz",
+   "lvl": "Mid",
+   "src": "Indeed",
+   "sum": {
+    "sal": "$120,000 – $125,000 per year",
+    "kw": [
+     "mechanical",
+     "conveyors",
+     "installation",
+     "commissioning",
+     "maintenance",
+     "contractors",
+     "reliability",
+     "FAT/SAT"
+    ]
+   },
+   "fp": "plant engineer|ansir|melbourne|vic",
+   "fs": "2026-12-21",
+   "ls": "2026-12-21"
+  },
+  {
+   "co": "bmd",
+   "cn": "BMD Group",
+   "sf": 11,
+   "sw": "water, renewable energy projects",
+   "t": "Senior Project Engineer - Mechanical",
+   "loc": "Melbourne VIC",
+   "d": "2026-12-18",
+   "u": "https://to.indeed.com/aa29k2pjhyy4",
+   "lvl": "Senior",
+   "src": "Indeed",
+   "sum": {
+    "kw": [
+     "mechanical",
+     "project delivery",
+     "subcontractors",
+     "procurement",
+     "installation",
+     "commissioning",
+     "piping",
+     "pumps"
+    ]
+   },
+   "fp": "senior project engineer mechanical|bmd|melbourne|vic",
+   "fs": "2026-12-21",
+   "ls": "2026-12-21"
+  },
+  {
+   "co": "servicestream",
+   "cn": "Service Stream",
+   "sf": 12,
+   "sw": "utilities asset services",
+   "t": "Asset Engineer",
+   "loc": "Clayton, Melbourne VIC",
+   "d": "2026-12-20",
+   "u": "https://www.seek.com.au/job/96530856",
+   "lvl": "Mid",
+   "src": "Seek",
+   "fp": "asset engineer|servicestream|clayton|vic",
+   "fs": "2026-12-21",
+   "ls": "2026-12-21"
+  },
   {
    "co": "snowyhydro",
    "cn": "Snowy Hydro",
@@ -14,7 +84,7 @@
    "src": "Seek",
    "fp": "plant engineer mechanical|snowyhydro|kurri kurri|nsw",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "dematic",
@@ -29,7 +99,7 @@
    "src": "Seek",
    "fp": "reliability maintenance planning engineer|dematic|tarneit|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "graincorp",
@@ -44,7 +114,7 @@
    "src": "Indeed",
    "fp": "maintenance planner|graincorp|portland|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "swagelok",
@@ -59,7 +129,7 @@
    "src": "Seek",
    "fp": "production engineer|swagelok|campbellfield|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "truflow",
@@ -74,7 +144,7 @@
    "src": "Seek",
    "fp": "mechanical design engineer|truflow|keysborough|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "chrisbody",
@@ -92,7 +162,7 @@
    },
    "fp": "mechanical engineer|chrisbody|sunshine north|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "matthewsaus",
@@ -107,7 +177,7 @@
    "src": "Seek",
    "fp": "mechanical design engineer|matthewsaus|scoresby|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "cpr",
@@ -153,7 +223,7 @@
    "cat": "rec",
    "fp": "mechanical engineer process engineer|jobscout|mordialloc|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "swagelok",
@@ -183,7 +253,7 @@
    "src": "Indeed",
    "fp": "senior project engineer|veolia|mount waverley|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-16"
+   "ls": "2026-12-21"
   },
   {
    "co": "spmg",
@@ -231,7 +301,7 @@
    "src": "Seek",
    "fp": "commissioning engineer power generation|caps|melbourne|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "tate",
@@ -246,7 +316,7 @@
    "src": "Seek",
    "fp": "mechanical project engineer|tate|truganina|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "persol",
@@ -284,7 +354,7 @@
    "src": "Seek",
    "fp": "project engineer|synertec|camberwell|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "ausenco",
@@ -329,7 +399,7 @@
    "src": "Indeed",
    "fp": "mechanical project engineer|tate|parramatta|nsw",
    "fs": "2026-12-12",
-   "ls": "2026-12-12"
+   "ls": "2026-12-21"
   },
   {
    "co": "nwec",
@@ -425,7 +495,7 @@
    },
    "fp": "senior project engineer|envirostream|derrimut|vic",
    "fs": "2026-12-12",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "bkb",
@@ -834,125 +904,6 @@
    "fs": "2026-11-08"
   },
   {
-   "co": "cleanaway",
-   "t": "Process Engineer",
-   "loc": "Silverwater, Sydney NSW",
-   "d": "2026-11-05",
-   "u": "https://to.indeed.com/aa6p4zc2hny4",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "sum": {
-    "type": "Permanent, full-time",
-    "note": "The Indeed listing only shows vacancy no. 525548 with no description — check Cleanaway's careers site for details."
-   },
-   "fp": "process engineer|cleanaway|silverwater|nsw",
-   "fs": "2026-11-05"
-  },
-  {
-   "co": "ugl",
-   "t": "Project Engineer",
-   "loc": "Bennetts Green, Newcastle NSW",
-   "d": "2026-11-04",
-   "u": "https://pitchmeai.com/jobs/ugl/project-engineer-j9zeih7edn",
-   "lvl": "Mid",
-   "src": "PitchMeAI",
-   "jd": "Project Engineer at UGL\n\nUGL Industrials is seeking a qualified and experienced Project Engineer for their workshop in Bennetts Green, NSW. This permanent, full-time role involves working on Power Station assets across NSW, offering a Monday-Friday work week.\n\nYou will join a highly experienced team known for strong delivery and collaborative solutions with clients. This is a residential role, strongly encouraging local applicants from the Newcastle region.\n\nAbout The Role\n\nThe Project Engineer plays a crucial role in providing engineering and administrative coordination for project design, supply, installation, and testing. The core objective is to ensure projects are completed efficiently, cost-effectively, and in adherence to contractual agreements.\n\n- Assist Workshop and Project Managers in maintaining UGL Management System documentation compliance.\n- Generate and manage Inspection & Test Plans and Workshop Packages for internal approval and subsequent release.\n- Review and plan projects with management to clarify technical aspects and contractual obligations.\n- Serve as the primary technical contact for subcontractors and suppliers.\n- Provide expert engineering advice to subcontractors and suppliers.\n- Oversee the entire project from an engineering perspective, maintaining a flexible problem-solving approach.\n- Liaise directly with clients on all engineering and design-related matters.\n- Ensure timely availability of client-supplied \"Free Issued\" material to maintain project schedules.\n- Collaborate with Superintendents and Supervisors to ensure accurate and frequent updates of schedules and forecasted positions.\n- Generate and manage project schedules, cost reporting, and contract administration, providing regular updates and recommendations to management and key business partners.\n- Manage project scope, promptly detailing any changes, schedule impacts, and cost impacts to optimize returns.\n- Monitor work progress, identify workforce needs, and direct employees on alternative tasks in coordination with the Project Manager.\n- Support the Quality Manager/Lead with Inspection and Test Plans and project-specific procedures.\n- Ensure adherence to client contract requirements and UGL company procedures.\n- Assist Workshop and Project Managers with procurement of goods and services, collaborating closely with Procurement business partners.\n- Liaise with suppliers and subcontractors as directed.\n- Work with Superintendents and Supervisors to identify and manage risks and hazards, preventing incidents and injuries.\n- Assist in preparing monthly reports and attend client meetings.\n- Complete all administrative tasks for direct or indirect reports.\n- Ensure compliance with UGL record-keeping procedures and contract requirements.\n- Support the compilation and handover of work packs.\n- Assist with commissioning activities as needed.\n- Undertake various ad hoc projects, initiatives, and tasks as directed by Contract and Project Managers.\n\nRequired Qualifications And Education Requirements\n\n- Tertiary Engineering Qualification.\n- Minimum 3 years of Project Management experience in steel fabrication (essential).\n- Basic proficiency in Microsoft Project or Primavera.\n- Basic knowledge of welding processes (GTAW, FCAW, SAW).\n- Basic knowledge of AS 4458 and AS 3992 (preferred).\n- Strong Project Controls knowledge and delivery skills (Contract Administration, Forecasting, Schedule Development and Management).\n- Knowledge of AS9001 Quality Systems.\n-",
-   "sum": {
-    "about": "UGL Industrials needs a Project Engineer at its Bennetts Green workshop near Newcastle, delivering fabrication and installation projects for NSW power station assets.",
-    "type": "Permanent, full-time (Monday–Friday)",
-    "sal": "A$115,000 (as listed on PitchMeAI)",
-    "req": [
-     "Tertiary engineering qualification",
-     "3+ years project management in steel fabrication (essential)",
-     "Basic MS Project or Primavera skills",
-     "Basic welding process knowledge (GTAW, FCAW, SAW)",
-     "AS 4458 / AS 3992 knowledge preferred",
-     "Project controls: contracts, forecasting, scheduling",
-     "Driver's licence and leadership ability"
-    ],
-    "duties": [
-     "Prepare and manage ITPs and workshop packages",
-     "Act as technical contact for subcontractors and suppliers",
-     "Build and update project schedules and cost reports",
-     "Manage scope changes and their cost and schedule impact",
-     "Liaise with clients on engineering and design matters",
-     "Support procurement, handover work packs and commissioning"
-    ],
-    "kw": [
-     "Project Engineer",
-     "steel fabrication",
-     "Inspection and Test Plans",
-     "ITP",
-     "Primavera",
-     "MS Project",
-     "AS 4458",
-     "AS 3992",
-     "welding",
-     "power station",
-     "project controls",
-     "contract administration",
-     "commissioning",
-     "scheduling"
-    ],
-    "note": "Found on an aggregator (PitchMeAI) showing it posted about 2 days ago; check UGL careers before applying. Local Newcastle applicants preferred."
-   },
-   "fp": "project engineer|ugl|bennetts green|nsw",
-   "fs": "2026-11-04"
-  },
-  {
-   "co": "wood",
-   "t": "Mechanical Maintenance Planner",
-   "loc": "Lytton, Brisbane QLD",
-   "d": "2026-11-04",
-   "u": "https://to.indeed.com/aazfrc4pclsy",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "sum": {
-    "about": "Wood runs maintenance and project services for Ampol's Lytton Refinery under an alliance contract and needs a mechanical planner covering rotating and fixed equipment for one process area.",
-    "type": "Full-time",
-    "req": [
-     "Engineering degree/diploma or mechanical trade",
-     "Hands-on CMMS experience, SAP specifically",
-     "Planning experience in refinery or similar industry",
-     "Rotating and fixed asset knowledge",
-     "Strong written and verbal communication",
-     "Good MS Office skills"
-    ],
-    "duties": [
-     "Turn approved CMMS notifications into work orders",
-     "Inspect on site and write detailed work scopes",
-     "Build workpacks: hours, materials, vendors, permits",
-     "Reserve stock and specify non-stock parts",
-     "Run weekly planning and scheduling meetings",
-     "Update task lists and critical BOMs after jobs",
-     "Help control area R&M budgets"
-    ],
-    "ben": [
-     "Flexible working arrangements",
-     "Competitive remuneration"
-    ],
-    "kw": [
-     "maintenance planner",
-     "SAP PM",
-     "CMMS",
-     "work orders",
-     "workpacks",
-     "scoping",
-     "estimating",
-     "rotating equipment",
-     "fixed equipment",
-     "refinery",
-     "BOM",
-     "task lists",
-     "planning and scheduling",
-     "Ampol Lytton"
-    ]
-   },
-   "jd": "Wood has a collaborative maintenance contract with Ampol to deliver leading maintenance and project services to their Lytton Refinery.\n\nWe are recruiting for a Mechanical Maintenance Planner with rotating & fixed asset experience to join our team.\n\nThis role will support the Lead Planner with the ongoing development and implementation of various planning and quality processes, whilst assuming responsibility for scoping, estimating & planning all work in a designated process across site.\n\nThis is a great opportunity to progress and thrive by working collectively and making an active contribution to the team.\n\nApplicants must have full work rights in Australia to be considered for this role.\n\nWood's \"Operations\" APAC East business delivers brownfields engineering, procurement, construction, optimisation, and technical services to the Oil & Gas industry and enjoys long-term partnerships with some of the region's most prominent producers.\n\nWhat we can offer\n- Meaningful and interesting projects – critical energy infrastructure that powers Australia\n- Flexible working arrangements – balance work and life with ease\n- Commitment to Diversity and Inclusion – we welcome talent from all backgrounds.\n- Competitive remuneration package – get rewarded for your skills and expertise\n- Culture of Innovation and Collaboration – work with industry leading experts in a high-performance environment\n\nReview CMMS daily for approved notifications, creating work orders\nConduct site inspections to provide a detailed scope of work\nPopulate the work order & workpack with the tasks, discipline hours, materials, specialist vendor requirements, PMRs and other services required to execute the work\nMaintain integrity of the CMMS\nReserve all stock materials, identify part numbers and all information required for the purchase of non-stock items\nAttend/Chair the Weekly Planning & Scheduling meetings\nTake feedback on the work at the completion of the job and continually improve information for future work – Create job specific tasklists, update critical BOM's\nParticipate in the development & control of the R&M Area Budgets\nDemonstrate a pro-active role in identifying safety improvements\nProvide pro-active, constructive and innovate input which will enhance present practices.\n\nEssential\nDegree or diploma in Engineering or Mechanical trade qualification\nCMMS knowledge and demonstrated experience (SAP)\nDemonstrated experience within a similar industry or related industry workplace\nHighly effective verbal and written communication skills.\n\nHighly desirable\nHighly skilled in MS Suite Skills\nActively commits to being a OH&S Leader\nWork behaviours enhance the Company's reputation\nDemonstrates discipline expertise, integrity, and the ability to influence and challenge others to behave in ways consistent with the interest of the organisation.\n\nThe successful candidate will undergo medical and background checks.",
-   "fp": "mechanical maintenance planner|wood|lytton|qld",
-   "fs": "2026-11-04"
-  },
-  {
    "co": "agl",
    "cn": "AGL",
    "sf": 12,
@@ -973,20 +924,6 @@
    },
    "fp": "senior mechanical engineer renewables|agl|docklands|vic",
    "fs": "2026-11-26"
-  },
-  {
-   "co": "moderna",
-   "cn": "Moderna",
-   "sf": 12,
-   "sw": "Pharma mRNA manufacturing CQV",
-   "t": "Senior Engineer I, CQV & Drug Product Engineering",
-   "loc": "Melbourne VIC",
-   "d": "2026-11-04",
-   "u": "https://to.indeed.com/aa8wfv4m7mzv",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "fp": "senior engineer i cqv drug product engineering|moderna|melbourne|vic",
-   "fs": "2026-11-04"
   },
   {
    "co": "embedded",
@@ -1017,114 +954,6 @@
    "fs": "2026-11-13"
   },
   {
-   "co": "ausenco",
-   "t": "Planner",
-   "loc": "South Brisbane, Brisbane QLD",
-   "d": "2026-11-04",
-   "u": "https://to.indeed.com/aasc4rjblwfw",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Ausenco",
-   "sf": 21,
-   "sw": "EPCM process-plant contractor",
-   "jd": "We are looking for a Planner to join our Project Execution Team supporting the Newmont STSFX Project, based in our joint Newmont-Ausenco Project Office in South Brisbane. This role will be responsible for providing planning and scheduling services throughout the execution phase of the project, ensuring accurate forecasting, effective performance monitoring, and successful project delivery outcomes. This role would suit someone with strong experience in project execution, brownfield capital projects, and multidisciplinary project delivery within the mining and resources sector.\n\nAbout the role\nDevelop, maintain and manage integrated execution schedules for the Newmont STSFX Project, ensuring alignment across engineering, procurement, construction, commissioning and operational readiness activities.\nEstablish and maintain detailed project schedules that accurately reflect project scope, resource requirements, key milestones and delivery priorities.\nMonitor and control schedule performance, tracking progress against approved baselines and identifying schedule risks and opportunities.\nConduct critical path analysis, schedule health checks, progress validation, look-ahead planning and recovery planning activities.\nSupport the management of project changes by assessing schedule impacts and incorporating approved scope variations into the execution schedule while maintaining baseline integrity.\nWork closely with project managers, discipline leads, contractors and Newmont stakeholders to ensure schedule alignment and delivery certainty.\nSupport shutdown and outage planning activities associated with brownfield construction and project execution works.\nProvide clear, concise and insightful schedule reporting, including progress analysis, earned value inputs, variance reporting, forecast completion trends and mitigation strategies for project leadership.\n\nAbout You\nExperience in project planning, scheduling and project controls within major capital projects, mining, minerals processing, resources or consulting engineering environments.\nDemonstrated experience developing, managing and maintaining execution schedules across engineering, procurement, construction and commissioning phases.\nA tertiary qualification in Engineering, Project Management, Construction Management or a related discipline is highly regarded.\nAdvanced proficiency in Microsoft Project.\nStrong working knowledge of Primavera P6.\nSound understanding of project execution methodologies and multidisciplinary engineering interfaces, including Civil, Structural, Mechanical, Process, Electrical and Controls.\nDemonstrated ability to analyse project performance, identify schedule risks and opportunities, and provide practical recommendations to Project Managers and Project Leadership Teams.\nExcellent stakeholder engagement and communication skills.\n\nWhy Ausenco?\nCareer advancement - technical training, mentoring programs and networking opportunities.\nWork Life Balance - flexible working hours, work from home arrangements and modern leave policies including paid parental leave and floating public holiday programs.\nHolistic approach to wellness - online health and fitness programs, financial coaching, and confidential counselling services.",
-   "sum": {
-    "about": "Ausenco needs a planner in its joint Newmont-Ausenco office in South Brisbane to schedule the execution phase of Newmont's STSFX sustaining capital project.",
-    "type": "Full-time",
-    "req": [
-     "Planning and scheduling on major capital or mining projects",
-     "Execution schedules across EPC and commissioning phases",
-     "Engineering or project management degree highly regarded",
-     "Advanced MS Project; strong Primavera P6",
-     "Understanding of multidisciplinary engineering interfaces"
-    ],
-    "duties": [
-     "Build and maintain the integrated execution schedule",
-     "Track progress against baseline and flag schedule risks",
-     "Run critical path analysis, look-aheads and recovery plans",
-     "Assess schedule impacts of scope changes",
-     "Support brownfield shutdown and outage planning",
-     "Report progress, earned value and forecasts"
-    ],
-    "ben": [
-     "Flexible hours and work-from-home options",
-     "Training and mentoring programs",
-     "Wellbeing and counselling services"
-    ],
-    "kw": [
-     "Planner",
-     "scheduling",
-     "Primavera P6",
-     "MS Project",
-     "critical path",
-     "baseline",
-     "earned value",
-     "brownfield",
-     "shutdown planning",
-     "sustaining capital",
-     "EPC",
-     "commissioning",
-     "project controls"
-    ]
-   },
-   "fp": "planner|ausenco|south brisbane|qld",
-   "fs": "2026-11-04"
-  },
-  {
-   "co": "sedgman",
-   "cn": "Sedgman (CIMIC Group)",
-   "sf": 21,
-   "sw": "EPC mineral-processing SMP contractor",
-   "t": "Project Engineer",
-   "loc": "Brisbane QLD",
-   "d": "2026-11-03",
-   "u": "https://to.indeed.com/aa6b67mjy6lz",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "jd": "Sedgman is a market leader in the design, construction and operation of mineral processing plants for the global resources sector. Our specialised technical expertise, proven track record in Engineering, Procurement, Construction and Management (EPC and EPCM) delivery and our advanced commercial capabilities enable us to provide complete solutions which are valued by our clients.\n\nSedgman is proud to offer the position of Project Engineer (SMP) to join our Projects team. Working within a multidisciplinary project delivery environment, you will play a key role in supporting the successful execution of Structural, Mechanical and Piping (SMP) projects across the mining and resources sector.\n\nThis position offers exposure across the full project lifecycle, from project planning and work-winning activities through to construction execution and commissioning. You will work closely with project managers, engineering teams, subcontractors and clients to ensure projects are delivered safely on schedule and within budget.\n\nKey Accountabilities\nCoordinate and manage Structural, Mechanical and Piping project activities throughout project delivery.\nMonitor project schedules, budgets and progress to support successful project outcomes.\nManage subcontractors, suppliers and construction interfaces across project work packages.\nSupport procurement activities, tender evaluations and scope development.\nPrepare project reports, forecasts and delivery updates for key stakeholders.\nAssist with cost control, risk management and project planning activities.\nSupport construction execution, commissioning and site-based project delivery when required.\nBuild and maintain strong working relationships with clients, contractors and internal stakeholders.\nContribute to bids, proposals and work-winning activities to support future project opportunities.\nEnsure compliance with safety, quality and environmental requirements throughout project execution.\n\nWhat You Bring\nBachelor of Engineering (Mechanical, Chemical or related discipline).\nApproximately 3-7 years' experience in project engineering within mining, resources, heavy industry or construction environments.\nDemonstrated experience managing project schedules, costs and subcontractors.\nExposure to SMP projects and construction delivery activities.\nStrong communication, stakeholder management and problem-solving skills.\nAbility to work autonomously and manage multiple priorities.\nA proactive and solutions-focused approach with a strong commitment to project delivery.\n\nDesirable Experience\nExperience working within EPC, EPCM or construction contractor environments.\nSite-based construction, commissioning or shutdown experience.\nExperience delivering projects within mining, mineral processing or industrial facilities.\nFamiliarity with brownfield and greenfield project environments.\nWillingness to travel to project sites as required.\n\nWhat We Can Offer You\nThe opportunity to work on diverse and technically challenging SMP projects across the resources sector.\nExposure to both project delivery and work-winning activities.\nFlexible work arrangements and project variety.\nOngoing professional development and career progression opportunities.\nA collaborative and supportive team environment.\nPlease note you must hold the right to work in Australia.",
-   "sum": {
-    "about": "Sedgman (CIMIC Group) designs and builds mineral processing plants under EPC/EPCM; this Project Engineer role delivers structural, mechanical and piping (SMP) projects.",
-    "req": [
-     "Bachelor of Engineering – Mechanical, Chemical or related",
-     "3–7 years project engineering in mining, heavy industry or construction",
-     "Managing schedules, costs and subcontractors",
-     "Exposure to SMP construction delivery",
-     "EPC/EPCM contractor experience desirable",
-     "Site construction, commissioning or shutdown experience desirable"
-    ],
-    "duties": [
-     "Coordinate SMP activities through project delivery",
-     "Track schedule, budget and progress",
-     "Manage subcontractors, suppliers and interfaces",
-     "Support procurement, tender evaluation and scope development",
-     "Prepare reports and forecasts",
-     "Support construction and commissioning on site"
-    ],
-    "ben": [
-     "Flexible work arrangements",
-     "Professional development and career progression"
-    ],
-    "kw": [
-     "project engineer",
-     "SMP",
-     "structural mechanical piping",
-     "EPC",
-     "EPCM",
-     "mineral processing",
-     "subcontractor management",
-     "cost control",
-     "scheduling",
-     "commissioning",
-     "brownfield",
-     "greenfield",
-     "procurement"
-    ],
-    "note": "Listed on Indeed under CIMIC Group; travel to project sites may be needed."
-   },
-   "fp": "project engineer|sedgman|brisbane|qld",
-   "fs": "2026-11-03"
-  },
-  {
    "co": "enscope",
    "t": "Mechanical Engineer - Onshore Pipelines",
    "loc": "Spring Hill, Brisbane QLD",
@@ -1146,23 +975,6 @@
    },
    "fp": "mechanical engineer onshore pipelines|enscope|spring hill|qld",
    "fs": "2026-11-18"
-  },
-  {
-   "co": "icon",
-   "cn": "Icon Engineering",
-   "sf": 20,
-   "sw": "Engineering and project delivery firm",
-   "t": "Engineering, Project Delivery and Design",
-   "loc": "Perth WA",
-   "d": "2026-11-05",
-   "u": "https://www.seek.com.au/job/95465162",
-   "lvl": "Mid / lead",
-   "src": "Seek",
-   "sum": {
-    "note": "You started an application for this role via Seek on 3 Nov 2026 but haven't submitted it yet."
-   },
-   "fp": "engineering project delivery design|icon|perth|wa",
-   "fs": "2026-11-05"
   },
   {
    "co": "repurposeit",
@@ -1273,20 +1085,6 @@
    },
    "fp": "project engineer fmcg|hpe|sydney|nsw",
    "fs": "2026-11-24"
-  },
-  {
-   "co": "peters",
-   "cn": "Peters Ice Cream",
-   "sf": 17,
-   "sw": "Ice cream manufacturing plant",
-   "t": "Maintenance Engineer",
-   "loc": "Mulgrave, Melbourne VIC",
-   "d": "2026-11-03",
-   "u": "https://www.seek.com.au/job/95140424",
-   "lvl": "Mid",
-   "src": "Seek",
-   "fp": "maintenance engineer|peters|mulgrave|vic",
-   "fs": "2026-11-03"
   },
   {
    "co": "etex",
@@ -1452,7 +1250,7 @@
    "src": "Indeed",
    "fp": "reliability engineer|arnotts|huntingwood|nsw",
    "fs": "2026-11-22",
-   "ls": "2026-12-18"
+   "ls": "2026-12-21"
   },
   {
    "co": "bega",
@@ -1661,104 +1459,6 @@
    },
    "fp": "asset care planner|bega|koroit|vic",
    "fs": "2026-11-06"
-  },
-  {
-   "co": "cpb",
-   "t": "Planning Manager",
-   "loc": "Truganina, Melbourne VIC",
-   "d": "2026-11-05",
-   "u": "https://to.indeed.com/aagqbtrpwcd7",
-   "lvl": "Manager",
-   "src": "Indeed",
-   "jd": "Job Type: Permanent Full-time. Location: Aus - Melbourne. Categories: Planning / Scheduling / Project Controls.\n\nCPB Contractors in joint venture with UGL and supported by EIC, fellow CIMIC Group companies, is proud to be driving the ground-up development of a multi-megawatt data centre in Truganina in the western suburbs of Melbourne. As the trusted delivery partners for a global digital infrastructure platform, we will be frontiering mission critical facilities and infrastructure. Our expertise will seamlessly integrate complex systems across mechanical, electrical, plumbing and fire, power and telecommunications among much more.\n\nThe 80 MW data centre will consist of two adjoining 40MW buildings featuring complex internally integrated electrical, mechanical, hydraulic, fire protection, ICT and security systems.\n\nYour Opportunity\nAre you an experienced planning leader who thrives on delivering certainty across complex, large-scale construction and infrastructure projects? We are seeking a highly capable Planning Manager to lead project planning, scheduling, and project controls activities, ensuring projects are delivered safely, efficiently, and in line with critical milestones.\n\nAs a Planning Manager, you will work closely with Project Directors, Project Managers, Construction Managers, Engineers, Commercial teams, and clients to develop and manage integrated project programmes that drive successful delivery outcomes. You will play a pivotal role in schedule optimisation, performance reporting, risk identification, and strategic planning while leading and mentoring planning resources across the project.\n\nKey Responsibilities:\nLead the development, management, and optimisation of integrated project schedules and project controls.\nProvide planning leadership and strategic programme advice to project delivery teams and stakeholders.\nMonitor project performance against key milestones, identifying risks, opportunities, and recovery strategies.\nDeliver critical path analysis, schedule forecasting, and executive reporting to support informed decision-making.\nEnsure planning standards, governance processes, and project controls frameworks are effectively implemented.\nMentor and develop planning team members while driving best-practice planning methodologies across the project.\n\nOur minimum requirements for this role are:\nRelevant tertiary qualifications in Engineering, Construction Management, Project Management, or a related discipline.\nDemonstrated experience in a Planning Manager, Lead Planner, Senior Planner, or similar leadership position within major infrastructure, civil, transport, energy, resources, or construction projects.\nAdvanced proficiency in Primavera P6 and a strong understanding of project controls and programme management.\nExperience leading the development and management of complex integrated project schedules.\nStrong capability in schedule analysis, forecasting, risk assessment, and performance reporting.\nProven ability to influence project outcomes through proactive planning and stakeholder engagement.\nExcellent communication skills with the ability to engage effectively across project teams, clients, and senior leadership.\n\nWhy CPB Contractors? Building a long, stable and fulfilling career, with the global backing of CIMIC Group, Hochtief and ACS; being promoted from within and rewarded for high performance; benefits and ways of working program supporting wellbeing.\nPlease note: This role is being sourced through CPB C",
-   "sum": {
-    "about": "CPB Contractors (JV with UGL) is building an 80 MW data centre at Truganina and needs a Planning Manager to lead scheduling and project controls.",
-    "type": "Permanent, full-time",
-    "req": [
-     "Engineering, construction or project management qualification",
-     "Planning Manager, Lead or Senior Planner experience on major projects",
-     "Advanced Primavera P6",
-     "Integrated schedule development and management",
-     "Critical path, forecasting and risk analysis",
-     "Strong stakeholder communication"
-    ],
-    "duties": [
-     "Lead integrated project schedules and controls",
-     "Advise delivery teams on programme strategy",
-     "Track milestones and develop recovery plans",
-     "Critical path analysis and executive reporting",
-     "Apply planning standards and governance",
-     "Mentor the planning team"
-    ],
-    "ben": [
-     "CIMIC/Hochtief/ACS backing and internal promotion",
-     "Wellbeing and ways-of-working program"
-    ],
-    "kw": [
-     "planning manager",
-     "Primavera P6",
-     "project controls",
-     "integrated schedule",
-     "critical path analysis",
-     "forecasting",
-     "risk assessment",
-     "data centre",
-     "programme management",
-     "performance reporting"
-    ],
-    "note": "Direct applications only – no recruitment agencies."
-   },
-   "fp": "planning manager|cpb|truganina|vic",
-   "fs": "2026-11-05"
-  },
-  {
-   "co": "ghd",
-   "t": "Senior Mechanical Engineer - Mining",
-   "loc": "Brisbane QLD",
-   "d": "2026-11-05",
-   "u": "https://to.indeed.com/aahcnxkflxfx",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "jd": "Senior Mechanical Engineer – Mining\n\nWhere technical expertise meets real-world impact.\n\nWe're looking for an experienced Senior Mechanical Engineer to join our Resources team in Queensland and help deliver practical, high-quality engineering solutions for clients across the resources and mining sector. Location is open to any GHD office in Queensland.\n\nThis is an opportunity to take a leading technical role across a diverse range of mining projects, from feasibility and concept development through to detailed design and delivery. You'll work across mine site infrastructure, pumping and piping systems, plant design, services and mechanical equipment, while collaborating with multidisciplinary teams and clients.\n\nIn this role, you will:\nLead and deliver mechanical engineering design across mining and mine infrastructure projects.\nProvide technical leadership across pumping systems, plant, services and mechanical equipment.\nManage engineering activities from planning and design through to project delivery.\nContribute to feasibility studies, options assessments and technical risk analysis.\nDevelop practical, technically sound solutions that respond to client and project requirements.\nWork closely with clients, project managers and multidisciplinary engineering teams.\nMentor and support the technical development of engineers within the team.\nContribute to proposals, tenders, project pricing and winning work.\nBuild trusted client relationships through strong technical advice and consistent delivery.\nApply sound commercial judgement alongside technical expertise.\n\nWhat you will bring to the team:\nA degree in Mechanical Engineering or a related engineering discipline.\nApproximately 5–10+ years' relevant engineering experience, with experience in mining, resources or heavy industrial environments.\nStrong technical knowledge across areas such as pumping and piping systems, mine infrastructure, plant design or mechanical equipment.\nExperience delivering engineering projects through multiple stages of the project lifecycle.\nThe ability to independently lead technical work and coordinate engineering deliverables.\nStrong problem-solving, communication and stakeholder management skills.\nAn interest in mentoring others and contributing to team capability.\nExperience contributing to bids, proposals, estimates or client development activities.\nProfessional accreditation, or progress towards relevant professional accreditation, would be highly regarded.\n\nGHD embraces a range of flexible work practices to create a work environment focused on well-being, flexibility and productivity where our people can thrive.\nWe respectfully ask that no agency resumes be presented at this stage.",
-   "sum": {
-    "about": "GHD's Queensland Resources team wants a senior mechanical lead for mining and mine-infrastructure projects, from feasibility through detailed design and delivery.",
-    "req": [
-     "Mechanical engineering degree or related discipline",
-     "About 5–10+ years in mining, resources or heavy industry",
-     "Pumping and piping systems, plant design or mechanical equipment knowledge",
-     "Delivered projects across several lifecycle stages",
-     "Bid, proposal or estimating experience",
-     "Professional accreditation (or progress toward it) highly regarded"
-    ],
-    "duties": [
-     "Lead mechanical design on mining infrastructure projects",
-     "Technical lead for pumps, plant, services and equipment",
-     "Manage engineering from planning to delivery",
-     "Feasibility studies, options and technical risk assessments",
-     "Mentor engineers in the team",
-     "Support tenders, pricing and client relationships"
-    ],
-    "ben": [
-     "Flexible and hybrid work practices"
-    ],
-    "kw": [
-     "mechanical engineering",
-     "mining",
-     "pumping systems",
-     "piping systems",
-     "plant design",
-     "mechanical equipment",
-     "feasibility studies",
-     "detailed design",
-     "technical risk",
-     "tenders",
-     "multidisciplinary",
-     "CPEng"
-    ],
-    "note": "Can be based at any GHD office in Queensland; no agency CVs."
-   },
-   "fp": "senior mechanical engineer mining|ghd|brisbane|qld",
-   "fs": "2026-11-05"
   },
   {
    "co": "sharpcarter",
@@ -2169,88 +1869,6 @@
    "fs": "2026-11-06"
   },
   {
-   "co": "ccind",
-   "cn": "C C Industries",
-   "sf": 12,
-   "sw": "Illawarra engineering firm",
-   "t": "MECHANICAL DESIGN ENGINEER",
-   "loc": "Unanderra, Wollongong NSW",
-   "d": "2026-11-05",
-   "u": "https://www.seek.com.au/job/95544289",
-   "lvl": "Mid",
-   "src": "Seek",
-   "sum": {
-    "sal": "$50 – $60 per hour"
-   },
-   "fp": "mechanical design engineer|ccind|unanderra|nsw",
-   "fs": "2026-11-05"
-  },
-  {
-   "co": "nsr",
-   "cn": "Northern Star Resources",
-   "sf": 12,
-   "sw": "Gold mining fixed plant",
-   "t": "Senior Maintenance Planner",
-   "loc": "Jundee, Goldfields WA",
-   "d": "2026-11-04",
-   "u": "https://to.indeed.com/aaknpkc9tw9t",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "jd": "Lifestyle & Family friendly 8/6 Roster. Secure Permanent position direct with company. Quarterly bonus, health insurance, salary sacrifice & more!\n\nNorthern Star has a new opportunity for an experienced Senior Maintenance Planner to join us at our Jundee operations. This position is offered on an 8 days on, 6 days off permanent roster, with FIFO ex Perth. The Senior Maintenance Planner reports to the Maintenance Superintendent, and the primary role is to oversee & develop, implement and maintain maintenance strategies in Pronto for Maintenance teams.\n\nWhat you can look forward to:\nMonitoring, updating and executing the shutdown planning function (Forecast and Planning of maintenance work orders using Pronto XI)\nMonitoring and executing set shutdown weekly cadence objectives efficiently.\nOverseeing, organising, reviewing and raising vendor Purchase Orders for labour and material requirements.\nCompliance to cost management and budget requirements while shutdown planning work orders.\nThe use of the Microsoft Office suite (Excel, Word, Project).\nContribute to the planning process that enables production and processing optimisation.\n\nWhere you'll add value:\nRelevant senior planning experience in a similar role\nPrevious use of Pronto or similar CMMS\nKnowledge of fixed plant equipment, maintenance principles and their application in practice.\n\nQualifications:\nElectrical/Mechanical Trade Qualification (desirable)\nFrontline management or equivalent (desirable)\nValid Australian Drivers Licence\n\nBenefits: subsidised GU Health Insurance; quarterly and annual bonus; employee share plans; parental leave; salary packaging and novated leasing; 5 weeks annual leave for site-based employees.",
-   "sum": {
-    "about": "Northern Star wants a senior maintenance planner at its Jundee gold operation to run shutdown planning for fixed plant in Pronto, FIFO from Perth.",
-    "type": "Permanent, 8/6 FIFO roster",
-    "req": [
-     "Senior maintenance planning experience",
-     "Pronto or similar CMMS",
-     "Fixed plant equipment and maintenance knowledge",
-     "Trade qualification desirable",
-     "Driver's licence"
-    ],
-    "duties": [
-     "Plan and forecast shutdown work orders in Pronto XI",
-     "Keep the weekly shutdown cadence on track",
-     "Raise vendor purchase orders for labour and materials",
-     "Manage shutdown costs against budget",
-     "Track work in Excel and MS Project"
-    ],
-    "ben": [
-     "Subsidised health insurance",
-     "Quarterly and annual bonuses",
-     "Employee share plan",
-     "5 weeks annual leave"
-    ],
-    "kw": [
-     "Senior Maintenance Planner",
-     "shutdown planning",
-     "Pronto XI",
-     "CMMS",
-     "work orders",
-     "fixed plant",
-     "purchase orders",
-     "budget",
-     "MS Project",
-     "FIFO"
-    ]
-   },
-   "fp": "senior maintenance planner|nsr|jundee|wa",
-   "fs": "2026-11-04"
-  },
-  {
-   "co": "elquip",
-   "cn": "Elquip (Rutten Australia)",
-   "sf": 12,
-   "sw": "Lifting equipment manufacturer",
-   "t": "Mechanical Engineer",
-   "loc": "Rydalmere, Sydney NSW",
-   "d": "2026-11-04",
-   "u": "https://to.indeed.com/aa6k94rjvrqw",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "fp": "mechanical engineer|elquip|rydalmere|nsw",
-   "fs": "2026-11-04"
-  },
-  {
    "co": "novasource",
    "cn": "Novasource Power Services",
    "sf": 11,
@@ -2298,7 +1916,8 @@
    "sf": 10,
    "sw": "Defence manufacturing",
    "fp": "senior mechanical engineer|defendtex|dandenong south|vic",
-   "fs": "2026-11-21"
+   "fs": "2026-11-21",
+   "ls": "2026-12-21"
   },
   {
    "co": "defendtex",
@@ -2593,6 +2212,17 @@
  ],
  "runs": [
   {
+   "at": "2026-12-21T16:26:20+11:00",
+   "added": 3,
+   "seek": 1,
+   "indeed": 2,
+   "removed": 13,
+   "news": 0,
+   "jd": 1,
+   "github": "ok",
+   "note": "Seek recs (3 emails + 1 strong-applicant email) + 6 Indeed searches; Job Alerts label still empty"
+  },
+  {
    "at": "2026-12-18T14:29:04+11:00",
    "added": 7,
    "seek": 6,
@@ -2800,17 +2430,6 @@
    "jd": 39,
    "github": "ok",
    "note": "Update now: Seek email (11 jobs, 1 new fit), 8 Indeed searches incl. Geelong, Latrobe Valley, Ballarat, Bendigo, Wollongong; LinkedIn search returned only listing pages."
-  },
-  {
-   "at": "2026-11-22T12:34:10+11:00",
-   "added": 4,
-   "seek": 2,
-   "indeed": 2,
-   "removed": 4,
-   "news": 0,
-   "jd": 39,
-   "github": "ok",
-   "note": "Update now: 1 Seek email (12 jobs; HVAC/design/graduate skipped), 5 Indeed searches."
   }
  ],
  "sites": [
