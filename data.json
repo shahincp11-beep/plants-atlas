@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:47:54+11:00",
+ "updated": "2026-12-25T17:51:00+11:00",
  "jobs": [
   {
    "co": "ultraspin",
@@ -38,7 +38,7 @@
    },
    "fp": "production engineer custom engineered systems|ultraspin|boronia|vic",
    "fs": "2026-12-23",
-   "ls": "2026-12-23"
+   "ls": "2026-12-25"
   },
   {
    "co": "drac",
@@ -74,7 +74,7 @@
    },
    "fp": "production engineer manufacturing continuous improvement|drac|pakenham|vic",
    "fs": "2026-12-23",
-   "ls": "2026-12-23"
+   "ls": "2026-12-25"
   },
   {
    "co": "ansir",
@@ -129,7 +129,7 @@
    },
    "fp": "senior project engineer mechanical|bmd|melbourne|vic",
    "fs": "2026-12-21",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "servicestream",
@@ -144,7 +144,7 @@
    "src": "Seek",
    "fp": "asset engineer|servicestream|clayton|vic",
    "fs": "2026-12-21",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "snowyhydro",
@@ -159,7 +159,7 @@
    "src": "Seek",
    "fp": "plant engineer mechanical|snowyhydro|kurri kurri|nsw",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "dematic",
@@ -174,7 +174,7 @@
    "src": "Seek",
    "fp": "reliability maintenance planning engineer|dematic|tarneit|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "graincorp",
@@ -189,7 +189,7 @@
    "src": "Indeed",
    "fp": "maintenance planner|graincorp|portland|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "swagelok",
@@ -204,7 +204,7 @@
    "src": "Seek",
    "fp": "production engineer|swagelok|campbellfield|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "truflow",
@@ -219,7 +219,7 @@
    "src": "Seek",
    "fp": "mechanical design engineer|truflow|keysborough|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "chrisbody",
@@ -237,7 +237,7 @@
    },
    "fp": "mechanical engineer|chrisbody|sunshine north|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "matthewsaus",
@@ -252,7 +252,7 @@
    "src": "Seek",
    "fp": "mechanical design engineer|matthewsaus|scoresby|vic",
    "fs": "2026-12-18",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "cpr",
@@ -298,7 +298,7 @@
    "cat": "rec",
    "fp": "mechanical engineer process engineer|jobscout|mordialloc|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "swagelok",
@@ -346,7 +346,8 @@
    },
    "fp": "process engineer data centre commissioning|spmg|melbourne|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-16"
+   "ls": "2026-12-16",
+   "x": "2026-12-25"
   },
   {
    "co": "awma",
@@ -361,7 +362,7 @@
    "src": "Seek",
    "fp": "production engineer relocation regional|awma|melbourne|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-18"
+   "ls": "2026-12-25"
   },
   {
    "co": "caps",
@@ -376,7 +377,7 @@
    "src": "Seek",
    "fp": "commissioning engineer power generation|caps|melbourne|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "tate",
@@ -391,7 +392,7 @@
    "src": "Seek",
    "fp": "mechanical project engineer|tate|truganina|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "persol",
@@ -414,7 +415,7 @@
    "cat": "rec",
    "fp": "mechanical engineer|persol|dandenong south|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-16"
+   "ls": "2026-12-25"
   },
   {
    "co": "synertec",
@@ -429,7 +430,7 @@
    "src": "Seek",
    "fp": "project engineer|synertec|camberwell|vic",
    "fs": "2026-12-16",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "ausenco",
@@ -489,7 +490,7 @@
    "src": "Indeed",
    "fp": "mechanical engineer heavy industrial engineering plant construction|nwec|villawood|nsw",
    "fs": "2026-12-12",
-   "ls": "2026-12-18"
+   "ls": "2026-12-25"
   },
   {
    "co": "safetech",
@@ -504,7 +505,7 @@
    "src": "Seek",
    "fp": "project engineer|safetech|wetherill park|nsw",
    "fs": "2026-12-12",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "movingfwd",
@@ -522,7 +523,7 @@
    },
    "fp": "project engineer|movingfwd|smithfield|nsw",
    "fs": "2026-12-12",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "primapmi",
@@ -537,7 +538,7 @@
    "src": "Seek",
    "fp": "repair maintenance engineer|primapmi|noble park north|vic",
    "fs": "2026-12-12",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "cclsecure",
@@ -552,7 +553,7 @@
    "src": "Seek",
    "fp": "process engineer|cclsecure|craigieburn|vic",
    "fs": "2026-12-12",
-   "ls": "2026-12-18"
+   "ls": "2026-12-25"
   },
   {
    "co": "envirostream",
@@ -570,7 +571,7 @@
    },
    "fp": "senior project engineer|envirostream|derrimut|vic",
    "fs": "2026-12-12",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "bkb",
@@ -585,7 +586,7 @@
    "src": "Seek",
    "fp": "mechanical engineer|bkb|pakenham|vic",
    "fs": "2026-12-12",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "airliquide",
@@ -605,7 +606,8 @@
     ]
    },
    "fp": "maintenance engineer|airliquide|melbourne|vic",
-   "fs": "2026-12-03"
+   "fs": "2026-12-03",
+   "ls": "2026-12-25"
   },
   {
    "co": "nesfircroft",
@@ -624,7 +626,7 @@
    },
    "fp": "mechanical engineer|nesfircroft|melbourne|vic",
    "fs": "2026-12-04",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "brunel",
@@ -650,7 +652,8 @@
     "note": "Contract until October 2027"
    },
    "fp": "mechanical engineer eabu integration|brunel|docklands|vic",
-   "fs": "2026-12-04"
+   "fs": "2026-12-04",
+   "ls": "2026-12-25"
   },
   {
    "co": "airswift",
@@ -669,7 +672,7 @@
    },
    "fp": "process engineer|airswift|docklands|vic",
    "fs": "2026-12-04",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "energypowersystems",
@@ -691,7 +694,8 @@
     ]
    },
    "fp": "mechanical engineer|energypowersystems|mulgrave|vic",
-   "fs": "2026-12-05"
+   "fs": "2026-12-05",
+   "ls": "2026-12-25"
   },
   {
    "co": "cmpconsulting",
@@ -707,7 +711,7 @@
    "cat": "power",
    "fp": "senior mechanical engineer|cmpconsulting|mulgrave|vic",
    "fs": "2026-12-05",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "interflow",
@@ -728,7 +732,7 @@
    },
    "fp": "project engineer|interflow|scoresby|vic",
    "fs": "2026-12-04",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "plannedresources",
@@ -744,7 +748,7 @@
    "cat": "rec",
    "fp": "asset engineer|plannedresources|melbourne|vic",
    "fs": "2026-12-05",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "elastomers",
@@ -760,7 +764,7 @@
    "cat": "mfg",
    "fp": "project engineer|elastomers|campbellfield|vic",
    "fs": "2026-12-05",
-   "ls": "2026-12-18"
+   "ls": "2026-12-25"
   },
   {
    "co": "akzonobel",
@@ -775,7 +779,8 @@
    "src": "Seek",
    "cat": "chem",
    "fp": "maintenance engineer|akzonobel|sunshine north|vic",
-   "fs": "2026-12-02"
+   "fs": "2026-12-02",
+   "ls": "2026-12-25"
   },
   {
    "co": "forwardtalent",
@@ -800,7 +805,7 @@
    },
    "fp": "senior engineer|forwardtalent|clayton|vic",
    "fs": "2026-12-02",
-   "ls": "2026-12-12"
+   "ls": "2026-12-25"
   },
   {
    "co": "csr",
@@ -830,7 +835,8 @@
    "src": "Seek",
    "fp": "project engineer|grg|sydney|nsw",
    "fs": "2026-12-01",
-   "ls": "2026-12-12"
+   "ls": "2026-12-12",
+   "x": "2026-12-25"
   },
   {
    "co": "midfield",
@@ -846,20 +852,6 @@
    "cat": "food",
    "fp": "process engineer|midfield|warrnambool|vic",
    "fs": "2026-11-29"
-  },
-  {
-   "co": "ldc",
-   "t": "Maintenance Planner",
-   "loc": "Moree NSW",
-   "d": "2026-11-09",
-   "u": "https://to.indeed.com/aa4t7vnjqs2l",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Louis Dreyfus Company",
-   "sf": 25,
-   "sw": "Oilseed crushing plant",
-   "fp": "maintenance planner|ldc|moree|nsw",
-   "fs": "2026-11-09"
   },
   {
    "co": "ppg",
@@ -957,28 +949,6 @@
    "fs": "2026-11-10"
   },
   {
-   "co": "cargill",
-   "t": "Process Engineer",
-   "loc": "Newcastle NSW",
-   "d": "2026-11-09",
-   "u": "https://to.indeed.com/aakwj8f9p7m4",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "fp": "process engineer|cargill|newcastle|nsw",
-   "fs": "2026-11-09"
-  },
-  {
-   "co": "csl",
-   "t": "Senior Plant Engineer",
-   "loc": "Melbourne VIC",
-   "d": "2026-11-08",
-   "u": "https://to.indeed.com/aax8ff9qy9td",
-   "lvl": "Senior",
-   "src": "Indeed",
-   "fp": "senior plant engineer|csl|melbourne|vic",
-   "fs": "2026-11-08"
-  },
-  {
    "co": "agl",
    "cn": "AGL",
    "sf": 12,
@@ -998,7 +968,8 @@
     ]
    },
    "fp": "senior mechanical engineer renewables|agl|docklands|vic",
-   "fs": "2026-11-26"
+   "fs": "2026-11-26",
+   "ls": "2026-12-25"
   },
   {
    "co": "gpa",
@@ -1035,7 +1006,8 @@
     "note": "Posting date not shown; date is when Seek emailed it."
    },
    "fp": "mechanical engineer onshore pipelines|enscope|spring hill|qld",
-   "fs": "2026-11-18"
+   "fs": "2026-11-18",
+   "ls": "2026-12-25"
   },
   {
    "co": "repurposeit",
@@ -1056,7 +1028,8 @@
     ]
    },
    "fp": "project engineer|repurposeit|epping|vic",
-   "fs": "2026-11-27"
+   "fs": "2026-11-27",
+   "ls": "2026-12-25"
   },
   {
    "co": "iff",
@@ -1100,7 +1073,8 @@
     ]
    },
    "fp": "utilities performance improvement engineer|chobani|dandenong south|vic",
-   "fs": "2026-11-26"
+   "fs": "2026-11-26",
+   "x": "2026-12-25"
   },
   {
    "co": "nxblue",
@@ -1124,7 +1098,8 @@
     "note": "You applied on 25 Nov via Seek"
    },
    "fp": "production projects engineer|nxblue|wetherill park|nsw",
-   "fs": "2026-11-24"
+   "fs": "2026-11-24",
+   "ls": "2026-12-25"
   },
   {
    "co": "hpe",
@@ -1146,7 +1121,8 @@
     ]
    },
    "fp": "project engineer fmcg|hpe|sydney|nsw",
-   "fs": "2026-11-24"
+   "fs": "2026-11-24",
+   "ls": "2026-12-25"
   },
   {
    "co": "etex",
@@ -1171,7 +1147,8 @@
     ]
    },
    "fp": "reliability engineer|etex|matraville|nsw",
-   "fs": "2026-11-25"
+   "fs": "2026-11-25",
+   "x": "2026-12-25"
   },
   {
    "co": "c2o",
@@ -1186,7 +1163,8 @@
    "src": "Seek",
    "cat": "chem",
    "fp": "chemical process engineer|c2o|bondi junction|nsw",
-   "fs": "2026-11-24"
+   "fs": "2026-11-24",
+   "ls": "2026-12-25"
   },
   {
    "co": "stanbroke",
@@ -1203,34 +1181,6 @@
    "fs": "2026-11-13"
   },
   {
-   "co": "nupure",
-   "t": "Maintenance Planner",
-   "loc": "Horsley Park, Sydney NSW",
-   "d": "2026-11-09",
-   "u": "https://to.indeed.com/aap6byfdvsld",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Nu-Pure",
-   "sf": 16,
-   "sw": "Beverage bottling plant",
-   "fp": "maintenance planner|nupure|horsley park|nsw",
-   "fs": "2026-11-09"
-  },
-  {
-   "co": "biotecheng",
-   "t": "Process Engineer",
-   "loc": "Port Melbourne VIC",
-   "d": "2026-11-09",
-   "u": "https://to.indeed.com/aavcnbqx7wm4",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Biotech Engineering",
-   "sf": 16,
-   "sw": "Process equipment engineering",
-   "fp": "process engineer|biotecheng|port melbourne|vic",
-   "fs": "2026-11-09"
-  },
-  {
    "co": "tomra",
    "cn": "TOMRA Food",
    "sf": 15,
@@ -1242,7 +1192,8 @@
    "lvl": "Mid",
    "src": "Seek",
    "fp": "project solutions engineer|tomra|tullamarine|vic",
-   "fs": "2026-11-29"
+   "fs": "2026-11-29",
+   "ls": "2026-12-25"
   },
   {
    "co": "orchardhro",
@@ -1264,7 +1215,8 @@
     ]
    },
    "fp": "production engineer|orchardhro|ringwood|vic",
-   "fs": "2026-11-26"
+   "fs": "2026-11-26",
+   "x": "2026-12-25"
   },
   {
    "co": "titanrec",
@@ -1312,7 +1264,7 @@
    "src": "Indeed",
    "fp": "reliability engineer|arnotts|huntingwood|nsw",
    "fs": "2026-11-22",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "bega",
@@ -1360,7 +1312,8 @@
     "note": "Posting date not shown; date is when Seek emailed it."
    },
    "fp": "project engineer mechanical|interquip|west perth|wa",
-   "fs": "2026-11-18"
+   "fs": "2026-11-18",
+   "ls": "2026-12-25"
   },
   {
    "co": "gough",
@@ -1382,7 +1335,8 @@
     "note": "Recruiter ad via Gough Recruitment; client not named."
    },
    "fp": "senior project engineer|gough|port kembla|nsw",
-   "fs": "2026-11-17"
+   "fs": "2026-11-17",
+   "ls": "2026-12-25"
   },
   {
    "co": "ansto",
@@ -1427,21 +1381,8 @@
     "sal": "$180,000 – $250,000 per year"
    },
    "fp": "project engineer pm brownfield projects pt hedland resi or perth fifo|pilbarapps|port hedland|wa",
-   "fs": "2026-11-10"
-  },
-  {
-   "co": "ansto",
-   "t": "System Engineer (Mechanical/Process)",
-   "loc": "Lucas Heights NSW",
-   "d": "2026-11-08",
-   "u": "https://to.indeed.com/aam22prjgrbf",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "ANSTO",
-   "sf": null,
-   "sw": null,
-   "fp": "system engineer mechanical process|ansto|lucas heights|nsw",
-   "fs": "2026-11-08"
+   "fs": "2026-11-10",
+   "ls": "2026-12-25"
   },
   {
    "co": "sharpcarter",
@@ -1463,7 +1404,8 @@
     "note": "Newly created role at a household-name manufacturer with a modern site."
    },
    "fp": "process engineer|sharpcarter|melbourne|vic",
-   "fs": "2026-11-22"
+   "fs": "2026-11-22",
+   "ls": "2026-12-25"
   },
   {
    "co": "khg",
@@ -1480,7 +1422,8 @@
     "note": "Posting date not shown; date is when Seek emailed it."
    },
    "fp": "mechanical engineer|khg|perth|wa",
-   "fs": "2026-11-18"
+   "fs": "2026-11-18",
+   "ls": "2026-12-25"
   },
   {
    "co": "talentpropeller",
@@ -1511,7 +1454,8 @@
     "sal": "Hourly rate + super (temp to perm)"
    },
    "fp": "reliability engineer|mss|melbourne fifo dido|vic",
-   "fs": "2026-11-13"
+   "fs": "2026-11-13",
+   "ls": "2026-12-25"
   },
   {
    "co": "atwell",
@@ -1556,7 +1500,8 @@
     "note": "You applied on 18 Nov 2026 via Seek. Location taken from Seek's similar-jobs search (Perth)."
    },
    "fp": "mechanical project engineer|jadestone|perth|wa",
-   "fs": "2026-11-18"
+   "fs": "2026-11-18",
+   "ls": "2026-12-25"
   },
   {
    "co": "awer",
@@ -1570,7 +1515,8 @@
    "lvl": "Manager",
    "src": "Seek",
    "fp": "engineering manager|awer|broadmeadows|vic",
-   "fs": "2026-11-29"
+   "fs": "2026-11-29",
+   "ls": "2026-12-25"
   },
   {
    "co": "fink",
@@ -1584,7 +1530,8 @@
    "lvl": "Lead",
    "src": "Seek",
    "fp": "lead mechanical engineer|fink|laverton north|vic",
-   "fs": "2026-11-28"
+   "fs": "2026-11-28",
+   "ls": "2026-12-25"
   },
   {
    "co": "programmed",
@@ -1606,7 +1553,8 @@
     ]
    },
    "fp": "maintenance engineer fmcg|programmed|mulgrave|vic",
-   "fs": "2026-11-26"
+   "fs": "2026-11-26",
+   "x": "2026-12-25"
   },
   {
    "co": "grg",
@@ -1623,7 +1571,8 @@
     "note": "You applied on 25 Nov via Seek. Location taken from the email's similar-jobs search link."
    },
    "fp": "project engineer|grg|melbourne|vic",
-   "fs": "2026-11-25"
+   "fs": "2026-11-25",
+   "x": "2026-12-25"
   },
   {
    "co": "woolworths",
@@ -1662,7 +1611,8 @@
    "sw": "Recruiter, process plant role",
    "cat": "rec",
    "fp": "mechanical engineer|austcorp|auburn|nsw",
-   "fs": "2026-11-24"
+   "fs": "2026-11-24",
+   "ls": "2026-12-25"
   },
   {
    "co": "gm3",
@@ -1686,7 +1636,8 @@
     ]
    },
    "fp": "project engineer vam project|gm3|wollongong|nsw",
-   "fs": "2026-11-23"
+   "fs": "2026-11-23",
+   "ls": "2026-12-25"
   },
   {
    "co": "entech",
@@ -1704,7 +1655,8 @@
     "note": "Seek marks you as a strong applicant and a profile salary match. Melbourne or other major hubs considered; APAC exposure."
    },
    "fp": "senior mechanical engineer|entech|melbourne|vic",
-   "fs": "2026-11-21"
+   "fs": "2026-11-21",
+   "ls": "2026-12-25"
   },
   {
    "co": "austcorp",
@@ -1721,7 +1673,8 @@
     "note": "You applied on 18 Nov 2026 via Seek. Location taken from Seek's similar-jobs search (Orange NSW)."
    },
    "fp": "senior process engineer|austcorp|orange|nsw",
-   "fs": "2026-11-18"
+   "fs": "2026-11-18",
+   "ls": "2026-12-25"
   },
   {
    "co": "coretalent",
@@ -1739,7 +1692,8 @@
     "note": "Posting date not shown; date is when Seek emailed it."
    },
    "fp": "mechanical project engineer|coretalent|perth|wa",
-   "fs": "2026-11-18"
+   "fs": "2026-11-18",
+   "ls": "2026-12-25"
   },
   {
    "co": "minres",
@@ -1784,7 +1738,8 @@
     "sal": "$80,000 – $85,000 per year"
    },
    "fp": "mechanical engineer|vacupack|moorabbin|vic",
-   "fs": "2026-11-13"
+   "fs": "2026-11-13",
+   "ls": "2026-12-25"
   },
   {
    "co": "astrum",
@@ -1798,7 +1753,8 @@
    "sf": 12,
    "sw": "Major hydro project mechanical",
    "fp": "mechanical preservation engineer fifo|astrum|cooma|nsw",
-   "fs": "2026-11-10"
+   "fs": "2026-11-10",
+   "ls": "2026-12-25"
   },
   {
    "co": "novasource",
@@ -1812,7 +1768,8 @@
    "lvl": "Mid",
    "src": "Seek",
    "fp": "asset engineer|novasource|melbourne|vic",
-   "fs": "2026-11-28"
+   "fs": "2026-11-28",
+   "ls": "2026-12-25"
   },
   {
    "co": "privadv",
@@ -1834,7 +1791,8 @@
     ]
    },
    "fp": "mechanical engineer|privadv|port melbourne|vic",
-   "fs": "2026-11-26"
+   "fs": "2026-11-26",
+   "ls": "2026-12-25"
   },
   {
    "co": "defendtex",
@@ -1849,7 +1807,7 @@
    "sw": "Defence manufacturing",
    "fp": "senior mechanical engineer|defendtex|dandenong south|vic",
    "fs": "2026-11-21",
-   "ls": "2026-12-21"
+   "ls": "2026-12-25"
   },
   {
    "co": "defendtex",
@@ -1863,21 +1821,8 @@
    "sf": 10,
    "sw": "Defence manufacturing",
    "fp": "mechanical engineers|defendtex|dandenong south|vic",
-   "fs": "2026-11-15"
-  },
-  {
-   "co": "ausdrill",
-   "t": "Maintenance Planner",
-   "loc": "Kewdale, Perth WA",
-   "d": "2026-11-08",
-   "u": "https://to.indeed.com/aazcvchxplhw",
-   "lvl": "Mid",
-   "src": "Indeed",
-   "cn": "Ausdrill",
-   "sf": 10,
-   "sw": "Mining services maintenance",
-   "fp": "maintenance planner|ausdrill|kewdale|wa",
-   "fs": "2026-11-08"
+   "fs": "2026-11-15",
+   "ls": "2026-12-25"
   }
  ],
  "news": [
@@ -2144,6 +2089,17 @@
  ],
  "runs": [
   {
+   "at": "2026-12-25T17:51:00+11:00",
+   "added": 0,
+   "seek": 0,
+   "indeed": 0,
+   "removed": 7,
+   "news": 0,
+   "jd": 0,
+   "github": "ok",
+   "note": "Seek alert emails + 6 Indeed searches; browser-found Seek jobs are in the artifact only"
+  },
+  {
    "at": "2026-12-23T20:47:54+11:00",
    "added": 2,
    "seek": 2,
@@ -2351,17 +2307,6 @@
    "jd": 38,
    "github": "ok",
    "note": "Update now: Gmail tracking (new applications logged), 6 Indeed searches."
-  },
-  {
-   "at": "2026-11-22T19:16:15+11:00",
-   "added": 0,
-   "seek": 0,
-   "indeed": 0,
-   "removed": 0,
-   "news": 0,
-   "jd": 39,
-   "github": "ok",
-   "note": "Update now: Gmail scan (no new application emails), 4 Indeed searches (only jobs already listed), 1 LinkedIn search (listing pages only)."
   }
  ],
  "sites": [
@@ -3850,147 +3795,155 @@
     "e": "BJ9OprjyM2BFKBAw76oFuBlMrFEAaEMHw7FixvG6KAHHV9uoA/WBhDi1YkpOlxgGwybN1aAmrPi1kyl0C5snZ7I=",
     "iv": "IH3Xnxo8xF2RDbTz",
     "ct": "JbUvD1Fj3Hdb702mZqcSasVzulJc5SSrrjZ24ZtUp91PWN8brlXVmtUV5V0C5gq+z6V6BAdxQr39rep++iSPRSf9zhuI6CERNr+y9517E4v6nOVZ3gZN1UYAmlN6Rw2AeiVtbGmY61M68JTmx3GbV00+HUsniGgKHULt7xckU6RPpgxhqx8EF/rhdRmTLZxOdwhHt3rx+Lg21/Lqmop3hKE+oxmuNxQkEVU1yMcQJ3erXH/oYtpvaUwfdlZ42bCmo65eP0UxKPD/pd4VMEeH4Q9FisqfZ6UR8LogCBj6UHe2s7aVVfek8J//z1icnWhfFOWr20bzkhT4g3eAXfOpulgliElDcJLtPjsSqdzpcylfuiOpJiFLQKuhQp9TOdRSRypCVRE5c4dfetRITcuPzthwYqFoSNz1KknJiVjpMFzDb2HP9aiSwR3vCAytken+LTxN9TqP7xcHwkvGdh10nICvwB+n/uuk2GVze3gKJlMg3/FilDHABiIyUGRPO/d2/I7XD+K+NPLe45AOt943XOu/LpB+mBMJWpX5+V1coxiguEJZOn6mqbyGxaNBdcxRbXbu4/ctpqsrTBUGp+Fe8CNQi/bqejSPkV8n5b4UgIceti5GQsPzt04fvmDO4ZGiqmhXpaj6Mt/bobiJx74FWOMgbv4typBzXq/I6GjKdLNCWBXSwuEm8r3SXpl4KQxpBUO/pcXzrgwEI1oo9GOjFRV1HCsYovjVH6kDOfTLtBOm7nkDBtvy65IH8QDpxzQ21J9wL0FIgncCK5w8BNZdrAGa67YVpS1z1rb+SmHI6xal6Ki/25O/L5Aqq43aYBudBGXWhPDfdtUhw+MddlfXWGNmrXqLdAgWksxRtutu3+T9GP/9A8TDuB5xiqRzNbyCMRYj9WPTwu/Hq3H97SBaqgKnn1w2GYYobWx1rxtOZRBP7plghlAoISIHZ0mMK0P8bQeXBykLRXjH62noVbTsopypGrHBZjnXeHBnYbf+gGJCONbUFWXh633zdZvBwnNGMpO5Pi5d3ntSw8+Jf57n4nxo+aHTA6fDzWJU3NMezd9WNedW+uH/TVgjgb2nvzpsZxkrWrZq0B20A53nzxLAsBzCy5Ezoh/nuZVaIW5Nj8KLTpSkenxLr59xoHFfEUxC3m5nfnesIQWtesVGdFAi5qsFvOYooiGPexwrlw/bHOaY4nPHm1J+Sa8h2vuvx5UaaBd/4S9nS3c83AJx1qmf+J72MFnsftYskblRMEkAatNY39fpgdrHAeDEWOUx6RiwxR/l+jvnAA57Ys6YVxGbbubG1M6qDGHG3W+PNN8qX7/d3UYwCuBYviTY0j6IiXuJfDoJ1WO55ILPcmvspA/zPVYIFZITInDYLvFadF9u4E4gSAZULduzM8U+zRg4832lZ1AYo+vbsNhudpWEFTC9KBgyI3kQ/PR1+TY3ZNn4aesFI2MUy7fBSj4K7BxBUGiz3fEa+FxYBp/2ATYrsjqLhqkUZKZdcOBhCzktmwO7ZxIiZL2JZQgm9FLfk4A+gduoU6F7+747elnUk43AQMSO7sCr5WEuHaZEbcj7AmWaJZGizYEK6F4ppmPqZ2kUyy/4O98te1IMMHOmbShyGJMJnxhJ4eXV7pnD6pE7VZFUnX/oQvB2Fzxm0b5I/AOt2Q58PuFPq1SCSyr1STDSyjDA2xWVIoO/rUkljeAPMoJAHqsKFc7tR5wSomV/zO/3zyvPQIb5SZByanrke3qpR+FUw0rMHTR9cnazsX93PH30gdnWpGiQqZ3Vw4x5UhRerxFpOBo4evhKjXTUA3KhLqGAzRV8MVzBo62d9en2nw03toVTV5q/Ezrle89k76ylW+OeN2SebcBetAL655to1OCUk1UhGw=="
+   },
+   {
+    "e": "BLUu8+2/cJRrPH2B9Zi5B0gIQAf2Uml4YAIWyyUZ0BqcuY1ZLudgG0dlw+UYhqiI+f3PugqFF3SNl7cC57YDMGQ=",
+    "iv": "9hHKQwtFf+ehmgZv",
+    "ct": "tK3zj24Q7ZCfiFRZv+wP07Yz+MxFavSqO1BBVQithoHTutFKBp0QakCiJ1GjN3MfFIcQmjYA7OEAfnZZNGfO+14zJ+3Lpw/5grJCT+NlrZwPG29qI4LN1NWxyzdZqrSfDIa139h6gyDfMEN/ajTQLQ2NKxVfmU+xEMzrnJadA5iNKj6KvRGoApEgbzbshVVaaKQ1ZXiq3K5qQ4B6UPBFxTHM5luxTShoeu3QSb6mA7NFf17btty0SSqyCvJesafNfaYtG7UXW5I70Y4VJMmeqhzx9v4FSEc3JFlK/yDaCm/OACyOfuTmRajyQztVHQMzUrySj2T7+n9KJcJREOKVCZhSBrXQ48+zBfaYQeiiCwrYSkPKbAkdhQ53Rp2CT0Bb6xYBTVmTHXFkJurmqaTuN5P0ByUMzfpzo+1wDw8AVzQ/xw8g2fKUJTCfzUiA5EuE3r1Fgn2mfUvG7cIAYVYLYnBwfpJCvSe0FNEnXbqO20fYKBxbPFw5pRNU6GSw3yAAqLlG6g9seucvZPZ3yleeWPA0pxrqMasrCyBQ3dDVEl1UwWe3lnFKebESGOfezxme8xCl4mmOyXAmeOV6XRcnu38ck9/wrzfLD9FyJXyQbsiNfB9BPPAza2dNc/nRwSNNeyemrRCPM8suJ5iO0/HRu1rR1psvhgultHQZcZV5XPRTbuxLmNCh8nDW75wqpwJP6uCVYv+vqeYlTFpIkFMvY6061EijH8UX0U/cV79jXK2YAm+tg9eGtVnp42u3y5Ck7cU2dfKSwHvbrurKpYXta/HDBRV6EXCrKBhDbpu8ZLsCaxJKQRGgm6YfQK9gyFgmuHEH02rEtF2lOD1kThNjfDTior5bBHSc7kMus9lPe52vCYOuw6QE5fOsBx1VuJT0AoqZtZf101XxLf65WnBKq0cgtaY6TJMV3ar14LrDLbAKmtMUI/PuY068l6HlK3rR/w54jiUfhLL+qZS6HGMifbA5B1o3XPkzLXYt4zblr0th4l0pIo+9"
    }
   ],
   "seen": [
-   "7633b9ab3e7dd3f91d36",
-   "8bf771df36546df797e6",
-   "d61a4ecfb8e78de2c5e3",
-   "776cf0256b195dde2083",
-   "a22fae197e016fb8dd0f",
-   "447e26887aed50f65625",
-   "e037527d91803934b261",
-   "4557fb0f10ac2d0e1d64",
-   "7d5866c1a38dd4819417",
-   "ec8a1883b18c318359e3",
-   "38da7d3866c75478b972",
-   "242643079ebe2793b3e9",
-   "425472b1dd802b90bc2e",
-   "51786894ff3584906836",
-   "81afc5973c5cffdb49aa",
-   "61b38883277ee40232bd",
-   "d42150835da301ac7907",
-   "8b4b6dca1eafe61100c6",
-   "211090a27a4c6095b8f8",
-   "fbcd2e7e4227da023cd0",
-   "392e17f8b46d51f862d8",
-   "d24ce4fa6b47b1829b4c",
-   "bf9938f082907dfed76e",
-   "a184d56cca060e9cd1f9",
-   "e63149344ebbf1b21125",
-   "545be243c5bd1f65df95",
-   "7f7ff2757425d08c3378",
-   "52e71758a4f6921a9622",
-   "0f6ae5835115ad6d518b",
-   "76e6a0f326a353418eba",
-   "25a1e03dc263c8af738b",
-   "46126aeabcea500626ff",
-   "4bffb59abce715a361e4",
-   "47639ec6529c95008325",
-   "7e779944fbbcbbcc0470",
-   "4c0d9bcff00535efdb26",
-   "9d58d30dd6945b81ab1e",
-   "9c845532c0d02885b96d",
-   "dfd11fca8b5f989fa962",
-   "45f2f87fd8f625c1803b",
-   "bd290747ff15a850d134",
-   "4203085fed4c231ded12",
-   "fa19e1ea647a6f586e47",
-   "c6a03045a88903bbef5c",
-   "a2fe1acf98d13f109dfb",
-   "eb48005ec7b1681a28e6",
-   "82aa907bef9f5ed870ed",
-   "bdf49bb3ec2b9d2333e3",
-   "5f149ec8c0bc03af57fd",
-   "c918bd4aafc67b4b75b3",
-   "80c89dedc04e7e2f85a8",
-   "f6c079e4ea6f348b1d5a",
-   "c6b4132259fcd9438f28",
-   "8dc6823e83bb94e4cb85",
-   "73a7ed89d2358c227a41",
-   "4f3f86d58d946c12b225",
-   "1c66a6e0de9a9b189ea7",
-   "319a088765e08277682d",
-   "334962941b4442c4816d",
-   "2692296e33ad7e99d696",
-   "f37bef1f868be188ad47",
+   "df11cf8b69ee19c7a084",
    "a3c5c9e2cec94c4b1b63",
-   "bfb39d95922ad88cc94f",
-   "a528bd8e0ba4cebaab8a",
-   "baf3620ce414ea02e393",
+   "776cf0256b195dde2083",
+   "ec8a1883b18c318359e3",
+   "9d58d30dd6945b81ab1e",
+   "eb48005ec7b1681a28e6",
+   "319a088765e08277682d",
    "ef1e0099caffbc0245b3",
-   "36ddf1439632f1dc6596",
-   "bc5f9dc67d1a5ba5010c",
-   "c895f3413ea16a0bad5c",
-   "4ba2fe183ed9f94c571f",
-   "1340b66b2236e3bf99ae",
-   "07d4774a2453cd7d1b26",
-   "053855b76fae0ab13af5",
-   "7fe9a7a6862ef0411cd4",
    "ff19754be78b534e37d8",
    "896e7cea87f18e0c223f",
-   "8fc4f6c5867c7c46faf6",
    "02c8e093dc73afc1f4e6",
-   "65046e1348a183933974",
-   "69e4bcd030cade44366f",
-   "c051af0467b26e7fd86f",
-   "6a392d583a1050821c7e",
-   "b72309ad037d1802acde",
-   "b1c02169c1d3b06001d9",
-   "58ecfc506ac0be9f511c",
-   "b314eddf41a7d369ade1",
-   "8778b74cfdcb4f14feb8",
-   "fd51856f1ebc4023dace",
-   "22fb7bb2b36cabbd4390",
-   "58bf7d86e605df0deb43",
-   "2c08ef697afe94854670",
-   "b10513c8a96543e6522d",
-   "23174ca6b4947498554d",
-   "cb8da3bf7071261d4395",
-   "6225e5ce15da6c0c6942",
-   "a64225d9328d470edadb",
-   "962ff4ac2ddfce2ba3ec",
-   "dc1d2574115c98d7d6aa",
-   "749041aa125e14689523",
-   "327d2a2e055205d33e32",
-   "584e74d942712fa8ac1a",
-   "5a0eba453eaf8c6f041a",
-   "b20b0e48ed9f7d949f8a",
-   "8255115f4fdff02c0f4a",
-   "077896cf6edf6248b6f3",
-   "f3856b0d05209efe03ef",
-   "670fb892643317424faf",
-   "71e10bb85dc123d3bfd3",
-   "b7c49997d0f6486be0ef",
-   "3f2bc082e4c788331992",
-   "df11cf8b69ee19c7a084",
-   "5e7796230bcce508091f",
-   "87a785f22d551d01e67d",
-   "b4798a87112a32c200c8",
-   "a0d165fc1b858aefe12e",
-   "e65ea8d62f1c82fc26c3",
-   "dc5181b1956e3dbb1b0c",
-   "00afaa8ef75c2d2c367d",
-   "445c53738d660f1b13df",
-   "a3c4ede9d888120fa451",
-   "5b64a816d971c81e26e8",
-   "31bb37a4b06e3b949fd1",
-   "85012032d8e86ffcd4ec",
-   "a768091796da8efa24bc",
+   "36ddf1439632f1dc6596",
    "ccab4ceac217d64e29b7",
-   "bec623035cc89bbb2150",
-   "cbb9c568382cfde7ae20",
-   "e44ffe37e125f206434e",
+   "73a7ed89d2358c227a41",
+   "8dc6823e83bb94e4cb85",
+   "077896cf6edf6248b6f3",
+   "4bffb59abce715a361e4",
+   "334962941b4442c4816d",
+   "dfd11fca8b5f989fa962",
+   "61b38883277ee40232bd",
+   "392e17f8b46d51f862d8",
+   "7e779944fbbcbbcc0470",
+   "7d5866c1a38dd4819417",
+   "a3c4ede9d888120fa451",
+   "e63149344ebbf1b21125",
+   "4ba2fe183ed9f94c571f",
+   "9c845532c0d02885b96d",
    "9319d84892692d6a5e63",
-   "a4acff9a9e578f6f2369",
-   "b70b28558b60b289d713",
-   "e6476b56ad62c7ee3d5f",
+   "8b4b6dca1eafe61100c6",
+   "2ed4618d58bcbbf4a9b1",
+   "b20b0e48ed9f7d949f8a",
+   "242643079ebe2793b3e9",
+   "cbb9c568382cfde7ae20",
+   "baf3620ce414ea02e393",
+   "1c66a6e0de9a9b189ea7",
+   "69e4bcd030cade44366f",
+   "bf9938f082907dfed76e",
+   "2c08ef697afe94854670",
+   "b314eddf41a7d369ade1",
+   "425472b1dd802b90bc2e",
+   "c6a03045a88903bbef5c",
    "cc5e77b1ef823ddc55a0",
-   "50527cfa07fb62e26d90",
-   "7b6569b884ba56229a8a",
-   "0df5bf3d7d37f2d8e8f3",
+   "b10513c8a96543e6522d",
+   "4c0d9bcff00535efdb26",
+   "f3856b0d05209efe03ef",
+   "4557fb0f10ac2d0e1d64",
    "21834ae1fdfe400dfff8",
-   "2ed4618d58bcbbf4a9b1"
+   "2692296e33ad7e99d696",
+   "8255115f4fdff02c0f4a",
+   "f37bef1f868be188ad47",
+   "c051af0467b26e7fd86f",
+   "58ecfc506ac0be9f511c",
+   "8fc4f6c5867c7c46faf6",
+   "7633b9ab3e7dd3f91d36",
+   "dc1d2574115c98d7d6aa",
+   "6a392d583a1050821c7e",
+   "25a1e03dc263c8af738b",
+   "053855b76fae0ab13af5",
+   "c918bd4aafc67b4b75b3",
+   "0df5bf3d7d37f2d8e8f3",
+   "445c53738d660f1b13df",
+   "6ac36855d92266dc37f5",
+   "0f6ae5835115ad6d518b",
+   "76e6a0f326a353418eba",
+   "211090a27a4c6095b8f8",
+   "a528bd8e0ba4cebaab8a",
+   "45f2f87fd8f625c1803b",
+   "3f2bc082e4c788331992",
+   "a768091796da8efa24bc",
+   "d24ce4fa6b47b1829b4c",
+   "fa19e1ea647a6f586e47",
+   "bdf49bb3ec2b9d2333e3",
+   "b4798a87112a32c200c8",
+   "e6476b56ad62c7ee3d5f",
+   "82aa907bef9f5ed870ed",
+   "51786894ff3584906836",
+   "07d4774a2453cd7d1b26",
+   "22fb7bb2b36cabbd4390",
+   "00afaa8ef75c2d2c367d",
+   "7b6569b884ba56229a8a",
+   "58bf7d86e605df0deb43",
+   "fbcd2e7e4227da023cd0",
+   "762a28fc52bf268e894a",
+   "c895f3413ea16a0bad5c",
+   "bd290747ff15a850d134",
+   "6225e5ce15da6c0c6942",
+   "52e71758a4f6921a9622",
+   "a64225d9328d470edadb",
+   "e037527d91803934b261",
+   "b72309ad037d1802acde",
+   "7f7ff2757425d08c3378",
+   "a184d56cca060e9cd1f9",
+   "47639ec6529c95008325",
+   "65046e1348a183933974",
+   "5b64a816d971c81e26e8",
+   "bec623035cc89bbb2150",
+   "5f149ec8c0bc03af57fd",
+   "23174ca6b4947498554d",
+   "f6c079e4ea6f348b1d5a",
+   "e65ea8d62f1c82fc26c3",
+   "4f3f86d58d946c12b225",
+   "962ff4ac2ddfce2ba3ec",
+   "b70b28558b60b289d713",
+   "38da7d3866c75478b972",
+   "749041aa125e14689523",
+   "e44ffe37e125f206434e",
+   "85012032d8e86ffcd4ec",
+   "5a0eba453eaf8c6f041a",
+   "c6b4132259fcd9438f28",
+   "81afc5973c5cffdb49aa",
+   "8778b74cfdcb4f14feb8",
+   "bfb39d95922ad88cc94f",
+   "4203085fed4c231ded12",
+   "71e10bb85dc123d3bfd3",
+   "31bb37a4b06e3b949fd1",
+   "80c89dedc04e7e2f85a8",
+   "a2fe1acf98d13f109dfb",
+   "a0d165fc1b858aefe12e",
+   "d42150835da301ac7907",
+   "d61a4ecfb8e78de2c5e3",
+   "87a785f22d551d01e67d",
+   "50527cfa07fb62e26d90",
+   "670fb892643317424faf",
+   "a4acff9a9e578f6f2369",
+   "327d2a2e055205d33e32",
+   "545be243c5bd1f65df95",
+   "bc5f9dc67d1a5ba5010c",
+   "fd51856f1ebc4023dace",
+   "cb8da3bf7071261d4395",
+   "8bf771df36546df797e6",
+   "dc5181b1956e3dbb1b0c",
+   "b7c49997d0f6486be0ef",
+   "5e7796230bcce508091f",
+   "a22fae197e016fb8dd0f",
+   "eb66198d7b0e9f4b6166",
+   "7fe9a7a6862ef0411cd4",
+   "584e74d942712fa8ac1a",
+   "447e26887aed50f65625",
+   "1340b66b2236e3bf99ae",
+   "b1c02169c1d3b06001d9",
+   "46126aeabcea500626ff"
   ]
  }
 }
